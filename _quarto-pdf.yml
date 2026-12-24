@@ -1,0 +1,27 @@
+# PDF хувилбар: quarto render --profile pdf  ->  _pdf/
+project:
+  output-dir: _pdf
+book:
+  output-file: "samoilenko-ode-mn"
+language:
+  toc-title-document: "Агуулга"
+format:
+  pdf:
+    documentclass: scrbook
+    classoption: [oneside, open=any, parskip=half-]
+    papersize: a4
+    fontsize: 11pt
+    geometry: [left=22mm, right=22mm, top=24mm, bottom=24mm]
+    pdf-engine: lualatex
+    mainfont: "Times New Roman"
+    sansfont: "Arial"
+    mathfont: "texgyretermes-math.otf"
+    toc: true
+    toc-depth: 1
+    number-sections: false
+    colorlinks: true
+    linkcolor: "NavyBlue"
+    keep-tex: true
+    filters:
+      - pdf/book.lua
+    include-in-header: pdf/header.tex

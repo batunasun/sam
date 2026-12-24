@@ -1,0 +1,24 @@
+\usepackage{graphicx}
+\usepackage[most]{tcolorbox}
+\definecolor{bookgreen}{HTML}{237A70}
+\newenvironment{bookfigure}{\par\medskip\noindent\begin{minipage}{\linewidth}\centering\small}{\end{minipage}\par\medskip}
+\newtcolorbox{booktheorem}{breakable,enhanced,colback=white,colframe=bookgreen,boxrule=0.8pt,arc=2pt,left=8pt,right=8pt,top=6pt,bottom=6pt,before skip=10pt,after skip=10pt}
+\newcommand{\bookexamplerule}{\par\needspace{6\baselineskip}\bigskip{\color{bookgreen!35}\hrule height 0.4pt}\nobreak}
+\addtokomafont{subsection}{\normalsize\color{bookgreen}}
+\addtokomafont{chapter}{\LARGE}
+\addtokomafont{chapterentry}{\small}
+\RedeclareSectionCommand[beforeskip=0pt,afterskip=1.2\baselineskip]{chapter}
+\setlength{\emergencystretch}{5em}
+\tolerance=3000
+\usepackage{needspace}
+\usepackage{scrlayer-scrpage}
+\NewMarkClass{bookch}
+\clearpairofpagestyles
+\chead{\FirstMark{bookch}}
+\cfoot*{\pagemark}
+\allowdisplaybreaks
+\AtBeginDocument{\renewcommand{\maketitle}{\begin{titlepage}\centering\sffamily
+\vspace*{8mm}{\Large А. М. Самойленко, С. А. Кривошея, Н. А. Перестюк\par}\vspace{12mm}
+{\Huge\bfseries Дифференциал тэгшитгэл\par}\vspace{4mm}{\LARGE Жишээ ба бодлогууд\par}\vspace{12mm}
+\includegraphics[height=120mm,keepaspectratio]{images/cover.png}\par\vfill
+{\large Ноорог хувилбар\par}\end{titlepage}}}

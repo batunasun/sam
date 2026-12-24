@@ -28,7 +28,7 @@ $$]{#e6-3}
 [$$
 U(x, y) = \int M(x, y)\,dx = \Phi(x, y) + \varphi(y), \tag{4}
 $$]{#e6-4}
-энд $\varphi(y)$ — дурын дифференциалчлагдах функц; $\Phi(x, y)$ — $M(x, y)$ функцийн эх функц (*первообразная*). [(4)](#e6-4)-ийг $y$-ээр дифференциалчилж, [(3)](#e6-3)-ын хоёр дахь тэнцэтгэлийг тооцвол $\varphi(y)$ функцийг тодорхойлох тэгшитгэл гарна:
+энд $\varphi(y)$ — дурын дифференциалчлагдах функц; $\Phi(x, y)$ — $M(x, y)$ функцийн эх функц. [(4)](#e6-4)-ийг $y$-ээр дифференциалчилж, [(3)](#e6-3)-ын хоёр дахь тэнцэтгэлийг тооцвол $\varphi(y)$ функцийг тодорхойлох тэгшитгэл гарна:
 $$
 \frac{\partial \Phi(x, y)}{\partial y} + \frac{d\varphi}{dy} = N(x, y).
 $$
@@ -181,7 +181,7 @@ $$
 -\sqrt{x^2 - y} + \frac{d\varphi}{dy} = -\sqrt{x^2 - y}, \quad \varphi(y) = \text{const}
 \end{gathered}
 $$
-гэж олно. Иймээс $U(x, y) = x^2 + \dfrac{2}{3}(x^2 - y)^{3/2}$ бөгөөд эхний тэгшитгэлийн шийдүүд
+гэж олно. Иймээс $U(x, y) = x^2 + \dfrac{2}{3}(x^2 - y)^{3/2}$ бөгөөд эх тэгшитгэлийн шийдүүд
 $$
 x^2 + \frac{2}{3}(x^2 - y)^{3/2} = C \quad \text{буюу} \quad y = x^2 - \left[\frac{3}{2}(C - x^2)\right]^{2/3}
 $$
@@ -218,7 +218,7 @@ $U(x, y)$ функц нь
 $$
 U(x, y) = \ln x + \frac{y^2}{x - y} + y - \ln y + C_1
 $$
-хэлбэртэй. Эхний тэгшитгэлийн бүх шийд
+хэлбэртэй. Эх тэгшитгэлийн бүх шийд
 $$
 \ln\frac{x}{y} + \frac{xy}{x - y} = C
 $$
@@ -240,7 +240,7 @@ $$
 $$
 \frac{x^2 - 2xy}{(x - y)^2} + \frac{d\psi}{dx} = \frac{1}{x} - \frac{y^2}{(x - y)^2}, \quad \frac{d\psi}{dx} = \frac{1}{x} - 1,
 $$
-(энд баруун талд $\dfrac{\partial U}{\partial x}$ авсан болно[^typo-91]), $\psi(x) = \ln x - x$. Иймд $U(x, y) = \dfrac{x^2}{x - y} - \ln y + \ln x - x$. Эхний тэгшитгэлийн шийдүүд
+$\psi(x) = \ln x - x$.[^typo-91] Иймд $U(x, y) = \dfrac{x^2}{x - y} - \ln y + \ln x - x$. Эх тэгшитгэлийн шийдүүд
 $$
 \frac{xy}{x - y} + \ln\frac{x}{y} = C
 $$
@@ -305,7 +305,7 @@ U(x, y) = \int (y\operatorname{ch} x + \operatorname{sh} y)\,dx = y\operatorname
 \varphi(y) = \text{const}.
 \end{gathered}
 $$
-(Хоёр дахь мөрөнд «$+$» тэмдгийг сэргээв[^typo-93].) Иймээс $U(x, y) \equiv y\operatorname{sh} x + x\operatorname{sh} y = C$.
+Иймээс $U(x, y) \equiv y\operatorname{sh} x + x\operatorname{sh} y = C$.[^typo-93]
 
 [^typo-93]: **Орчуулагчийн тайлбар.** Эх номд $x\operatorname{ch} y + \operatorname{sh} x\,\frac{d\varphi}{dy}$ гэж «$+$» тэмдэг орхигдож хэвлэгдсэнийг $x\operatorname{ch} y + \operatorname{sh} x + \frac{d\varphi}{dy}$ болгон засав.
 :::
@@ -389,7 +389,7 @@ U(x, y) = \int (3x^2 - \operatorname{tg} y)\,dx = x^3 - x\operatorname{tg} y + \
 \varphi(y) = \text{const}.
 \end{gathered}
 $$
-Иймээс $U(x, y) = x^3 - x\operatorname{tg} y$, $x^3 - x\operatorname{tg} y = C$. $\cos^2 y$-д хуваах үед эхний тэгшитгэлийн $y = \dfrac{\pi}{2} + k\pi$, $k \in \mathbf{Z}$ шийдүүд гээгдсэнийг тэмдэглэе.
+Иймээс $U(x, y) = x^3 - x\operatorname{tg} y$, $x^3 - x\operatorname{tg} y = C$. $\cos^2 y$-д хуваах үед эх тэгшитгэлийн $y = \dfrac{\pi}{2} + k\pi$, $k \in \mathbf{Z}$ шийдүүд гээгдсэнийг тэмдэглэе.
 :::
 
 ::: {#p1-96 .book-example}
@@ -406,7 +406,7 @@ $$
 $$
 Тиймээс $\dfrac{\frac{\partial M}{\partial y} - \frac{\partial N}{\partial x}}{N}$ нь зөвхөн $x$-ээс хамаарах функц болно; иймд интегралчлах үржигдэхүүнийг $\dfrac{1}{m}\cdot\dfrac{dm}{dx} = -\dfrac{1}{x}$, $\dfrac{dm}{m} + \dfrac{dx}{x} = 0$ тэгшитгэлээс олно, өөрөөр хэлбэл $m = \dfrac{1}{x}$.
 
-Эхний тэгшитгэлийг $\dfrac{1}{x}$-ээр үржүүлбэл бүтэн дифференциалт тэгшитгэл гарна:
+Эх тэгшитгэлийг $\dfrac{1}{x}$-ээр үржүүлбэл бүтэн дифференциалт тэгшитгэл гарна:
 $$
 \left(\frac{1}{x} - \frac{1}{y}\right)dx + \left(2y + \frac{1}{y} + \frac{x}{y^2}\right)dy = 0.
 $$
@@ -471,7 +471,7 @@ $$
 \frac{dm}{m} + \frac{d\omega}{\omega} = 0, \quad m(x, y) = \frac{1}{\omega(x, y)} = \frac{1}{x^2 + y^2}.
 \end{gathered}
 $$
-Эхний тэгшитгэлийг $\dfrac{1}{x^2 + y^2}$-ээр үржүүлбэл бүтэн дифференциалт тэгшитгэл гарна:
+Эх тэгшитгэлийг $\dfrac{1}{x^2 + y^2}$-ээр үржүүлбэл бүтэн дифференциалт тэгшитгэл гарна:
 $$
 \frac{y\,dx}{x^2 + y^2} - \left(\frac{x}{x^2 + y^2} + 1\right)dy = 0.
 $$
@@ -515,11 +515,11 @@ $\varphi_1(z)$ ба $\varphi_2(z)$ нь дурын функцүүд болохы
 $$
 \frac{1}{x^2 - y^2}\varphi_1(x^2 + y^2) = \frac{1}{xy}\varphi_2\!\left(\frac{y}{x}\right)
 $$
-тэнцэтгэл биелж байхаар сонгон авъя. Энэ нь $\varphi_1(z) = 1$, $\varphi_2(z) = \dfrac{z}{1 - z^2}$ үед биелнэ. $\varphi_1(z)$ ба $\varphi_2(z)$ функцүүдийг заасан ёсоор сонгон авснаар эхний тэгшитгэлийн интегралчлах үржигдэхүүнийг олно:
+тэнцэтгэл биелж байхаар сонгон авъя. Энэ нь $\varphi_1(z) = 1$, $\varphi_2(z) = \dfrac{z}{1 - z^2}$ үед биелнэ. $\varphi_1(z)$ ба $\varphi_2(z)$ функцүүдийг заасан ёсоор сонгон авснаар эх тэгшитгэлийн интегралчлах үржигдэхүүнийг олно:
 $$
 m(x, y) = m_1(x, y) = \frac{1}{x^2 - y^2} = m_2(x, y) = \frac{1}{xy}\frac{\dfrac{y}{x}}{1 - \left(\dfrac{y}{x}\right)^2}.
 $$
-Эхний тэгшитгэлийн хоёр талыг $m(x, y) = \dfrac{1}{x^2 - y^2}$-ээр үржүүлбэл бүтэн дифференциалт тэгшитгэл гарна:
+Эх тэгшитгэлийн хоёр талыг $m(x, y) = \dfrac{1}{x^2 - y^2}$-ээр үржүүлбэл бүтэн дифференциалт тэгшитгэл гарна:
 $$
 \left(x - \frac{y}{x^2 - y^2}\right)dx + \left(y + \frac{x}{x^2 - y^2}\right)dy = 0.
 $$

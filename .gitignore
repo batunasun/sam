@@ -38,3 +38,10 @@ docs/
 # Хуучин хувилбарын файлууд
 /_old/
 *.zip
+
+# PDF хувилбар (quarto render --profile pdf)
+/_pdf/
+/*.tex
+
+# Үүсмэл файл
+/site_libs/

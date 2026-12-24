@@ -1,4 +1,4 @@
-# Нэмэлтийн бодлогын хариу {.unnumbered}
+# Нэмэлтийн бодлогын хариу {#ans-A .unnumbered}
 
 ::: {.to-ans}
 [← Бодлого руу буцах](supplement.qmd#sA-problems)
