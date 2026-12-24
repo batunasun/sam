@@ -1,0 +1,1669 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>§ 4. Нэгэн төрлийн тэгшитгэл – Дифференциал тэгшитгэл</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/ch1-sec05.html" rel="next">
+<link href="../chapters/ch1-sec03.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Олдсонгүй",
+    "search-matching-documents-text": "хуудас олдлоо",
+    "search-copy-link-title": "Хайлтын холбоосыг хуулах",
+    "search-hide-matches-text": "Нэмэлт илэрцийг нуух",
+    "search-more-match-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-more-matches-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-clear-button-title": "Арилгах",
+    "search-text-placeholder": "Хайх",
+    "search-detached-cancel-button-title": "Болих",
+    "search-submit-button-title": "Хайх",
+    "search-label": "Хайх"
+  }
+}</script>
+<meta name="robots" content="noindex, nofollow">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Үндсэн агуулга руу очих</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Хэрэгслийн мөр">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Гарчгийг нээх, хаах" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Байрлал"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch1-sec01.html">1. Нэгдүгээр эрэмбийн дифференциал тэгшитгэл</a></li><li class="breadcrumb-item"><a href="../chapters/ch1-sec04.html">§ 4. Нэгэн төрлийн тэгшитгэл</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Хайх" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Номын гарчиг">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Дифференциал тэгшитгэл</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Харанхуй горим" aria-label="Харанхуй горим"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Хайх"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/intro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Оршил</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">1. Нэгдүгээр эрэмбийн дифференциал тэгшитгэл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 1. Ерөнхий ойлголт ба тодорхойлолтууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 2. Хувьсагч нь ялгагдах дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 3. Нэгдүгээр эрэмбийн дифференциал тэгшитгэлд хүргэх бодлогууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec04.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">§ 4. Нэгэн төрлийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 5. Нэгдүгээр эрэмбийн шугаман тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 6. Бүтэн дифференциалт тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 7. Кошийн бодлогын шийдийн орших ба цор ганц байх нь</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 8. Уламжлалын хувьд бодогдоогүй дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-exercises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Бүлэг 1. Бие даан бодох бодлогууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">2. Өндөр эрэмбийн дифференциал тэгшитгэл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-sec09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 9. Квадратураар бодогдох тэгшитгэлүүд. Эрэмбийг нь бууруулж болох тэгшитгэлүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-sec10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 10. Шугаман дифференциал тэгшитгэлийн ерөнхий шинж чанарууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-sec11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 11. Шугаман нэгэн төрлийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-sec12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 12. Шугаман нэгэн төрлийн бус тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-sec13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 13. Тогтмол коэффициенттэй шугаман нэгэн төрлийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-sec14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 14. Тогтмол коэффициенттэй шугаман нэгэн төрлийн бус тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-exercises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Бүлэг 2. Бие даан бодох бодлогууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">3. Хоёрдугаар эрэмбийн шугаман дифференциал тэгшитгэл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch3-sec15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 15. Тэгшитгэлийн хувиргалтууд ба тэдгээрийн шийдийн шинж чанарууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch3-sec16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 16. Дифференциал тэгшитгэлийг зэрэгт цуваагаар интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch3-sec17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 17. Гипергеометр тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch3-sec18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 18. Бесселийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch3-sec19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 19. Захын нөхцөлтэй бодлогууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch3-exercises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Бүлэг 3. Бие даан бодох бодлогууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">4. Дифференциал тэгшитгэлийн систем</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch4-sec20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 20. Нормал ба симметр хэлбэрийн системийн онолын ерөнхий асуудлууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch4-sec21.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 21. Шугаман дифференциал тэгшитгэлийн нэгэн төрлийн систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch4-sec22.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 22. Тогтмол коэффициенттэй шугаман систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch4-sec23.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 23. Шугаман нэгэн төрлийн бус систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch4-exercises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Бүлэг 4. Бие даан бодох бодлогууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">5. Дифференциал тэгшитгэлийн шийдийн тогтвортой байдал</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch5-sec24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 24. Шийдийн тогтвортой байдлын ойлголт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch5-sec25.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 25. Шугаман нэгэн төрлийн дифференциал тэгшитгэлийн системийн шийдийн тогтвортой байдал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch5-sec26.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 26. Эхний ойролцооллоор тогтвортой байдлыг шинжлэх шинжүүр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch5-sec27.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 27. Ляпуновын функцийн аргаар тогтвортой байдлыг судлах нь</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch5-sec28.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 28. Фазын хавтгай</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch5-exercises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Бүлэг 5. Бие даан бодох бодлогууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Нэмэлт</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/supplement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Нэмэлт. Нэгдүгээр эрэмбийн тухайн уламжлалт дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Бодлогын хариу</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ans-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1-р бүлгийн бодлогын хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ans-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2-р бүлгийн бодлогын хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ans-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3-р бүлгийн бодлогын хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ans-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4-р бүлгийн бодлогын хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ans-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5-р бүлгийн бодлогын хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ans-A.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Нэмэлтийн бодлогын хариу</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Ном зүй</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Нэр томьёоны толь</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#бодолттой-бодлогууд" id="toc-бодолттой-бодлогууд" class="nav-link active" data-scroll-target="#бодолттой-бодлогууд">Бодолттой бодлогууд</a>
+  <ul class="collapse">
+  <li><a href="#бодлого-1.54" id="toc-бодлого-1.54" class="nav-link" data-scroll-target="#бодлого-1.54">Бодлого 1.54</a></li>
+  <li><a href="#бодлого-1.55" id="toc-бодлого-1.55" class="nav-link" data-scroll-target="#бодлого-1.55">Бодлого 1.55</a></li>
+  <li><a href="#бодлого-1.56" id="toc-бодлого-1.56" class="nav-link" data-scroll-target="#бодлого-1.56">Бодлого 1.56</a></li>
+  <li><a href="#бодлого-1.57" id="toc-бодлого-1.57" class="nav-link" data-scroll-target="#бодлого-1.57">Бодлого 1.57</a></li>
+  <li><a href="#бодлого-1.58" id="toc-бодлого-1.58" class="nav-link" data-scroll-target="#бодлого-1.58">Бодлого 1.58</a></li>
+  <li><a href="#бодлого-1.59" id="toc-бодлого-1.59" class="nav-link" data-scroll-target="#бодлого-1.59">Бодлого 1.59</a></li>
+  <li><a href="#бодлого-1.60" id="toc-бодлого-1.60" class="nav-link" data-scroll-target="#бодлого-1.60">Бодлого 1.60</a></li>
+  <li><a href="#бодлого-1.61" id="toc-бодлого-1.61" class="nav-link" data-scroll-target="#бодлого-1.61">Бодлого 1.61</a></li>
+  <li><a href="#бодлого-1.62" id="toc-бодлого-1.62" class="nav-link" data-scroll-target="#бодлого-1.62">Бодлого 1.62</a></li>
+  <li><a href="#бодлого-1.63" id="toc-бодлого-1.63" class="nav-link" data-scroll-target="#бодлого-1.63">Бодлого 1.63</a></li>
+  <li><a href="#бодлого-1.64" id="toc-бодлого-1.64" class="nav-link" data-scroll-target="#бодлого-1.64">Бодлого 1.64</a></li>
+  <li><a href="#бодлого-1.65" id="toc-бодлого-1.65" class="nav-link" data-scroll-target="#бодлого-1.65">Бодлого 1.65</a></li>
+  <li><a href="#бодлого-1.66" id="toc-бодлого-1.66" class="nav-link" data-scroll-target="#бодлого-1.66">Бодлого 1.66</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Байрлал"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch1-sec01.html">1. Нэгдүгээр эрэмбийн дифференциал тэгшитгэл</a></li><li class="breadcrumb-item"><a href="../chapters/ch1-sec04.html">§ 4. Нэгэн төрлийн тэгшитгэл</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">§ 4. Нэгэн төрлийн тэгшитгэл</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Хэрэв бүх <span class="math inline">\(\lambda &gt; 0\)</span>-ийн хувьд <span class="math inline">\(F(\lambda x, \lambda y) = \lambda^k F(x, y)\)</span> тэнцэтгэл биелдэг бол <span class="math inline">\(F(x, y)\)</span> функцийг <em><span class="math inline">\(k\)</span> зэргийн нэгэн төрлийн</em> функц гэнэ. Нэгэн төрлийн функцийн жишээ болгон <span class="math inline">\(k\)</span> зэргийн дурын формыг (нэгэн төрлийн олон гишүүнтийг) авч болно. <span class="math display">\[
+\frac{x - y}{x + y}, \quad \frac{x^2 + xy}{x - y}, \quad x^2 + y^2 - xy, \quad x^{k-1}y + y^k
+\]</span> функцүүд харгалзан <span class="math inline">\(0, 1, 2, k\)</span> зэргийн нэгэн төрлийн функцүүд юм.</p>
+<p>Хэрэв <span class="math inline">\(f(x, y)\)</span> нь тэг зэргийн нэгэн төрлийн функц бол <span id="e4-1"><span class="math display">\[
+\frac{dy}{dx} = f(x, y) \tag{1}
+\]</span></span> дифференциал тэгшитгэлийг <em>нэгэн төрлийн</em> гэнэ. Хэрэв <span class="math inline">\(A(x, y)\)</span> ба <span class="math inline">\(B(x, y)\)</span> нь ижил зэргийн нэгэн төрлийн функцүүд бол <span class="math inline">\(A(x, y)\,dx + B(x, y)\,dy = 0\)</span> тэгшитгэл нэгэн төрлийн байна.</p>
+<p>Нэгэн төрлийн тэгшитгэлийн тодорхойлогдох муж нь заавал <span class="math inline">\(O\)</span> цэггүй бүх координатын хавтгай байх албагүй. Нэгэн төрлийн тэгшитгэлийг дурын нэгэн төрлийн (суналтын хувьд инвариант) мужид, тухайлбал <span class="math inline">\(O\)</span> оройтой өнцөгт гэх мэтээр авч үзэж болно.</p>
+<p><span class="math inline">\(y = zx\)</span> орлуулга нь нэгэн төрлийн тэгшитгэлийг хувьсагч нь ялгагдах тэгшитгэлд шилжүүлдэг. Нэгэн төрлийн тэгшитгэл нь мөн туйлын координатын системд <span class="math inline">\(x = \rho\cos\varphi\)</span>, <span class="math inline">\(y = \rho\sin\varphi\)</span> орлуулгаар хувьсагч нь ялгагдах тэгшитгэлд шилжинэ.</p>
+<p><span class="math inline">\(\dfrac{dy}{dx} = F\left(\dfrac{a_1 x + b_1 y + c_1}{a_2 x + b_2 y + c_2}\right)\)</span> хэлбэрийн тэгшитгэлүүд нэгэн төрлийн тэгшитгэлд шилждэг. Үүнийг <span class="math inline">\(x = x_0 + t\)</span>, <span class="math inline">\(y = z + y_0\)</span> шугаман орлуулгаар гүйцэтгэх бөгөөд энд <span class="math inline">\(x_0, y_0\)</span> нь <span class="math inline">\(a_1 x + b_1 y + c_1 = 0\)</span> ба <span class="math inline">\(a_2 x + b_2 y + c_2 = 0\)</span> шулуунуудын огтлолцлын цэгийн координат юм. Хэрэв дурдсан шулуунууд огтлолцохгүй бол энэ тохиолдолд <span class="math inline">\(\dfrac{a_1}{a_2} = \dfrac{b_1}{b_2}\)</span> байх ба тэгшитгэл нь <span class="math inline">\(a_1 x + b_1 y + c_1 = z\)</span> орлуулгын тусламжтайгаар хувьсагч нь ялгагдах тэгшитгэлд шилжинэ.</p>
+<p>Хэрэв зарим <span class="math inline">\(\alpha\)</span> ба <span class="math inline">\(\beta\)</span>-ийн хувьд бүх <span class="math inline">\(\lambda &gt; 0\)</span>-д <span class="math inline">\(g(\lambda^\alpha x, \lambda^\beta y) = \lambda^k g(x, y)\)</span> тэнцэтгэл биелдэг бол <span class="math inline">\(g(x, y)\)</span> функцийг <em><span class="math inline">\(k\)</span> зэргийн квазинэгэн төрлийн</em> функц гэнэ.</p>
+<p>Квазинэгэн төрлийн зэргүүд нь функцүүдийг үржүүлэхэд нэмэгдэх бөгөөд эдгээр зэргийг <em>жин</em> гэж нэрлэдэг. Иймд <span class="math inline">\(x\)</span> нь <span class="math inline">\(\alpha\)</span> жинтэй, <span class="math inline">\(y\)</span> нь <span class="math inline">\(\beta\)</span> жинтэй, <span class="math inline">\(3xy^2\)</span> нь <span class="math inline">\(\alpha + 2\beta\)</span> жинтэй гэх мэт.</p>
+<p>Хэрэв <span class="math inline">\(f(x, y)\)</span> функц нь <span class="math inline">\(\beta - \alpha\)</span> зэргийн квазинэгэн төрлийн (<span class="math inline">\(\alpha\)</span> ба <span class="math inline">\(\beta\)</span> жинтэй) бол, өөрөөр хэлбэл <span class="math inline">\(f(\lambda^\alpha x, \lambda^\beta y) = \lambda^{\beta - \alpha} f(x, y)\)</span> бол <a href="#e4-1">(1)</a> дифференциал тэгшитгэлийг <em>квазинэгэн төрлийн</em> (<span class="math inline">\(\alpha\)</span> ба <span class="math inline">\(\beta\)</span> жинтэй) гэж нэрлэнэ.</p>
+<p><span class="math inline">\(y = z^{\beta/\alpha}\)</span> орлуулгаар квазинэгэн төрлийн тэгшитгэл нэгэн төрлийн тэгшитгэлд шилжих боловч практикт квазинэгэн төрлийн тэгшитгэлийг хувьсагч нь ялгагдах тэгшитгэлд шилжүүлдэг <span class="math inline">\(y = ux^{\beta/\alpha}\)</span> орлуулгыг хэрэглэх нь илүү тохиромжтой байдаг.</p>
+<section id="бодолттой-бодлогууд" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="бодолттой-бодлогууд">Бодолттой бодлогууд</h2>
+<div id="p1-54" class="book-example">
+<section id="бодлого-1.54" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.54">Бодлого 1.54</h3>
+<p><span class="math inline">\(\dfrac{dy}{dx} = \dfrac{xy + y^2 e^{-x/y}}{x^2}\)</span> тэгшитгэлийг бод.</p>
+<p><strong>Бодолт.</strong> Өгөгдсөн тэгшитгэл нэгэн төрлийн тэгшитгэл. <span class="math inline">\(y = zx\)</span> гэж авбал <span class="math display">\[
+x\frac{dz}{dx} + z = z + z^2 e^{-1/z}, \qquad \frac{e^{1/z}}{z^2}\,dz = \frac{dx}{x},
+\]</span> <span class="math display">\[
+-e^{1/z} = \ln|x| - C, \qquad e^{x/y} + \ln|x| = C.
+\]</span></p>
+</section>
+</div>
+<div id="p1-55" class="book-example">
+<section id="бодлого-1.55" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.55">Бодлого 1.55</h3>
+<p><span class="math inline">\(\left(x - y\cos\dfrac{y}{x}\right)dx + x\cos\dfrac{y}{x}\,dy = 0\)</span> тэгшитгэлийг бод.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(y = xz\)</span> орлуулга хийе. Тэгвэл <span class="math display">\[
+(x - xz\cos z)\,dx + x\cos z\,(x\,dz + z\,dx) = 0,
+\]</span> буюу <span class="math inline">\(dx + x\cos z\,dz = 0\)</span>, <span class="math inline">\(\dfrac{dx}{x} + \cos z\,dz = 0\)</span>. Интегралчилбал <span class="math inline">\(\ln|x| + \sin z = C\)</span> болно. Иймд <span class="math display">\[
+\ln|x| + \sin\frac{y}{x} = C.
+\]</span></p>
+</section>
+</div>
+<div id="p1-56" class="book-example">
+<section id="бодлого-1.56" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.56">Бодлого 1.56</h3>
+<p><span class="math inline">\(\dfrac{dy}{dx} = \dfrac{y + \sqrt{x^2 - y^2}}{x}\)</span> тэгшитгэлийг бод.</p>
+<p><strong>Бодолт.</strong> Тэгшитгэлийн баруун тал нь тэг зэргийн нэгэн төрлийн функц тул өгөгдсөн тэгшитгэл нэгэн төрлийн. <span class="math inline">\(y = zx\)</span> хувьсагчийн орлуулга нь түүнийг <span class="math display">\[
+x\frac{dz}{dx} + z = z + \frac{|x|}{x}\sqrt{1 - z^2},
+\]</span> буюу <span class="math inline">\(x\dfrac{dz}{dx} = \operatorname{sign} x \sqrt{1 - z^2}\)</span> тэгшитгэлд шилжүүлнэ. <span class="math inline">\(z = 1\)</span> ба <span class="math inline">\(z = -1\)</span> функцүүд гарсан тэгшитгэлийн шийд болох нь илт. Түүний бусад шийдүүдийг хувьсагчийг ялгаж олъё. Тэгвэл <span class="math inline">\(\dfrac{dz}{\sqrt{1 - z^2}} = \dfrac{\operatorname{sign} x}{x}\,dx\)</span>, <span class="math inline">\(\arcsin z = \operatorname{sign} x \ln|x| + C\)</span>. <span class="math inline">\(z\)</span>-ийг <span class="math inline">\(\dfrac{y}{x}\)</span>-ээр орлуулбал <span class="math display">\[
+\arcsin\frac{y}{x} = \operatorname{sign} x \ln|x| + C, \quad y = x, \quad y = -x.
+\]</span></p>
+</section>
+</div>
+<div id="p1-57" class="book-example">
+<section id="бодлого-1.57" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.57">Бодлого 1.57</h3>
+<p>Муруй <span class="math inline">\((1; 1)\)</span> цэгээр дайран өнгөрнө. Энэ муруйн дурын шүргэгч шулуунаас координатын эх хүртэлх зай нь шүргэх цэгийн абсцисстай тэнцүү. Дурдсан муруйн тэгшитгэлийг зохио.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\((x; y)\)</span> цэг нь дурдсан <span class="math inline">\(y = y(x)\)</span> муруй дээр оршиж байг. <span class="math inline">\((x; y)\)</span> цэгт татсан уг муруйн шүргэгч шулуун нь координатын эхээс <span class="math display">\[
+\frac{\left|y - x\dfrac{dy}{dx}\right|}{\sqrt{1 + (y')^2}}
+\]</span> зайд орших бөгөөд энэ нь бодлогын нөхцөл ёсоор <span class="math inline">\(x\)</span>-тэй тэнцүү. Иймд дурдсан муруй нь <span class="math display">\[
+\frac{\left|y - x\dfrac{dy}{dx}\right|}{\sqrt{1 + (y')^2}} = x
+\]</span> буюу <span class="math inline">\(y^2 - 2xy\dfrac{dy}{dx} + x^2\left(\dfrac{dy}{dx}\right)^2 = x^2 + x^2\left(\dfrac{dy}{dx}\right)^2\)</span>, өөрөөр хэлбэл <span class="math inline">\(2xy\dfrac{dy}{dx} = y^2 - x^2\)</span> тэгшитгэлийн шийд болно. Энэ нь нэгэн төрлийн тэгшитгэл. Үүнийг <span class="math inline">\(y = zx\)</span> гэж аван бодъё: <span class="math display">\[
+2x^2 z\left(\frac{dz}{dx}x + z\right) = x^2(z^2 - 1),
+\]</span> <span class="math display">\[
+2xz\frac{dz}{dx} + z^2 + 1 = 0, \qquad \frac{2z}{z^2 + 1}\,dz + \frac{dx}{x} = 0,
+\]</span> <span class="math display">\[
+\ln(z^2 + 1) + \ln|x| = \ln C, \qquad (z^2 + 1)x = C.
+\]</span> <span class="math inline">\(z = \dfrac{y}{x}\)</span> орлуулгын дагуу <span class="math inline">\(y^2 + x^2 = Cx\)</span> болно. Нөхцөл ёсоор муруй <span class="math inline">\((1; 1)\)</span> цэгээр дайрах тул <span class="math inline">\(1 + 1 = C\)</span>, өөрөөр хэлбэл <span class="math inline">\(C = 2\)</span>. Ийнхүү хайгдаж буй муруйн тэгшитгэл нь <span class="math inline">\(y^2 + x^2 = 2x\)</span>, буюу <span class="math inline">\((x - 1)^2 + y^2 = 1\)</span>.</p>
+</section>
+</div>
+<div id="p1-58" class="book-example">
+<section id="бодлого-1.58" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.58">Бодлого 1.58</h3>
+<p><span class="math inline">\(\dfrac{dy}{dx} = 2\left(\dfrac{y + 1}{x + y - 2}\right)^2\)</span> тэгшитгэлийг бод.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(y + 1 = z\)</span>, <span class="math inline">\(x - 3 = t\)</span> орлуулга хийе; тэгвэл <span class="math inline">\(\dfrac{dz}{dt} = 2\dfrac{z^2}{(t + z)^2}\)</span> нэгэн төрлийн тэгшитгэл гарна. <span class="math inline">\(z = tu\)</span> байг; тэгвэл <span class="math display">\[
+t\frac{du}{dt} + u = \frac{2u^2}{(1 + u)^2}, \qquad t\frac{du}{dt} + \frac{u + u^3}{(1 + u)^2} = 0.
+\]</span> Эндээс <span class="math display">\[
+\ln|u| + 2\operatorname{arctg} u + \ln|t| = \ln C, \qquad ut = Ce^{-2\operatorname{arctg} u}.
+\]</span> <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> хувьсагч руу буцвал <span class="math display">\[
+y + 1 = Ce^{-2\operatorname{arctg}\frac{y+1}{x-3}},
+\]</span> буюу <span class="math inline">\((y + 1)\exp\left[2\operatorname{arctg}\dfrac{y+1}{x-3}\right] = C\)</span>.</p>
+</section>
+</div>
+<div id="p1-59" class="book-example">
+<section id="бодлого-1.59" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.59">Бодлого 1.59</h3>
+<p><span class="math inline">\((2x - 4y + 6)\,dx + (x + y - 3)\,dy = 0\)</span> тэгшитгэлийг бод.</p>
+<p><strong>Бодолт.</strong> Өгөгдсөн тэгшитгэл нэгэн төрлийн тэгшитгэлд шилжинэ. Үүний тулд <span class="math inline">\(2x - 4y + 6 = 0\)</span> ба <span class="math inline">\(x + y - 3 = 0\)</span> шулуунуудын огтлолцлын цэгийг олъё. <span class="math display">\[
+\begin{cases}
+2x - 4y + 6 = 0, \\
+x + y - 3 = 0
+\end{cases}
+\]</span> тэгшитгэлийн системээс <span class="math inline">\(x_0 = 1\)</span>, <span class="math inline">\(y_0 = 2\)</span> болохыг олно.</p>
+<p>Өгөгдсөн тэгшитгэлд <span class="math inline">\(x = t + 1\)</span>, <span class="math inline">\(y = z + 2\)</span> хувьсагчийн орлуулга хийвэл <span class="math inline">\((2t - 4z)\,dt + (t + z)\,dz = 0\)</span> нэгэн төрлийн тэгшитгэл гарна. Сүүлийн тэгшитгэлд <span class="math inline">\(z = ut\)</span> гэж авъя. Тэгвэл <span class="math inline">\(2t(1 - 2u)\,dt + t(1 + u)(u\,dt + t\,du) = 0\)</span>, буюу <span class="math inline">\((2 - 3u + u^2)\,dt + t(1 + u)\,du = 0\)</span>. <span class="math inline">\(2 - 3u + u^2\)</span> илэрхийлэл нь <span class="math inline">\(u = 1\)</span> ба <span class="math inline">\(u = 2\)</span> үед тэгтэй тэнцүү тул <span class="math inline">\(u = 1\)</span> ба <span class="math inline">\(u = 2\)</span> функцүүд нь энэ тэгшитгэлийн шийдүүд болно. Үлдсэн шийдүүдийг хувьсагчийг ялгаж олъё: <span class="math display">\[
+\frac{dt}{t} + \frac{1 + u}{2 - 3u + u^2}\,du = 0.
+\]</span> <span class="math inline">\(\dfrac{1 + u}{2 - 3u + u^2} = \dfrac{3}{u - 2} - \dfrac{2}{u - 1}\)</span> тул өмнөх тэгшитгэлийг <span class="math display">\[
+\frac{dt}{t} + \left(\frac{3}{u - 2} - \frac{2}{u - 1}\right)du = 0
+\]</span> хэлбэрээр бичье. Интегралчилбал <span class="math display">\[
+\ln|t| + \ln\frac{|u - 2|^3}{(u - 1)^2} = \ln C_1, \quad \text{буюу} \quad t\frac{(u - 2)^3}{(u - 1)^2} = C, \quad C \in \mathbf{R}.
+\]</span> <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> хувьсагч руу буцвал <span id="e4-2"><span class="math display">\[
+(z - 2t)^3 = C(z - t)^2, \qquad (y - 2x)^3 = C(y - x - 1)^2. \tag{2}
+\]</span></span><a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p><span class="math inline">\(u = 1\)</span> ба <span class="math inline">\(u = 2\)</span> функцүүдэд <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> хувьсагчийн хувьд анхны тэгшитгэлийн <span class="math inline">\(y = x + 1\)</span> ба <span class="math inline">\(y = 2x\)</span> шийдүүд харгалзана. <span class="math inline">\(y = 2x\)</span> шийдийг <a href="#e4-2">(2)</a>-оос <span class="math inline">\(C = 0\)</span> үед гарган авна.</p>
+</section>
+</div>
+<div id="p1-60" class="book-example">
+<section id="бодлого-1.60" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.60">Бодлого 1.60</h3>
+<p><span class="math inline">\(\dfrac{dy}{dx} = \dfrac{y + 2}{x + 1} + \operatorname{tg}\dfrac{y - 2x}{x + 1}\)</span> тэгшитгэлийг бод.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(x = t - 1\)</span>, <span class="math inline">\(y = z - 2\)</span> гэж авбал тэгшитгэл нэгэн төрлийн болох тул <span class="math inline">\(x = t - 1\)</span>, <span class="math inline">\(y = ut - 2\)</span> хувьсагчийн орлуулга өгөгдсөн тэгшитгэлийг хувьсагч нь ялгагдах тэгшитгэлд шилжүүлнэ: <span class="math display">\[
+t\frac{du}{dt} + u = u + \operatorname{tg}\frac{ut - 2 - 2(t - 1)}{t}, \qquad t\frac{du}{dt} = \operatorname{tg}(u - 2).
+\]</span> <span class="math inline">\(u = 2 + k\pi\)</span> (<span class="math inline">\(k \in \mathbf{Z}\)</span>) функц нь гарсан тэгшитгэлийн шийд болно. Түүний бусад шийдүүдийг хувьсагчийг ялгаж олъё: <span class="math display">\[
+\frac{du}{\operatorname{tg}(u - 2)} = \frac{dt}{t}, \qquad \ln|\sin(u - 2)| = \ln|t| + \ln C_1,
+\]</span> буюу <span class="math inline">\(\sin(u - 2) = Ct\)</span>, <span class="math inline">\(C \in \mathbf{R}\)</span>. <span class="math inline">\(u = 2 + k\pi\)</span> шийдүүдийг өмнөх томьёоноос <span class="math inline">\(C = 0\)</span> үед гарган авна.</p>
+<p><span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> хувьсагч руу шилжвэл <span class="math inline">\(\sin\dfrac{y - 2x}{x + 1} = C(x + 1)\)</span> болно.</p>
+</section>
+</div>
+<div id="p1-61" class="book-example">
+<section id="бодлого-1.61" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.61">Бодлого 1.61</h3>
+<p><span class="math display">\[
+\left[2x(x^2 - axy + y^2) - y^2\sqrt{x^2 + y^2}\right]dx + y\left[2(x^2 - axy + y^2) + x\sqrt{x^2 + y^2}\right]dy = 0, \quad |a| &lt; 2
+\]</span> тэгшитгэлийн интеграл муруйнууд нь координатын эхийг тойрон хүрээлсэн битүү шугамууд болохыг батал.</p>
+<p><strong>Бодолт.</strong> Өгөгдсөн тэгшитгэл нэгэн төрлийн тул туйлын координатын системд хувьсагч нь ялгагдах тэгшитгэл болж хувирна.</p>
+<p>Туйлын координатын системд шилжье: <span class="math inline">\(x = \rho\cos\varphi\)</span>, <span class="math inline">\(y = \rho\sin\varphi\)</span>; тэгвэл <span class="math display">\[
+\begin{aligned}
+&amp;\rho^3\left[2(1 - a\sin\varphi\cos\varphi)\cos\varphi - \sin^2\varphi\right](\cos\varphi\,d\rho - \rho\sin\varphi\,d\varphi) + \\
+&amp;\quad + \rho^3\left[2\sin\varphi(1 - a\sin\varphi\cos\varphi) + \sin\varphi\cos\varphi\right](\sin\varphi\,d\rho + \rho\cos\varphi\,d\varphi) = 0
+\end{aligned}
+\]</span> буюу <span class="math inline">\(2(1 - a\sin\varphi\cos\varphi)\,d\rho + \rho\sin\varphi\,d\varphi = 0\)</span>. Хувьсагчийг ялгавал <span class="math display">\[
+\frac{d\rho}{\rho} + \frac{\sin\varphi}{2 - a\sin 2\varphi}\,d\varphi = 0.
+\]</span> <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(\varphi\)</span> хүртэлх завсарт интегралчилбал <span class="math display">\[
+\ln\rho + \int_0^\varphi \frac{\sin t}{2 - a\sin 2t}\,dt = \ln\rho_0, \qquad \rho_0 = \rho(0),
+\]</span> буюу <span class="math inline">\(\rho = \rho_0 e^{-\int_0^\varphi \frac{\sin t}{2 - a\sin 2t}\,dt}\)</span>.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p><span class="math inline">\(\displaystyle\int_0^\varphi \frac{\sin t\,dt}{2 - a\sin 2t}\)</span> нь <span class="math inline">\(\varphi\)</span>-ийн хувьд <span class="math inline">\(2\pi\)</span> үетэй үелэх функц болохыг баталъя; тэгвэл <span class="math inline">\(\rho = \rho(\varphi)\)</span> нь дурын <span class="math inline">\(\rho_0 &gt; 0\)</span>-ийн хувьд <span class="math inline">\(2\pi\)</span>-үетэй функц болох ба энэ функцийн график (анхны тэгшитгэлийн интеграл муруй) нь битүү муруй болно. Бидэнд: <span class="math display">\[
+\begin{aligned}
+\int_0^{\varphi+2\pi} \frac{\sin t\,dt}{2 - a\sin 2t} &amp;= \int_0^{2\pi} \frac{\sin t\,dt}{2 - a\sin 2t} + \int_{2\pi}^{\varphi+2\pi} \frac{\sin t\,dt}{2 - a\sin 2t} = \\
+&amp;= \int_0^{\pi} \frac{\sin t\,dt}{2 - a\sin 2t} + \int_{\pi}^{2\pi} \frac{\sin t\,dt}{2 - a\sin 2t} + \int_0^{\varphi} \frac{\sin(2\pi + \theta)\,d\theta}{2 - a\sin 2(2\pi + \theta)} = \\
+&amp;= \int_0^{\pi} \frac{\sin t\,dt}{2 - a\sin 2t} - \int_0^{\pi} \frac{\sin\theta\,d\theta}{2 - a\sin 2\theta} + \int_0^{\varphi} \frac{\sin\theta\,d\theta}{2 - a\sin 2\theta} = \int_0^{\varphi} \frac{\sin\theta\,d\theta}{2 - a\sin 2\theta}.
+\end{aligned}
+\]</span></p>
+<p>Нэгэн төрлийн тэгшитгэлийг туйлын координатын системд авч үзсэнээр интеграл муруйнууд нь координатын эхийг тойрон хүрээлсэн битүү муруйнууд байх нэлээд өргөн ангийн тэгшитгэлүүдийг ялган авч болно. <span class="math inline">\(f(x, y)\,dx + g(x, y)\,dy = 0\)</span> тэгшитгэл нэгэн төрлийн бөгөөд <span class="math inline">\(f(x, y)\)</span>, <span class="math inline">\(g(x, y)\)</span> функцүүд <span class="math inline">\(xOy\)</span> хавтгай дээр бүхэлд нь тодорхойлогдсон байг. Туйлын координатын системд шилжье: <span class="math inline">\(x = \rho\cos\varphi\)</span>, <span class="math inline">\(y = \rho\sin\varphi\)</span>; тэгвэл<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> <span class="math display">\[
+\begin{aligned}
+&amp;f(\rho\cos\varphi, \rho\sin\varphi)(\cos\varphi\,d\rho - \rho\sin\varphi\,d\varphi) + \\
+&amp;\quad + g(\rho\cos\varphi, \rho\sin\varphi)(\sin\varphi\,d\rho + \rho\cos\varphi\,d\varphi) = 0
+\end{aligned}
+\]</span> буюу <span class="math display">\[
+\begin{aligned}
+&amp;\rho^k\big[(f(\cos\varphi, \sin\varphi)\cos\varphi + g(\cos\varphi, \sin\varphi)\sin\varphi)\,d\rho + \\
+&amp;\quad + \rho(-f(\cos\varphi, \sin\varphi)\sin\varphi + g(\cos\varphi, \sin\varphi)\cos\varphi)\,d\varphi\big] = 0,
+\end{aligned}
+\]</span> энд <span class="math inline">\(k\)</span> — <span class="math inline">\(f(x, y)\)</span> ба <span class="math inline">\(g(x, y)\)</span> функцүүдийн нэгэн төрлийн зэрэг.</p>
+<p><span class="math inline">\(\rho^k\)</span>-д хураагаад тэгшитгэлийг <span class="math display">\[
+F(\varphi)\,d\rho - \rho G(\varphi)\,d\varphi = 0
+\]</span> хэлбэрээр дахин бичье. Энд <span class="math display">\[
+\begin{aligned}
+F(\varphi) &amp;= f(\cos\varphi, \sin\varphi)\cos\varphi + g(\cos\varphi, \sin\varphi)\sin\varphi, \\
+G(\varphi) &amp;= f(\cos\varphi, \sin\varphi)\sin\varphi - g(\cos\varphi, \sin\varphi)\cos\varphi.
+\end{aligned}
+\]</span> <span class="math inline">\(f(x, y)\)</span> ба <span class="math inline">\(g(x, y)\)</span> функцүүд нь бүх <span class="math inline">\(\varphi \in [0, 2\pi]\)</span>-ийн хувьд <span class="math inline">\(F(\varphi) \ne 0\)</span> байхаар өгөгдсөн гэж үзье.</p>
+<p>Өмнөх тэгшитгэлийг интегралчилбал <span class="math display">\[
+\rho(\varphi) = \rho_0 \exp\left[\int_0^\varphi \frac{G(t)}{F(t)}\,dt\right]
+\]</span> болно. Эндээс хэрэв <span class="math inline">\(\displaystyle\int_0^\varphi \frac{G(t)}{F(t)}\,dt\)</span> нь <span class="math inline">\(2\pi\)</span> үетэй үелэх функц бол — энэ нь <span class="math inline">\(\displaystyle\int_0^{2\pi} \frac{G(t)}{F(t)}\,dt = 0\)</span> үед биелэх ба — анхны тэгшитгэлийн бүх интеграл муруйнууд битүү муруй байна гэж гарна.</p>
+</section>
+</div>
+<div id="p1-62" class="book-example">
+<section id="бодлого-1.62" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.62">Бодлого 1.62</h3>
+<p><span class="math inline">\(\dfrac{dy}{dx} = \dfrac{4x^6 - y^4}{2x^4 y}\)</span> тэгшитгэл квазинэгэн төрлийн болохыг шалгаад түүнийг бод.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(x\)</span> нь <span class="math inline">\(\alpha\)</span> жинтэй, <span class="math inline">\(y\)</span> нь <span class="math inline">\(\beta\)</span> жинтэй байг. Өгөгдсөн тэгшитгэл квазинэгэн төрлийн байхын тулд <span class="math display">\[
+\frac{4\lambda^{6\alpha}x^6 - \lambda^{4\beta}y^4}{2\lambda^{4\alpha+\beta}x^4 y} = \lambda^{\beta-\alpha}\frac{4x^6 - y^4}{2x^4 y},
+\]</span> өөрөөр хэлбэл <span class="math inline">\(6\alpha - 4\alpha - \beta = 4\beta - 4\alpha - \beta = \beta - \alpha\)</span> тэгшитгэлийн систем нийцтэй байх шаардлагатай. Энэ системийг бодвол түүний шийдүүд нь <span class="math inline">\(2\beta - 3\alpha = 0\)</span> харьцаагаар холбогдсон дурын <span class="math inline">\((\alpha, \beta)\)</span> хос тоонууд болохыг олно. Ийнхүү анхны тэгшитгэл квазинэгэн төрлийн байна. Тэрээр <span class="math inline">\(y = ux^{3/2}\)</span> орлуулгын тусламжтайгаар хувьсагч нь ялгагдах тэгшитгэлд шилжинэ. Үнэндээ, дурдсан орлуулгыг анхны тэгшитгэлд хийвэл <span class="math display">\[
+\frac{du}{dx}x^{3/2} + \frac{3}{2}x^{1/2}u = \frac{4x^6 - u^4 x^6}{2x^4 u x^{3/2}}, \qquad x\frac{du}{dx} + \frac{3}{2}u = \frac{4 - u^4}{2u};
+\]</span> <span class="math display">\[
+\frac{2u\,du}{(u^2 + 4)(u^2 - 1)} + \frac{dx}{x} = 0, \qquad u \ne \pm 1;
+\]</span> <span class="math display">\[
+\ln\frac{|u^2 - 1|}{u^2 + 4} + 5\ln|x| = \ln C_1, \qquad \frac{u^2 - 1}{u^2 + 4}x^5 = C, \quad C \in \mathbf{R}.
+\]</span> <span class="math inline">\(y = ux^{3/2}\)</span> орлуулгын дагуу <span class="math inline">\(u^2 = \dfrac{y^2}{x^3}\)</span> тул <span class="math display">\[
+\frac{y^2 - x^3}{y^2 + 4x^3}x^5 = C.
+\]</span></p>
+</section>
+</div>
+<div id="p1-63" class="book-example">
+<section id="бодлого-1.63" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.63">Бодлого 1.63</h3>
+<p>Ямар <span class="math inline">\(p\)</span> ба <span class="math inline">\(q\)</span>-ийн утгад <span class="math display">\[
+\frac{dy}{dx} = ax^p + by^q
+\]</span> тэгшитгэл квазинэгэн төрлийн байх вэ? <span class="math display">\[
+\frac{dy}{dx} = -2x^p + y^2
+\]</span> тэгшитгэлийг квазинэгэн төрлийн гэж мэдэгдэж байгаа бол бод.</p>
+<p><strong>Бодолт.</strong> Хэрэв зарим <span class="math inline">\(\alpha\)</span> ба <span class="math inline">\(\beta\)</span>-ийн хувьд <span class="math display">\[
+a\lambda^{\alpha p}x^p + b\lambda^{\beta q}y^q = \lambda^{\beta - \alpha}(ax^p + by^q)
+\]</span> тэнцэтгэл биелж байвал өгөгдсөн тэгшитгэл квазинэгэн төрлийн байна.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> Энэ нь <span class="math inline">\(p\alpha = q\beta = \beta - \alpha\)</span> үед, өөрөөр хэлбэл <span class="math inline">\(p = q(p + 1)\)</span> буюу <span class="math inline">\(\dfrac{1}{q} - \dfrac{1}{p} = 1\)</span> үед боломжтой. Эндээс <span class="math inline">\(\dfrac{dy}{dx} = -2x^p + y^2\)</span> тэгшитгэл нь зөвхөн <span class="math inline">\(p = -2\)</span> үед квазинэгэн төрлийн байна гэж гарна. Энэ тохиолдолд тэгшитгэл <span class="math inline">\(\dfrac{dy}{dx} = -\dfrac{2}{x^2} + y^2\)</span> хэлбэртэй болох ба <span class="math inline">\(y = u \cdot x^{\beta/\alpha} = \dfrac{u}{x}\)</span> орлуулгаар хувьсагч нь ялгагдах тэгшитгэлд шилжинэ: <span class="math display">\[
+\frac{1}{x}\frac{du}{dx} - \frac{u}{x^2} = -\frac{2}{x^2} + \frac{u^2}{x^2}, \qquad x\frac{du}{dx} = u^2 + u - 2.
+\]</span> Гарсан тэгшитгэлийг бодъё. <span class="math inline">\(u^2 + u - 2\)</span> квадрат гурван гишүүнтийн язгуур болох <span class="math inline">\(u = 1\)</span> ба <span class="math inline">\(u = -2\)</span> нь энэ тэгшитгэлийн шийдүүд болно. Түүний бусад шийдүүдийг олъё: <span class="math display">\[
+\frac{du}{(u - 1)(u + 2)} = \frac{dx}{x}, \qquad \frac{1}{3}\ln\left|\frac{u - 1}{u + 2}\right| = \ln|x| + \frac{1}{3}\ln C_1,
+\]</span> <span class="math display">\[
+\frac{u - 1}{u + 2} = Cx^3, \qquad C \in \mathbf{R}.
+\]</span> <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> хувьсагч руу шилжвэл<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> <span class="math display">\[
+\frac{yx - 1}{yx + 2} = Cx^3, \quad y = -\frac{2}{x}, \qquad \text{буюу} \qquad y = \frac{1 + 2Cx^3}{x(1 - Cx^3)} \quad \text{ба} \quad y = -\frac{2}{x}.
+\]</span></p>
+</section>
+</div>
+<div id="p1-64" class="book-example">
+<section id="бодлого-1.64" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.64">Бодлого 1.64</h3>
+<p><span class="math display">\[
+x^2\frac{dy}{dx} = \frac{y^2}{2} - \sqrt{5x^4 + y^4 + x^2 y^2}
+\]</span> тэгшитгэлийн интеграл муруйнууд нь <span class="math inline">\(y = 2x\)</span> шулуунтай <span class="math inline">\(45^\circ\)</span> өнцгөөр огтлолцохыг батал.</p>
+<p><strong>Бодолт.</strong> Нэгэн төрлийн <span class="math inline">\(\dfrac{dy}{dx} = f\left(\dfrac{y}{x}\right)\)</span> тэгшитгэлийн хувьд интеграл муруйнууд <span class="math inline">\(y = kx\)</span> цацрагтай огтлолцох өнцгийн тангенсийг бодоход хялбар. <span class="math inline">\(M\)</span> нь ямар нэг интеграл муруйн <span class="math inline">\(y = kx\)</span> шулуунтай огтлолцох цэг (<a href="#f16">Зураг 16</a>), <span class="math inline">\(\beta\)</span> нь <span class="math inline">\(M\)</span> цэгт уг интеграл муруйд татсан шүргэгч шулуун ба абсциссын тэнхлэгийн хоорондох өнцгийн хэмжээ байг.</p>
+<div id="f16" class="book-figure">
+<p><img src="../images/fig-16.png" class="img-fluid" alt="x, y тэнхлэг бүхий координатын системд эх O цэгээс гарсан y = kx шулуун (x тэнхлэгийн эерэг чиглэлтэй α өнцөг үүсгэнэ), түүнийг M(x_0; y_0) цэгээр огтолж буй интеграл муруй, мөн M цэгт татсан шүргэгч шулуун (x тэнхлэгийн эерэг чиглэлтэй β мохоо өнцөг үүсгэнэ) болон шүргэгч ба y = kx шулууны хоорондох φ өнцгийг харуулсан байна." width="306"></p>
+<p><strong>Зураг 16.</strong> Интеграл муруй ба <span class="math inline">\(y = kx\)</span> шулууны хоорондох <span class="math inline">\(\varphi\)</span> өнцөг.</p>
+</div>
+<p>Тэгвэл интеграл муруйн шүргэгч ба <span class="math inline">\(y = kx\)</span> шулууны хоорондох <span class="math inline">\(\varphi\)</span> өнцөг нь <span class="math inline">\(\beta - \alpha\)</span>-тай тэнцүү; иймд <span class="math display">\[
+\operatorname{tg}\varphi = \operatorname{tg}(\beta - \alpha) = \frac{\operatorname{tg}\beta - \operatorname{tg}\alpha}{1 + \operatorname{tg}\beta\operatorname{tg}\alpha}.
+\]</span> <span class="math inline">\(M(x_0; y_0)\)</span> цэг нь <span class="math inline">\(y = kx\)</span> шулуун дээр оршино; тиймээс <span class="math display">\[
+\operatorname{tg}\beta = \left.\frac{dy}{dx}\right|_M = f\left(\frac{y_0}{x_0}\right) = f(k).
+\]</span> Ийнхүү <span class="math inline">\(\operatorname{tg}\varphi = \dfrac{f(k) - k}{1 + kf(k)}\)</span>. Анхны тэгшитгэлийг <span class="math display">\[
+\frac{dy}{dx} = \frac{y^2}{2x^2} - \sqrt{5 + \left(\frac{y}{x}\right)^4 + \left(\frac{y}{x}\right)^2}
+\]</span> хэлбэрээр бичье. Энэ тэгшитгэлийн хувьд <span class="math display">\[
+f\left(\frac{y}{x}\right) = \frac{1}{2}\left(\frac{y}{x}\right)^2 - \sqrt{5 + \left(\frac{y}{x}\right)^4 + \left(\frac{y}{x}\right)^2}.
+\]</span> Иймд <span class="math inline">\(f(k) = \dfrac{k^2}{2} - \sqrt{5 + k^4 + k^2}\)</span>. Анхны тэгшитгэлийн интеграл муруйнууд <span class="math inline">\(y = 2x\)</span> шулуунтай огтлолцох өнцгийн тангенсийг гаргасан томьёогоор бодъё: <span class="math display">\[
+\operatorname{tg}\varphi = \frac{f(k) - k}{1 + kf(k)} = \frac{f(2) - 2}{1 + 2f(2)} = \frac{-3 - 2}{1 + 2(-3)} = 1.
+\]</span> Тиймээс <span class="math inline">\(\varphi = \pi/4\)</span> бөгөөд батлах зүйл батлагдав.</p>
+</section>
+</div>
+<div id="p1-65" class="book-example">
+<section id="бодлого-1.65" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.65">Бодлого 1.65</h3>
+<p><span class="math display">\[
+xy\frac{dy}{dx} + x^2 = 2y^2
+\]</span> тэгшитгэлийг бодохгүйгээр түүний интеграл муруйнуудыг ойролцоогоор байгуул.</p>
+<p><strong>Бодолт.</strong> Өмнөх бодлогыг бодох үед нэгэн төрлийн <span class="math inline">\(\dfrac{dy}{dx} = f\left(\dfrac{y}{x}\right)\)</span> тэгшитгэлийн интеграл муруй ба түүнийг огтолж буй <span class="math inline">\(y = kx\)</span> цацрагийн хоорондох өнцгийн тангенсийг тодорхойлох томьёог гаргасан. Энэ томьёог нэгэн төрлийн тэгшитгэлийн интеграл муруйнуудыг ойролцоогоор байгуулахад хэрэглэдэг. Нэгэн төрлийн тэгшитгэлийн интеграл муруйнууд нь <span class="math inline">\(y = kx\)</span> цацрагийг нэг л ижил өнцгөөр огтолдог тул <span class="math inline">\(\dfrac{f(k) - k}{1 + kf(k)}\)</span> илэрхийллийн тэмдгийг <span class="math inline">\(k\)</span>-аас хамааруулан судалснаар <span class="math inline">\(\dfrac{dy}{dx} = f\left(\dfrac{y}{x}\right)\)</span> тэгшитгэлийн интеграл муруйнуудын төлөв байдлыг ойролцоогоор тодорхойлж болно.</p>
+<p>Бодож буй бодлогын тэгшитгэлийг <span class="math inline">\(\dfrac{dy}{dx} = \dfrac{2y}{x} - \dfrac{x}{y}\)</span> хэлбэрээр бичвэл <span class="math inline">\(f\left(\dfrac{y}{x}\right) = 2\dfrac{y}{x} - \dfrac{x}{y}\)</span>, <span class="math inline">\(f(k) = 2k - \dfrac{1}{k}\)</span> болно. Интеграл муруй <span class="math inline">\(y = kx\)</span> цацрагтай огтлолцох өнцгийн тангенс нь <span id="e4-3"><span class="math display">\[
+\operatorname{tg}\varphi = \frac{f(k) - k}{1 + kf(k)} = \frac{k - \dfrac{1}{k}}{1 + k\left(2k - \dfrac{1}{k}\right)} = \frac{k^2 - 1}{2k^3} \tag{3}
+\]</span></span> томьёогоор тодорхойлогдоно.</p>
+<p>Анхны тэгшитгэлд <span class="math inline">\(x\)</span>-ийг <span class="math inline">\(-x\)</span>-ээр эсвэл <span class="math inline">\(y\)</span>-ийг <span class="math inline">\(-y\)</span>-ээр солиход өөрчлөгдөхгүй. Иймд интеграл муруйнууд нь абсциссын ба ординатын тэнхлэгүүдийн хувьд тэгш хэмтэй байрлах ёстой. Тиймээс тэдгээрийг координатын системийн I мөчид байгуулахад, өөрөөр хэлбэл <a href="#e4-3">(3)</a> томьёог зөвхөн <span class="math inline">\(k &gt; 0\)</span>-ийн хувьд судлахад хангалттай. <span class="math inline">\(k\)</span>-ийн дурдсан утгуудын хувьд <span class="math inline">\(k &gt; 1\)</span> үед <span class="math inline">\(\operatorname{tg}\varphi &gt; 0\)</span>, харин <span class="math inline">\(0 &lt; k &lt; 1\)</span> үед <span class="math inline">\(\operatorname{tg}\varphi &lt; 0\)</span> байх ба <span class="math inline">\(k \to 0\)</span> үед <span class="math inline">\(\operatorname{tg}\varphi \to -\infty\)</span>; өөрөөр хэлбэл интеграл муруйнууд нь абсциссын тэнхлэгийг тэгш өнцгөөр огтолно.</p>
+<p>Хэрэв <span class="math inline">\(k = 1\)</span> бол <span class="math inline">\(\operatorname{tg}\varphi = 0\)</span>; тиймээс <span class="math inline">\(y = x\)</span>, <span class="math inline">\(x &gt; 0\)</span> цацраг нь интеграл муруй болно. <span class="math inline">\(k\)</span>-ийн өөр хэд хэдэн утгыг авч үзсэнээр анхны тэгшитгэлийн интеграл муруйнуудыг ойролцоогоор байгуулахад хангалттай мэдээлэл гарна (<a href="#f17">Зураг 17</a>).</p>
+<div id="f17" class="book-figure">
+<p><img src="../images/fig-17.png" class="img-fluid" alt="x, y тэнхлэг, O эх цэг бүхий хавтгайд x ба y тэнхлэгүүдийн хувьд тэгш хэмтэй байрлах интеграл муруйнууд. y = x ба y = -x шулуунууд нь интеграл муруйнууд бөгөөд |y| > |x| мужуудад O цэгээс гарч y тэнхлэг рүү дөхөн өгсөж/уруудаж буй муруйнууд, харин |y| < |x| мужуудад O цэгээс гарч x тэнхлэгийг тэгш өнцгөөр огтлон эргээд O цэгт ирдэг дэлбээ (гогцоо) маягийн хаалттай муруйнууд дүрслэгдсэн байна." width="396"></p>
+<p><strong>Зураг 17.</strong> Бодлого 1.65-ын тэгшитгэлийн интеграл муруйнууд; <span class="math inline">\(y = \pm x\)</span> нь мөн интеграл муруй.</p>
+</div>
+</section>
+</div>
+<div id="p1-66" class="book-example">
+<section id="бодлого-1.66" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-1.66">Бодлого 1.66</h3>
+<p><span class="math display">\[
+x\frac{dy}{dx} = y + \sqrt{y^2 + \frac{y^3}{x}}
+\]</span> тэгшитгэлийг бодохгүйгээр түүний интеграл муруйнуудыг ойролцоогоор байгуул.</p>
+<p><strong>Бодолт.</strong> Өгөгдсөн тэгшитгэл нь <span class="math inline">\(\dfrac{y}{x} + 1 \geqslant 0\)</span> мужид тодорхойлогдоно. Энэ тэгшитгэлийг <span class="math inline">\(x &gt; 0\)</span> үед <span class="math display">\[
+\frac{dy}{dx} = \frac{y}{x} + \sqrt{\frac{y^2}{x^2} + \frac{y^3}{x^3}}
+\]</span> хэлбэрээр дахин бичиж авч үзье. Энэ тохиолдолд <span class="math display">\[
+f\left(\frac{y}{x}\right) = \frac{y}{x} + \sqrt{\frac{y^2}{x^2} + \frac{y^3}{x^3}}, \qquad f(k) = k + \sqrt{k^2 + k^3}.
+\]</span> Тиймээс интеграл муруйнууд нь <span class="math inline">\(y = kx\)</span>, <span class="math inline">\(x &gt; 0\)</span> цацрагийг <span class="math display">\[
+\operatorname{tg}\varphi = \frac{|k|\sqrt{1 + k}}{1 + k^2 + k\sqrt{k^2 + k^3}}
+\]</span> байх <span class="math inline">\(\varphi\)</span> өнцгөөр огтолно.</p>
+<p>Энэ томьёоноос <span class="math inline">\(y = 0\)</span> ба <span class="math inline">\(y = -x\)</span>, <span class="math inline">\(x &gt; 0\)</span> цацрагууд (<span class="math inline">\(k = 0\)</span> ба <span class="math inline">\(k = -1\)</span> үед) нь анхны тэгшитгэлийн интеграл муруйнууд болдог нь харагдаж байна. <span class="math display">\[
+g(k) = \frac{|k|\sqrt{1 + k}}{1 + k^2 + k\sqrt{k^2 + k^3}}
+\]</span> функцийг <span class="math inline">\((-1, 0)\)</span> ба <span class="math inline">\((0, +\infty)\)</span> завсруудад судалснаар анхны тэгшитгэлийн бусад интеграл муруйнуудыг байгуулахад хялбар (<a href="#f18">Зураг 18</a>).</p>
+<div id="f18" class="book-figure">
+<p><img src="../images/fig-18.png" class="img-fluid" alt="x > 0 хагас хавтгай дахь интеграл муруйнууд (x, y тэнхлэг, O эх цэг). y = 0 (x > 0) ба y = -x (x > 0) цацрагууд нь интеграл муруйнууд. I мөчид O цэгээс x тэнхлэгт шүргэх маягаар гарч дээш огцом мурийсан гурван муруй, IV мөчид y = 0 ба y = -x цацрагуудын хооронд O цэгээс гарч доош буун y = -x шулуунд дөхөх гурван муруй зурагдсан байна." width="259"></p>
+<p><strong>Зураг 18.</strong> Бодлого 1.66-ийн тэгшитгэлийн <span class="math inline">\(x &gt; 0\)</span> хагас хавтгай дахь интеграл муруйнууд.</p>
+</div>
+<p><span class="math inline">\(x &lt; 0\)</span> байг, тэгвэл<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> <span class="math display">\[
+f\left(\frac{y}{x}\right) = \frac{y}{x} - \sqrt{\frac{y^2}{x^2} + \frac{y^3}{x^3}}, \qquad f(k) = k - \sqrt{k^2 + k^3}
+\]</span> бөгөөд интеграл муруйнууд нь <span class="math inline">\(y = kx\)</span>, <span class="math inline">\(x &lt; 0\)</span> цацрагийг <span class="math display">\[
+\operatorname{tg}\varphi = \frac{-|k|\sqrt{1 + k}}{1 + k^2 - k\sqrt{k^2 + k^3}}
+\]</span> байх <span class="math inline">\(\varphi\)</span> өнцгөөр огтолно.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
+<p><span class="math inline">\(y = 0\)</span> ба <span class="math inline">\(y = -x\)</span> (<span class="math inline">\(x &lt; 0\)</span>) цацрагууд нь анхны тэгшитгэлийн интеграл муруйнууд болно. Бусад интеграл муруйнуудыг <span class="math display">\[
+g(k) = \frac{-|k|\sqrt{1 + k}}{1 + k^2 - k|k|\sqrt{1 + k}}
+\]</span> функцийг <span class="math inline">\((-1, 0)\)</span> ба <span class="math inline">\((0, +\infty)\)</span> завсруудад судалж байгуулъя.</p>
+<p><span class="math inline">\(g(k)\)</span> функцийн хуваарь дахь илэрхийлэл нь <span class="math inline">\(k &gt; 0\)</span> үед тэгтэй тэнцүү болж болохыг тэмдэглэе: <span class="math display">\[
+1 + k^2 = k^2\sqrt{1 + k}, \qquad 1 + 2k^2 + k^4 = k^4 + k^5, \qquad k^5 - 2k^2 - 1 = 0.
+\]</span></p>
+<p><span class="math inline">\(z = k^5 - 2k^2 - 1\)</span> функцийг судалж (эсвэл графикаар), <span class="math inline">\(k^5 - 2k^2 - 1 = 0\)</span> тэгшитгэл нь ганц эерэг <span class="math inline">\(k = k_0\)</span> язгууртай болохыг тогтооход хялбар. Иймээс анхны тэгшитгэлийн интеграл муруйнууд нь <span class="math inline">\(y = k_0 x\)</span>, <span class="math inline">\(x &lt; 0\)</span> цацрагийг тэгш өнцгөөр огтолно. Шаардлагатай бол <span class="math inline">\(g(k)\)</span> функцийн утгыг <span class="math inline">\(k \in (-1, 0) \cup (0, +\infty)\)</span> муж дахь өөр хэд хэдэн цэгт бодож, <span class="math inline">\(x &lt; 0\)</span> үед анхны тэгшитгэлийн интеграл муруйнуудыг ойролцоогоор байгуулахад хангалттай мэдээллийг гаргаж авна (<a href="#f19">Зураг 19</a>). Интеграл муруйнуудын бүх хавтгай дээрх төлөв байдлыг <a href="#f20">Зураг 20</a>-д үзүүлэв.</p>
+<div id="f19" class="book-figure">
+<p><img src="../images/fig-19.png" class="img-fluid" alt="x < 0 хагас хавтгай дахь интеграл муруйнууд (x, y тэнхлэг, O эх цэг). y = 0 (x < 0) ба y = -x (x < 0) цацрагууд нь интеграл муруйнууд. II мөчид y = 0 ба y = -x цацрагуудын хооронд O цэгээс гарч y = -x шулуунд дөхөн өгсөх гурван муруй, харин III мөчид O цэгээс x тэнхлэгийн доогуур гарч, y = k_0 x цацрагийг тэгш өнцгөөр огтлон эргээд O цэгт y тэнхлэгийн талаас ирдэг гогцоо хэлбэртэй гурван муруй зурагдсан байна." width="282"></p>
+<p><strong>Зураг 19.</strong> Бодлого 1.66-ийн тэгшитгэлийн <span class="math inline">\(x &lt; 0\)</span> хагас хавтгай дахь интеграл муруйнууд.</p>
+</div>
+<div id="f20" class="book-figure">
+<p><img src="../images/fig-20.png" class="img-fluid" alt="Зураг 18 ба зураг 19-ийг нэгтгэн бүх xOy хавтгай дээрх интеграл муруйнуудын төлөв байдлыг харуулсан байна (y = -x ба y = 0 шулуунууд бүхэлдээ интеграл муруйнууд, I мөчид дээш мурийсан муруйнууд, IV ба II мөчүүдэд y = -x шулуунд дөхөх муруйнууд, III мөчид y = k_0 x цацрагийг тэгш өнцгөөр огтолсон гогцоо муруйнууд)." width="408"></p>
+<p><strong>Зураг 20.</strong> Бодлого 1.66-ийн тэгшитгэлийн бүх хавтгай дахь интеграл муруйнууд.</p>
+</div>
+</section>
+</div>
+
+
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд <span class="math inline">\((z - 2t)^3 = C(z - t)\)</span> гэж квадрат зэргийг орхигдуулан хэвлэснийг засав.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд илтгэгчийн өмнөх хасах тэмдгийг орхигдуулан хэвлэснийг засав.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын эхний мөр дэх <span class="math inline">\((\cos d\rho - \rho\sin\varphi\,\rho\varphi)\)</span> гэсэн хэвлэлтийн алдааг <span class="math inline">\((\cos\varphi\,d\rho - \rho\sin\varphi\,d\varphi)\)</span> болгон засав.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд эхний гишүүний коэффициентыг <span class="math inline">\(a\)</span>-ийн оронд <span class="math inline">\(\alpha\)</span> гэж хэвлэснийг засав.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд <span class="math inline">\(\frac{1}{3}\)</span> үржигдэхүүнээс ангижрахдаа <span class="math inline">\(\ln|x|\)</span>-ийг 3-аар үржүүлэлгүй орхигдуулан <span class="math inline">\(\frac{u-1}{u+2} = C|x|\)</span>, <span class="math inline">\(\frac{yx-1}{yx+2} = Cx\)</span>, <span class="math inline">\(y = \frac{1+2Cx}{x(1-Cx)}\)</span> гэж хэвлэснийг <span class="math inline">\(Cx^3\)</span> болгон засав.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд <span class="math inline">\(f\left(\frac{y}{k}\right) = \frac{y}{y} - \sqrt{\frac{y^2}{x^2} + \frac{y^3}{x^3}}\)</span> гэж хэвлэлтийн алдаатай байсныг засав.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд <span class="math inline">\(\operatorname{tg}\psi\)</span> гэж хэвлэснийг <span class="math inline">\(\operatorname{tg}\varphi\)</span> болгон засав.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
+// (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
+document.addEventListener("DOMContentLoaded", function () {
+  if (!window.tippy) return;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const pages = {};
+  const here = location.href.split("#")[0];
+
+  function page(url) {
+    if (url === here) return Promise.resolve(document);
+    if (!pages[url]) {
+      pages[url] = fetch(url).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      }).then(function (t) { return new DOMParser().parseFromString(t, "text/html"); });
+      pages[url].catch(function () { delete pages[url]; });
+    }
+    return pages[url];
+  }
+
+  function preview(doc, id) {
+    let el = doc.getElementById(id);
+    if (!el) return null;
+    if (id.startsWith("int-")) el = el.closest("p") || el;
+    const box = document.createElement("div");
+    box.className = "xref-preview";
+    box.appendChild(document.importNode(el, true));
+    box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
+    box.querySelectorAll("[id]").forEach(function (n) {
+      if (!n.closest("svg")) n.removeAttribute("id");
+    });
+    return box;
+  }
+
+  document.querySelectorAll('main a[href*="#"]').forEach(function (a) {
+    const id = decodeURIComponent(a.hash.slice(1));
+    if (!isTarget.test(id) || a.origin !== location.origin) return;
+    const url = a.href.split("#")[0];
+    let ready = false, loading = false;
+    window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+      interactive: true, interactiveBorder: 10, placement: "bottom-start",
+      appendTo: function () { return document.body; },
+      touch: false,
+      onShow: function (tip) {
+        if (ready) return;
+        if (!loading) {
+          loading = true;
+          page(url).then(function (doc) {
+            const box = preview(doc, id);
+            if (!box) return;
+            tip.setContent(box);
+            ready = true;
+            if (a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () {}).finally(function () { loading = false; });
+        }
+        return false;
+      },
+      onMount: function (tip) {
+        // Бусад хуудаснаас авсан томьёог зурна
+        const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
+          return !m.querySelector("mjx-container");
+        });
+        if (!raw || !window.MathJax || !MathJax.typeset) return;
+        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        try {
+          MathJax.typeset([tip.popper]);
+          done();
+        } catch (e) {
+          MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
+        }
+      }
+    });
+  });
+});
+
+// Мөрөнд багтахгүй урт томьёог (утасны дэлгэцэд) дотор нь гүйлгэдэг болгоно.
+window.addEventListener("load", function () {
+  const main = document.querySelector("main");
+  if (!main || !window.MathJax || !MathJax.startup) return;
+  function mark() {
+    const all = Array.from(main.querySelectorAll("span.math.inline"));
+    all.forEach(function (m) { m.classList.remove("math-wide"); });
+    const wide = all.filter(function (m) {
+      const c = m.querySelector("mjx-container"), box = m.closest("p, li, td, th, div");
+      if (!c || !box || m.closest("table")) return false;
+      const edge = box.getBoundingClientRect().right + 2;
+      return Array.from(c.querySelectorAll("mjx-math, mjx-math > *")).concat(c).some(function (e) {
+        return e.getBoundingClientRect().right > edge;
+      });
+    });
+    wide.forEach(function (m) { m.classList.add("math-wide"); });
+  }
+  MathJax.startup.promise.then(mark);
+  let width = window.innerWidth, timer;
+  window.addEventListener("resize", function () {
+    if (window.innerWidth === width) return;
+    width = window.innerWidth;
+    clearTimeout(timer);
+    timer = setTimeout(mark, 300);
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Харанхуй горим");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Харанхуй горим");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Хууллаа!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Хууллаа!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(шинэ tab-д нээгдэнэ)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Гүйлгэж үзэх код","output":"Гүйлгэж үзэх үр дүн"};
+  </script>
+<nav class="page-navigation" aria-label="Өмнөх ба дараах хуудас">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/ch1-sec03.html" class="pagination-link" aria-label="§ 3. Нэгдүгээр эрэмбийн дифференциал тэгшитгэлд хүргэх бодлогууд">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">§ 3. Нэгдүгээр эрэмбийн дифференциал тэгшитгэлд хүргэх бодлогууд</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/ch1-sec05.html" class="pagination-link" aria-label="§ 5. Нэгдүгээр эрэмбийн шугаман тэгшитгэл">
+        <span class="nav-page-text">§ 5. Нэгдүгээр эрэмбийн шугаман тэгшитгэл</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

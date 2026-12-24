@@ -1,0 +1,1703 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>§ 25. Шугаман нэгэн төрлийн дифференциал тэгшитгэлийн системийн шийдийн тогтвортой байдал – Дифференциал тэгшитгэл</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/ch5-sec26.html" rel="next">
+<link href="../chapters/ch5-sec24.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Олдсонгүй",
+    "search-matching-documents-text": "хуудас олдлоо",
+    "search-copy-link-title": "Хайлтын холбоосыг хуулах",
+    "search-hide-matches-text": "Нэмэлт илэрцийг нуух",
+    "search-more-match-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-more-matches-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-clear-button-title": "Арилгах",
+    "search-text-placeholder": "Хайх",
+    "search-detached-cancel-button-title": "Болих",
+    "search-submit-button-title": "Хайх",
+    "search-label": "Хайх"
+  }
+}</script>
+<meta name="robots" content="noindex, nofollow">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Үндсэн агуулга руу очих</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Хэрэгслийн мөр">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Гарчгийг нээх, хаах" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Байрлал"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch5-sec24.html">5. Дифференциал тэгшитгэлийн шийдийн тогтвортой байдал</a></li><li class="breadcrumb-item"><a href="../chapters/ch5-sec25.html">§ 25. Шугаман нэгэн төрлийн дифференциал тэгшитгэлийн системийн шийдийн тогтвортой байдал</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Хайх" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Номын гарчиг">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Дифференциал тэгшитгэл</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Харанхуй горим" aria-label="Харанхуй горим"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Хайх"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/intro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Оршил</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">1. Нэгдүгээр эрэмбийн дифференциал тэгшитгэл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 1. Ерөнхий ойлголт ба тодорхойлолтууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 2. Хувьсагч нь ялгагдах дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 3. Нэгдүгээр эрэмбийн дифференциал тэгшитгэлд хүргэх бодлогууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 4. Нэгэн төрлийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 5. Нэгдүгээр эрэмбийн шугаман тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 6. Бүтэн дифференциалт тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 7. Кошийн бодлогын шийдийн орших ба цор ганц байх нь</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-sec08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 8. Уламжлалын хувьд бодогдоогүй дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch1-exercises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Бүлэг 1. Бие даан бодох бодлогууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">2. Өндөр эрэмбийн дифференциал тэгшитгэл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-sec09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 9. Квадратураар бодогдох тэгшитгэлүүд. Эрэмбийг нь бууруулж болох тэгшитгэлүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-sec10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 10. Шугаман дифференциал тэгшитгэлийн ерөнхий шинж чанарууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-sec11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 11. Шугаман нэгэн төрлийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-sec12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 12. Шугаман нэгэн төрлийн бус тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-sec13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 13. Тогтмол коэффициенттэй шугаман нэгэн төрлийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-sec14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 14. Тогтмол коэффициенттэй шугаман нэгэн төрлийн бус тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch2-exercises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Бүлэг 2. Бие даан бодох бодлогууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">3. Хоёрдугаар эрэмбийн шугаман дифференциал тэгшитгэл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch3-sec15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 15. Тэгшитгэлийн хувиргалтууд ба тэдгээрийн шийдийн шинж чанарууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch3-sec16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 16. Дифференциал тэгшитгэлийг зэрэгт цуваагаар интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch3-sec17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 17. Гипергеометр тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch3-sec18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 18. Бесселийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch3-sec19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 19. Захын нөхцөлтэй бодлогууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch3-exercises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Бүлэг 3. Бие даан бодох бодлогууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">4. Дифференциал тэгшитгэлийн систем</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch4-sec20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 20. Нормал ба симметр хэлбэрийн системийн онолын ерөнхий асуудлууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch4-sec21.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 21. Шугаман дифференциал тэгшитгэлийн нэгэн төрлийн систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch4-sec22.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 22. Тогтмол коэффициенттэй шугаман систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch4-sec23.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 23. Шугаман нэгэн төрлийн бус систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch4-exercises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Бүлэг 4. Бие даан бодох бодлогууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">5. Дифференциал тэгшитгэлийн шийдийн тогтвортой байдал</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch5-sec24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 24. Шийдийн тогтвортой байдлын ойлголт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch5-sec25.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">§ 25. Шугаман нэгэн төрлийн дифференциал тэгшитгэлийн системийн шийдийн тогтвортой байдал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch5-sec26.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 26. Эхний ойролцооллоор тогтвортой байдлыг шинжлэх шинжүүр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch5-sec27.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 27. Ляпуновын функцийн аргаар тогтвортой байдлыг судлах нь</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch5-sec28.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§ 28. Фазын хавтгай</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch5-exercises.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Бүлэг 5. Бие даан бодох бодлогууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Нэмэлт</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/supplement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Нэмэлт. Нэгдүгээр эрэмбийн тухайн уламжлалт дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Бодлогын хариу</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ans-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1-р бүлгийн бодлогын хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ans-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2-р бүлгийн бодлогын хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ans-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3-р бүлгийн бодлогын хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ans-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4-р бүлгийн бодлогын хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ans-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5-р бүлгийн бодлогын хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ans-A.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Нэмэлтийн бодлогын хариу</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Ном зүй</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Нэр томьёоны толь</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#бодолттой-бодлогууд" id="toc-бодолттой-бодлогууд" class="nav-link active" data-scroll-target="#бодолттой-бодлогууд">Бодолттой бодлогууд</a>
+  <ul class="collapse">
+  <li><a href="#бодлого-5.5" id="toc-бодлого-5.5" class="nav-link" data-scroll-target="#бодлого-5.5">Бодлого 5.5</a></li>
+  <li><a href="#бодлого-5.6" id="toc-бодлого-5.6" class="nav-link" data-scroll-target="#бодлого-5.6">Бодлого 5.6</a></li>
+  <li><a href="#бодлого-5.7" id="toc-бодлого-5.7" class="nav-link" data-scroll-target="#бодлого-5.7">Бодлого 5.7</a></li>
+  <li><a href="#бодлого-5.8" id="toc-бодлого-5.8" class="nav-link" data-scroll-target="#бодлого-5.8">Бодлого 5.8</a></li>
+  <li><a href="#бодлого-5.9" id="toc-бодлого-5.9" class="nav-link" data-scroll-target="#бодлого-5.9">Бодлого 5.9</a></li>
+  <li><a href="#бодлого-5.10" id="toc-бодлого-5.10" class="nav-link" data-scroll-target="#бодлого-5.10">Бодлого 5.10</a></li>
+  <li><a href="#бодлого-5.11" id="toc-бодлого-5.11" class="nav-link" data-scroll-target="#бодлого-5.11">Бодлого 5.11</a></li>
+  <li><a href="#бодлого-5.12" id="toc-бодлого-5.12" class="nav-link" data-scroll-target="#бодлого-5.12">Бодлого 5.12</a></li>
+  <li><a href="#бодлого-5.13" id="toc-бодлого-5.13" class="nav-link" data-scroll-target="#бодлого-5.13">Бодлого 5.13</a></li>
+  <li><a href="#бодлого-5.14" id="toc-бодлого-5.14" class="nav-link" data-scroll-target="#бодлого-5.14">Бодлого 5.14</a></li>
+  <li><a href="#бодлого-5.15" id="toc-бодлого-5.15" class="nav-link" data-scroll-target="#бодлого-5.15">Бодлого 5.15</a></li>
+  <li><a href="#бодлого-5.16" id="toc-бодлого-5.16" class="nav-link" data-scroll-target="#бодлого-5.16">Бодлого 5.16</a></li>
+  <li><a href="#бодлого-5.17" id="toc-бодлого-5.17" class="nav-link" data-scroll-target="#бодлого-5.17">Бодлого 5.17</a></li>
+  <li><a href="#бодлого-5.18" id="toc-бодлого-5.18" class="nav-link" data-scroll-target="#бодлого-5.18">Бодлого 5.18</a></li>
+  <li><a href="#бодлого-5.19" id="toc-бодлого-5.19" class="nav-link" data-scroll-target="#бодлого-5.19">Бодлого 5.19</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Байрлал"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch5-sec24.html">5. Дифференциал тэгшитгэлийн шийдийн тогтвортой байдал</a></li><li class="breadcrumb-item"><a href="../chapters/ch5-sec25.html">§ 25. Шугаман нэгэн төрлийн дифференциал тэгшитгэлийн системийн шийдийн тогтвортой байдал</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec25" class="quarto-section-identifier">§ 25. Шугаман нэгэн төрлийн дифференциал тэгшитгэлийн системийн шийдийн тогтвортой байдал</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><span class="math inline">\(t \geqslant t_0\)</span> үед тасралтгүй, зааглагдсан <span class="math inline">\(A(t)\)</span> матрицтай <span id="e25-1"><span class="math display">\[
+\frac{dx}{dt} = A(t)x \tag{1}
+\]</span></span> шугаман нэгэн төрлийн системийн шийдүүдийн тогтвортой эсвэл тогтворгүй байдал нь энэ системийн <span class="math inline">\(X(t, t_0)\)</span> матрицантын <span class="math inline">\(t \to +\infty\)</span> үеийн төлөвөөр тодорхойлогддог.</p>
+<div id="t25-1" class="book-theorem">
+<p><strong>Теорем.</strong> <a href="#e25-1">(1)</a> шугаман тэгшитгэлийн системийн <span class="math inline">\(x = \varphi(t)\)</span> шийд тогтвортой байх зайлшгүй бөгөөд хүрэлцээтэй нөхцөл нь энэ системийн <span class="math inline">\(X(t, t_0)\)</span> матрицант <span class="math inline">\(t \geqslant t_0\)</span> үед зааглагдсан байх явдал мөн; асимптот тогтвортой байх нөхцөл нь энэ матрицант <span class="math display">\[
+\lim_{t \to +\infty} X(t, t_0) = 0
+\]</span> нөхцөлийг хангах явдал, харин тогтворгүй байх нөхцөл нь энэ матрицант зааглагдаагүй байх явдал болно.</p>
+</div>
+<p><span class="math inline">\(X(t, t_0)\)</span> матрицант нь <span class="math inline">\(x(t_0)\)</span> анхны утгаас хамаардаггүй тул шугаман системийн шийдүүд бүгд нэгэн зэрэг тогтвортой эсвэл бүгд нэгэн зэрэг тогтворгүй байдаг. Үүнийг үндэслэн <a href="#e25-1">(1)</a> шугаман системийн шийдүүд тогтвортой, асимптот тогтвортой эсвэл тогтворгүй байхаас хамааран уг системийг өөрийг нь ихэвчлэн тогтвортой, асимптот тогтвортой эсвэл тогтворгүй гэж нэрлэдэг.</p>
+<p>Хэрэв <a href="#e25-1">(1)</a> тэгшитгэлийн системд <span class="math inline">\(A(t) = A\)</span> матриц нь <span class="math inline">\(t\)</span>-ээс хамаардаггүй, өөрөөр хэлбэл тогтмол байвал түүний шийдүүдийн тогтвортой байдлын нөхцөл нь <span class="math inline">\(A\)</span> матрицын хувийн утгуудаар тодорхойлогдоно.</p>
+<p>Дараах теорем хүчинтэй.</p>
+<div id="t25-2" class="book-theorem">
+<p><strong>Теорем.</strong> Тогтмол коэффициенттэй шугаман нэгэн төрлийн дифференциал тэгшитгэлийн системийн шийдүүд нь зөвхөн ба зөвхөн дараах тохиолдолд:</p>
+<ol type="1">
+<li>системийн матрицын хувийн утгуудын бодит хэсгүүд эерэг биш, тэгээд бодит хэсэг нь тэгтэй тэнцүү хувийн утгуудад матрицын Жорданы хэлбэрт нэг хэмжээст Жорданы нүднүүд харгалздаг, өөрөөр хэлбэл тийм утгуудад энгийн элементар хуваагчид харгалздаг үед <em>тогтвортой</em>;</li>
+<li>системийн матрицын хувийн утгуудын бодит хэсгүүд сөрөг үед <em>асимптот тогтвортой</em>;</li>
+<li>бодит хэсэг нь тэгтэй тэнцүү ядаж нэг хувийн утгад нэгээс их хэмжээст Жорданы нүд харгалздаг (тийм утгад энгийн бус элементар хуваагч харгалздаг) эсвэл системийн матрицын хувийн утгуудын дунд эерэг бодит хэсэгтэй ядаж нэг тоо байдаг үед <em>тогтворгүй</em> байна.</li>
+</ol>
+</div>
+<p><span class="math inline">\(A\)</span> матрицын хувийн утгуудын бодит хэсгүүд сөрөг байх, өөрөөр хэлбэл <span class="math inline">\(\dot{x} = Ax\)</span> шугаман дифференциал тэгшитгэлийн системийн шийдүүд асимптот тогтвортой байх нөхцөлийг дараах теорем илэрхийлдэг.</p>
+<div id="t25-3" class="book-theorem">
+<p><strong>Раус–Гурвицын теорем.</strong> <span class="math display">\[
+\lambda^n + a_1 \lambda^{n-1} + \dots + a_{n-1}\lambda + a_n = 0
+\]</span> тэгшитгэлийн бүх язгуурын бодит хэсэг сөрөг байх зайлшгүй бөгөөд хүрэлцээтэй нөхцөл нь Гурвицын матрицын <span class="math display">\[
+\begin{pmatrix}
+a_1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; \dots &amp; 0 \\
+a_3 &amp; a_2 &amp; a_1 &amp; 1 &amp; 0 &amp; \dots &amp; 0 \\
+a_5 &amp; a_4 &amp; a_3 &amp; a_2 &amp; a_1 &amp; \dots &amp; 0 \\
+\dots &amp; \dots &amp; \dots &amp; \dots &amp; \dots &amp; \dots &amp; \dots \\
+0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; \dots &amp; a_n
+\end{pmatrix}
+\]</span> бүх гол диагональ минорууд эерэг байх, өөрөөр хэлбэл <span class="math display">\[
+\Delta_1 = a_1 &gt; 0, \quad \Delta_2 = \begin{vmatrix} a_1 &amp; 1 \\ a_3 &amp; a_2 \end{vmatrix} &gt; 0, \quad \Delta_3 = \begin{vmatrix} a_1 &amp; 1 &amp; 0 \\ a_3 &amp; a_2 &amp; a_1 \\ a_5 &amp; a_4 &amp; a_3 \end{vmatrix} &gt; 0, \quad \dots,
+\]</span> <span class="math display">\[
+\Delta_n = a_n \Delta_{n-1} &gt; 0
+\]</span> байх явдал мөн.</p>
+</div>
+<section id="бодолттой-бодлогууд" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="бодолттой-бодлогууд">Бодолттой бодлогууд</h2>
+<div id="p5-5" class="book-example">
+<section id="бодлого-5.5" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.5">Бодлого 5.5</h3>
+<p><span class="math display">\[
+\frac{dx}{dt} = 2x - y, \quad \frac{dy}{dt} = x + 2y
+\]</span> тэгшитгэлийн системийн шийдүүдийг тогтвортой байдлын хувьд судал.</p>
+<p>Энэ системийн шийдүүдийн траекториудыг дүрслэн, траектори дагуух хөдөлгөөний чиглэлийг заа.</p>
+<p><strong>Бодолт.</strong> Характеристик тэгшитгэлийг зохиож бодъё: <span class="math inline">\(\lambda^2 - 4\lambda + 5 = 0\)</span>, <span class="math inline">\(\lambda_{1,2} = 2 \pm i\)</span>. Характеристик тэгшитгэлийн язгууруудын бодит хэсгүүд эерэг; тиймээс өгөгдсөн системийн шийдүүд тогтворгүй. Шийдүүдийн траекториудыг дүрслэхийн тулд туйлын координатын системд шилжье. Тэгшитгэлүүдэд <span class="math inline">\(x = \rho \cos\varphi\)</span>, <span class="math inline">\(y = \rho \sin\varphi\)</span> гэж орлуулбал <span class="math display">\[
+\begin{aligned}
+\frac{d\rho}{dt}\cos\varphi - \rho\sin\varphi\,\frac{d\varphi}{dt} &amp;= 2\rho\cos\varphi - \rho\sin\varphi, \\
+\frac{d\rho}{dt}\sin\varphi + \rho\cos\varphi\,\frac{d\varphi}{dt} &amp;= \rho\cos\varphi + 2\rho\sin\varphi
+\end{aligned}
+\]</span> болно. Энэ системийг <span class="math inline">\(\frac{d\rho}{dt}\)</span> ба <span class="math inline">\(\frac{d\varphi}{dt}\)</span>-ийн хувьд бодвол <span class="math inline">\(\frac{d\rho}{dt} = 2\rho\)</span>, <span class="math inline">\(\frac{d\varphi}{dt} = 1\)</span> болно. Эндээс анхны тэгшитгэлүүдийн шийдүүдийн траекториудыг олно: <span class="math inline">\(\rho = Ce^{2\varphi}\)</span>, <span class="math inline">\(C \geqslant 0\)</span>. Траекториудын нэг нь <span class="math inline">\((0; 0)\)</span> цэг, харин үлдсэн нь логарифм спиралууд байна (<a href="#f47">Зураг 47</a>).</p>
+<div id="f47" class="book-figure">
+<p><img src="../images/fig-47.png" class="img-fluid" alt="Ox, Oy координатын тэнхлэгүүд болон координатын эх дээр төвтэй логарифм спиралууд (rho = Ce^2φ). Спиралууд цагийн зүүний эсрэг чиглэлд координатын эхээс гадагш эрчлэн холдож буйг сумаар заажээ." width="286"></p>
+<p><strong>Зураг 47.</strong> <span class="math inline">\(\rho = Ce^{2\varphi}\)</span> логарифм спираль траекториуд.</p>
+</div>
+<p>Эдгээр спирал дагуух хөдөлгөөний чиглэлийг сумаар заасан — <span class="math inline">\((x(t); y(t))\)</span> цэг хугацаа өнгөрөх тусам спиралын дагуу координатын эхээс дурын хэмжээгээр холдоно.</p>
+</section>
+</div>
+<div id="p5-6" class="book-example">
+<section id="бодлого-5.6" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.6">Бодлого 5.6</h3>
+<p><span class="math display">\[
+\frac{dx}{dt} = \alpha x + 5y, \quad \frac{dy}{dt} = -x + 2y
+\]</span> тэгшитгэлийн системийн шийдүүдийг тогтвортой байдлын хувьд судал.</p>
+<p><strong>Бодолт.</strong> Өгөгдсөн системийн коэффициентүүдийн матрицын характеристик тэгшитгэлийг бичье: <span class="math display">\[
+\begin{vmatrix} \alpha - \lambda &amp; 5 \\ -1 &amp; 2 - \lambda \end{vmatrix} = 0 \quad \text{буюу} \quad \lambda^2 - (2 + \alpha)\lambda + 2\alpha + 5 = 0.
+\]</span></p>
+<p><span class="math inline">\(2 + \alpha &lt; 0\)</span> ба <span class="math inline">\(2\alpha + 5 &gt; 0\)</span> нөхцөлүүд нэгэн зэрэг биелэхэд, өөрөөр хэлбэл <span class="math inline">\(-5/2 &lt; \alpha &lt; -2\)</span> үед энэ тэгшитгэлийн язгуурууд сөрөг бодит хэсэгтэй байна<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>. Ийм <span class="math inline">\(\alpha\)</span>-уудын хувьд өгөгдсөн тэгшитгэлийн системийн шийдүүд асимптот тогтвортой. Хэрэв <span class="math inline">\(2\alpha + 5 &lt; 0\)</span>, өөрөөр хэлбэл <span class="math inline">\(\alpha &lt; -2{,}5\)</span> эсвэл <span class="math inline">\(\alpha &gt; -2\)</span> байвал<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> ийм <span class="math inline">\(\alpha\)</span> утгуудын үед характеристик тэгшитгэл нэг эерэг язгуур эсвэл эерэг бодит хэсэгтэй хос комплекс язгууртай (эсвэл хоёр эерэг язгууртай) байна. Энэ тохиолдолд өгөгдсөн тэгшитгэлүүдийн шийдүүд тогтворгүй.</p>
+<p><span class="math inline">\(\alpha = -2{,}5\)</span> үед характеристик тэгшитгэлийн нэг язгуур тэгтэй, нөгөө нь <span class="math inline">\(-0{,}5\)</span>-тай тэнцүү; тиймээс <span class="math inline">\(\alpha = -2{,}5\)</span> үед анхны тэгшитгэлүүдийн шийдүүд тогтвортой. Мөн <span class="math inline">\(\alpha = -2\)</span> үед характеристик тэгшитгэлийн язгуурууд цэвэр хуурмаг тул шийдүүд тогтвортой байна.</p>
+</section>
+</div>
+<div id="p5-7" class="book-example">
+<section id="бодлого-5.7" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.7">Бодлого 5.7</h3>
+<p><span class="math display">\[
+\frac{dx}{dt} = -2x + 4y, \quad \frac{dy}{dt} = x - 2y
+\]</span> тэгшитгэлийн системийн шийдүүдийг тогтвортой байдлын хувьд судал.</p>
+<p>Шийдүүдийн траекториуд ба тэдгээрийн дагуух хөдөлгөөний чиглэлүүдийг дүрсэл.</p>
+<p><strong>Бодолт.</strong> Системийн матрицын хувийн утгуудыг олъё: <span class="math display">\[
+A = \begin{pmatrix} -2 &amp; 4 \\ 1 &amp; -2 \end{pmatrix}, \quad \lambda_1 = 0, \quad \lambda_2 = -4.
+\]</span></p>
+<p>Тэгэхээр системийн шийдүүд тогтвортой. Шийдүүдийн траекториудыг <span class="math display">\[
+(x - 2y)\,dx + 2(x - 2y)\,dy = 0, \quad (x - 2y)\left(\frac{dy}{dx} + \frac{1}{2}\right) = 0
+\]</span> тэгшитгэлээс тодорхойлно.</p>
+<div id="f48" class="book-figure">
+<p><img src="../images/fig-48.png" class="img-fluid" alt="Ox, Oy координатын тэнхлэгүүд болон координатын эх 0-ийг дайран өнгөрөх y = (x)/(2) тэнцвэрийн цэгүүдийн шулуун (цэгүүдээр тэмдэглэсэн). Түүний дээд болон доод талд y = -(x)/(2) + C параллель шулуунуудаас үүсэх цацрагууд дүрслэгдсэн бөгөөд бүх цацрагийн сум хоёр талаасаа y = (x)/(2) шулуун руу чиглэжээ." width="362"></p>
+<p><strong>Зураг 48.</strong> Бодлого 5.7-гийн системийн траекториуд; <span class="math inline">\(y = \dfrac{x}{2}\)</span> шулуун онцгой цэгүүдээс тогтоно.</p>
+</div>
+<p>Энэ тэгшитгэлээс харахад өгөгдсөн системийн шийдүүдийн траекториуд нь <span class="math inline">\(x - 2y = 0\)</span> шулууны цэгүүдийн олонлог, мөн түүнчлэн <span class="math inline">\(y = -\frac{x}{2} + C\)</span> шулуунуудын <span class="math inline">\(x - 2y = 0\)</span> шулуунтай огтлолцох цэгүүдийг нь хассан цацрагуудаас бүрдэнэ (<a href="#f48">Зураг 48</a>).</p>
+</section>
+</div>
+<div id="p5-8" class="book-example">
+<section id="бодлого-5.8" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.8">Бодлого 5.8</h3>
+<p><span class="math display">\[
+\frac{dx}{dt} = -4x + 6y, \quad \frac{dy}{dt} = -3x + 5y
+\]</span> тэгшитгэлийн системийн шийдүүдийг тогтвортой байдлын хувьд судал. Шийдүүдийн траекториуд ба тэдгээрийн дагуух хөдөлгөөний чиглэлүүдийг бүдүүвчлэн дүрсэл.</p>
+<p><strong>Бодолт.</strong> Өгөгдсөн системийн матриц <span class="math inline">\(A = \begin{pmatrix} -4 &amp; 6 \\ -3 &amp; 5 \end{pmatrix}\)</span>. Түүний хувийн утгуудыг характеристик тэгшитгэлээс олно: <span class="math display">\[
+\begin{vmatrix} -4 - \lambda &amp; 6 \\ -3 &amp; 5 - \lambda \end{vmatrix} = 0, \quad \lambda^2 - \lambda - 2 = 0, \quad \lambda_1 = -1, \quad \lambda_2 = 2.
+\]</span></p>
+<p><span class="math inline">\(A\)</span> матрицын хувийн утгууд бодит бөгөөд өөр тэмдэгтэй; тиймээс өгөгдсөн системийн шийдүүд тогтворгүй, харин координатын эх нь «эмээлийн цэг» төрлийн онцгой цэг болно. Эмээлийн «сахалуудыг» (сепаратрисуудыг) <span class="math inline">\(y = kx\)</span> хэлбэрээр хайя. <span class="math inline">\(y = kx\)</span>-ийг траекторийн тэгшитгэлд орлуулбал <span class="math display">\[
+\frac{dy}{dx} = \frac{-3x + 5y}{-4x + 6y}, \quad k = \frac{-3 + 5k}{-4 + 6k},
+\]</span> өөрөөр хэлбэл <span class="math inline">\(k_1 = \frac{1}{2}\)</span>, <span class="math inline">\(k_2 = 1\)</span> болно. <span class="math inline">\(y = \frac{x}{2}\)</span>, <span class="math inline">\(x \neq 0\)</span> шулууны цацрагууд дээр анхны систем <span class="math inline">\(\frac{dx}{dt} = -x\)</span>, <span class="math inline">\(\frac{dy}{dt} = -y\)</span> хэлбэртэй болно. Эндээс <span class="math inline">\(t \to +\infty\)</span> үед <span class="math inline">\(x(t) \to 0\)</span>, <span class="math inline">\(y(t) \to 0\)</span>, өөрөөр хэлбэл <span class="math inline">\(y = \frac{x}{2}\)</span>, <span class="math inline">\(x \neq 0\)</span> цацрагууд дээрх хөдөлгөөн <span class="math inline">\((0; 0)\)</span> цэг рүү чиглэнэ.</p>
+<div id="f49" class="book-figure">
+<p><img src="../images/fig-49.png" class="wide img-fluid" alt="Ox, Oy координатын тэнхлэгүүд ба координатын эх 0-д байрлах «эмээлийн цэг» төрлийн онцгой цэг. Координатын эхийг дайрсан y = (x)/(2) (сумууд 0 руу чиглэсэн) болон y = x (сумууд 0-ээс гадагш чиглэсэн) сепаратрис шулуунууд болон тэдгээрийн хоорондох дөрвөн секторт байрлах гипербол хэлбэрийн траекториудыг y = (x)/(2)-ийн дагуу орж y = x-ийн дагуу гадагшлах сумнуудтайгаар дүрсэлжээ." width="446"></p>
+<p><strong>Зураг 49.</strong> Бодлого 5.8-ын системийн эмээлийн цэгийн орчин дахь траекториуд.</p>
+</div>
+<p><span class="math inline">\(y = x\)</span>, <span class="math inline">\(x \neq 0\)</span> шулууны цацрагууд дээр анхны систем <span class="math inline">\(\frac{dx}{dt} = 2x\)</span>, <span class="math inline">\(\frac{dy}{dt} = 2y\)</span> системтэй эквивалент байна. Эндээс <span class="math inline">\(x = x_0 e^{2t}\)</span>, <span class="math inline">\(y = y_0 e^{2t}\)</span>, өөрөөр хэлбэл <span class="math inline">\(t \to \infty\)</span> үед <span class="math inline">\(x(t) \to \pm\infty\)</span>, <span class="math inline">\(y(t) \to \pm\infty\)</span> болно. Тиймээс <span class="math inline">\(y = x\)</span>, <span class="math inline">\(x \neq 0\)</span> шулууны цацрагууд дээрх хөдөлгөөн координатын эхээс гадагш чиглэнэ.</p>
+<p>«Эмээлийн цэг» төрлийн онцгой цэгийн тохиолдолд <span class="math inline">\((ax + by)\,dx + (cx + dy)\,dy = 0\)</span> тэгшитгэлийн траекториуд нь гиперболууд<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> байдаг. <a href="#f49">Зураг 49</a>-д өгөгдсөн системийн траекториудыг дүрслэн, эдгээр траектори дагуух хөдөлгөөний чиглэлийг харуулав.</p>
+</section>
+</div>
+<div id="p5-9" class="book-example">
+<section id="бодлого-5.9" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.9">Бодлого 5.9</h3>
+<p><span class="math display">\[
+\frac{dx}{dt} = x - 4y, \quad \frac{dy}{dt} = x - y
+\]</span> тэгшитгэлийн системийн шийдүүдийг тогтвортой байдлын хувьд судал. Энэ системийн шийдүүдийн траекториудыг дүрслэн, траектори дагуух хөдөлгөөний чиглэлийг заа.</p>
+<p><strong>Бодолт.</strong> Өгөгдсөн системийн коэффициентүүдийн матрицын хувийн утгуудыг <span class="math display">\[
+\begin{vmatrix} 1 - \lambda &amp; -4 \\ 1 &amp; -1 - \lambda \end{vmatrix} = 0, \quad \lambda^2 + 3 = 0
+\]</span> тэгшитгэлээс тодорхойлно<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>. Иймд <span class="math inline">\(\lambda_1 = -i\sqrt{3}\)</span>, <span class="math inline">\(\lambda_2 = i\sqrt{3}\)</span>. Хувийн утгууд цэвэр хуурмаг тул өгөгдсөн тэгшитгэлийн системийн бүх шийд тогтвортой байна. Системийн шийдүүдийн траекториуд <span class="math inline">\((x - y)\,dx - (x - 4y)\,dy = 0\)</span> тэгшитгэлээс тодорхойлогдоно. Энэ нь бүтэн дифференциалт тэгшитгэл юм. Түүнийг бодвол <span class="math display">\[
+U(x, y) = \int (x - y)\,dx = \frac{x^2}{2} - xy + \varphi(y), \quad -x + \frac{d\varphi}{dy} = -x + 4y,
+\]</span> <span class="math display">\[
+\varphi(y) = 2y^2, \quad U(x, y) = \frac{x^2}{2} - xy + 2y^2
+\]</span> болно.</p>
+<p>Ийнхүү өгөгдсөн тэгшитгэлийн системийн шийдүүдийн траекториуд (<a href="#f50">Зураг 50</a>) нь <span class="math inline">\(x^2 - 2xy + 4y^2 = C^2\)</span>, <span class="math inline">\((x - y)^2 + 3y^2 = C^2\)</span> эллипсүүд юм. Эдгээр эллипс дагуух хөдөлгөөнүүд нь үелэх хөдөлгөөнүүд бөгөөд хөдөлгөөний чиглэлийг жишээлбэл ингэж тодорхойлж болно. Ямар нэг эллипсийн дагуу хөдөлж буй <span class="math inline">\((x(t); y(t))\)</span> цэг тухайн агшинд <span class="math inline">\(x = 0\)</span>, <span class="math inline">\(y &gt; 0\)</span> цацрагийг огтолж байна гэж үзье.</p>
+<div id="f50" class="book-figure">
+<p><img src="../images/fig-50.png" class="img-fluid" alt="Ox, Oy координатын тэнхлэгүүд болон координатын эх 0 дээр төвтэй, налуу байрлалтай төвлөрсөн эллипсүүд ((x - y)^2 + 3y^2 = C^2). Бүх эллипс дээр хөдөлгөөний чиглэл цагийн зүүний эсрэг байгааг сумаар заажээ." width="314"></p>
+<p><strong>Зураг 50.</strong> <span class="math inline">\((x - y)^2 + 3y^2 = C^2\)</span> эллипс траекториуд.</p>
+</div>
+<p>Тэгвэл энэ агшинд анхны системийн хоёрдугаар тэгшитгэл ёсоор <span class="math inline">\(\frac{dy(t)}{dt} = -y(t) &lt; 0\)</span>, өөрөөр хэлбэл хөдөлж буй цэгийн ординат энэ хугацааны агшинд буурч байна. Тиймээс эллипсүүд дагуух хөдөлгөөн цагийн зүүний эсрэг явагдана.</p>
+</section>
+</div>
+<div id="p5-10" class="book-example">
+<section id="бодлого-5.10" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.10">Бодлого 5.10</h3>
+<p>Ямар бодит <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span>-ийн үед <span class="math inline">\(f(\lambda) = \lambda^4 + a\lambda^3 + b\lambda^2 + a\lambda + 1\)</span> олон гишүүнтийн язгууруудын бодит хэсгүүд сөрөг байх вэ?</p>
+<p><strong>Бодолт.</strong> Гурвицын матрицыг зохиоё: <span class="math display">\[
+\begin{pmatrix}
+a &amp; 1 &amp; 0 &amp; 0 \\
+a &amp; b &amp; a &amp; 1 \\
+0 &amp; 1 &amp; a &amp; b \\
+0 &amp; 0 &amp; 0 &amp; 1
+\end{pmatrix}.
+\]</span></p>
+<p><span class="math inline">\(f(\lambda)\)</span> олон гишүүнтийн язгууруудын бодит хэсгүүд сөрөг байх нөхцөл нь <span class="math display">\[
+a &gt; 0, \quad \begin{vmatrix} a &amp; 1 \\ a &amp; b \end{vmatrix} &gt; 0, \quad \begin{vmatrix} a &amp; 1 &amp; 0 \\ a &amp; b &amp; a \\ 0 &amp; 1 &amp; a \end{vmatrix} &gt; 0, \quad \begin{vmatrix} a &amp; 1 &amp; 0 &amp; 0 \\ a &amp; b &amp; a &amp; 1 \\ 0 &amp; 1 &amp; a &amp; b \\ 0 &amp; 0 &amp; 0 &amp; 1 \end{vmatrix} &gt; 0
+\]</span> буюу <span class="math inline">\(a &gt; 0\)</span>, <span class="math inline">\(a(b - 1) &gt; 0\)</span>, <span class="math inline">\(a^2(b - 2) &gt; 0\)</span> хэлбэртэй байна. Эдгээр тэнцэтгэл биш нь <span class="math inline">\(a &gt; 0\)</span>, <span class="math inline">\(b &gt; 2\)</span> системтэй эквивалент. Иймд <span class="math inline">\(a &gt; 0\)</span> ба <span class="math inline">\(b &gt; 2\)</span> бол <span class="math inline">\(f(\lambda)\)</span> олон гишүүнтийн язгууруудын бодит хэсгүүд сөрөг байна.</p>
+</section>
+</div>
+<div id="p5-11" class="book-example">
+<section id="бодлого-5.11" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.11">Бодлого 5.11</h3>
+<p><span class="math display">\[
+\begin{aligned}
+\frac{dx}{dt} &amp;= -x + \alpha y + \beta z, \\
+\frac{dy}{dt} &amp;= -\alpha x - y + \alpha z, \\
+\frac{dz}{dt} &amp;= -\beta x - \alpha y - z
+\end{aligned}
+\]</span> тэгшитгэлийн системийн шийдүүд асимптот тогтвортой байх <span class="math inline">\(\alpha\)</span> ба <span class="math inline">\(\beta\)</span> параметрүүдийн бүх бодит утгыг ол.</p>
+<p><strong>Бодолт.</strong> Өгөгдсөн системийн коэффициентүүдийн матрицын хувийн утгуудыг <span class="math display">\[
+\begin{vmatrix}
+-1 - \lambda &amp; \alpha &amp; \beta \\
+-\alpha &amp; -1 - \lambda &amp; \alpha \\
+-\beta &amp; -\alpha &amp; -1 - \lambda
+\end{vmatrix} = 0, \quad (\lambda + 1)(\lambda^2 + 2\lambda + 1 + \beta^2 + 2\alpha^2) = 0
+\]</span> тэгшитгэлээс тодорхойлно.</p>
+<p>Дурын бодит <span class="math inline">\(\alpha\)</span> ба <span class="math inline">\(\beta\)</span>-ийн хувьд энэ тэгшитгэлийн язгууруудын бодит хэсгүүд сөрөг байна. Тиймээс анхны системийн шийдүүд дурын бодит <span class="math inline">\(\alpha\)</span> ба <span class="math inline">\(\beta\)</span>-ийн хувьд асимптот тогтвортой.</p>
+</section>
+</div>
+<div id="p5-12" class="book-example">
+<section id="бодлого-5.12" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.12">Бодлого 5.12</h3>
+<p>Ямар бодит <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span> ба <span class="math inline">\(c\)</span>-ийн үед <span class="math inline">\(\frac{dx}{dt} = ax + by\)</span>, <span class="math inline">\(\frac{dy}{dt} = -bx + cy\)</span> тэгшитгэлийн системийн шийдүүд асимптот тогтвортой байх вэ?</p>
+<p><strong>Бодолт.</strong> Өгөгдсөн системийн коэффициентүүдийн матрицын хувийн утгуудыг <span class="math display">\[
+\begin{vmatrix} a - \lambda &amp; b \\ -b &amp; c - \lambda \end{vmatrix} = 0, \quad \lambda^2 - (a + c)\lambda + ac + b^2 = 0
+\]</span> тэгшитгэлээс тодорхойлно.</p>
+<p>Энэ тэгшитгэлийн язгууруудын бодит хэсгүүд сөрөг байх зайлшгүй бөгөөд хүрэлцээтэй нөхцөл нь <span id="e25-2"><span class="math display">\[
+a + c &lt; 0 \quad \text{ба} \quad ac + b^2 &gt; 0. \tag{2}
+\]</span></span></p>
+<p>Иймд <a href="#e25-2">(2)</a> тэнцэтгэл бишүүд нэгэн зэрэг биелдэг бол өгөгдсөн тэгшитгэлийн системийн шийдүүд асимптот тогтвортой байна.</p>
+</section>
+</div>
+<div id="p5-13" class="book-example">
+<section id="бодлого-5.13" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.13">Бодлого 5.13</h3>
+<p>Ямар бодит <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>-ийн үед <span class="math display">\[
+f(\lambda) = \lambda^3 + a\lambda^2 + b\lambda + c
+\]</span> олон гишүүнтийн язгуурууд сөрөг бодит хэсэгтэй байх вэ?</p>
+<p><strong>Бодолт.</strong> Гурвицын шинжүүрийг ашиглая. Өгөгдсөн <span class="math inline">\(f(\lambda)\)</span> олон гишүүнтэд харгалзах Гурвицын матриц нь <span class="math display">\[
+\begin{pmatrix}
+a &amp; 1 &amp; 0 \\
+c &amp; b &amp; a \\
+0 &amp; 0 &amp; c
+\end{pmatrix}
+\]</span> хэлбэртэй байна.</p>
+<p><span class="math inline">\(f(\lambda)\)</span> олон гишүүнтийн язгууруудын бодит хэсгүүд сөрөг байх нөхцөлүүд нь: <span class="math display">\[
+a &gt; 0, \quad \begin{vmatrix} a &amp; 1 \\ c &amp; b \end{vmatrix} &gt; 0, \quad \begin{vmatrix} a &amp; 1 &amp; 0 \\ c &amp; b &amp; a \\ 0 &amp; 0 &amp; c \end{vmatrix} &gt; 0,
+\]</span> өөрөөр хэлбэл <span class="math inline">\(a &gt; 0\)</span>, <span class="math inline">\(ab - c &gt; 0\)</span>, <span class="math inline">\(c(ab - c) &gt; 0\)</span>, буюу <span class="math inline">\(a &gt; 0\)</span>, <span class="math inline">\(0 &lt; c &lt; ab\)</span>.</p>
+</section>
+</div>
+<div id="p5-14" class="book-example">
+<section id="бодлого-5.14" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.14">Бодлого 5.14</h3>
+<p><span class="math display">\[
+\frac{dx}{dt} = Ax, \quad A = \begin{pmatrix} 0 &amp; 2 &amp; -1 \\ 3 &amp; 0 &amp; -2 \\ 5 &amp; -4 &amp; 0 \end{pmatrix}, \quad x = \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}
+\]</span> тэгшитгэлийн системийн шийдүүдийг тогтвортой байдлын хувьд судал.</p>
+<p><strong>Бодолт.</strong> Энэ нь тогтмол коэффициенттэй тэгшитгэлийн систем тул шийдүүдийн тогтвортой байдлын асуудал нь түүний матрицын хувийн утгуудаар тодорхойлогдоно.</p>
+<p><span class="math inline">\(A\)</span> матрицын хувийн утгуудыг <span class="math display">\[
+\begin{vmatrix}
+-\lambda &amp; 2 &amp; -1 \\
+3 &amp; -\lambda &amp; -2 \\
+5 &amp; -4 &amp; -\lambda
+\end{vmatrix} = 0, \quad \lambda^3 - 9\lambda + 8 = 0, \quad (\lambda - 1)(\lambda^2 + \lambda - 8) = 0
+\]</span> тэгшитгэлээс олно.</p>
+<p>Түүний нэг язгуур нь <span class="math inline">\(\lambda = 1\)</span>, өөрөөр хэлбэл эерэг бодит хэсэгтэй тул анхны системийн шийдүүд тогтворгүй.</p>
+</section>
+</div>
+<div id="p5-15" class="book-example">
+<section id="бодлого-5.15" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.15">Бодлого 5.15</h3>
+<p><span class="math display">\[
+\frac{dx}{dt} = -x - 4y, \quad \frac{dy}{dt} = 2x + 5y
+\]</span> тэгшитгэлийн системийн шийдүүдийг тогтвортой байдлын хувьд судал.</p>
+<p>Шийдүүдийн траекториуд ба тэдгээрийн дагуух хөдөлгөөний чиглэлүүдийг бүдүүвчлэн дүрсэл.</p>
+<p><strong>Бодолт.</strong> Өгөгдсөн системийн матрицын хувийн утгуудыг <span class="math display">\[
+\begin{vmatrix} \lambda + 1 &amp; 4 \\ -2 &amp; \lambda - 5 \end{vmatrix} = 0, \quad \lambda^2 - 4\lambda + 3 = 0, \quad \text{ө.х.} \quad \lambda_1 = 1, \quad \lambda_2 = 3
+\]</span> тэгшитгэлээс тодорхойлно.</p>
+<p>Эдгээр тоо нь бодит бөгөөд эерэг; тиймээс өгөгдсөн системийн шийдүүд тогтворгүй, харин координатын эх <span class="math inline">\(O(0; 0)\)</span> нь «зангилаа» төрлийн онцгой цэг болно.</p>
+<p>Шийдүүдийн траекториудыг <span class="math inline">\((2x + 5y)\,dx + (x + 4y)\,dy = 0\)</span> тэгшитгэлээс тодорхойлно. <span id="e25-3"><span class="math display">\[
+\frac{dy}{dx} = -\frac{2x + 5y}{x + 4y} \tag{3}
+\]</span></span> тэгшитгэлд <span class="math inline">\(y = kx\)</span> гэж орлуулснаар <span class="math inline">\(y = kx\)</span>, <span class="math inline">\(x &gt; 0\)</span> ба <span class="math inline">\(x &lt; 0\)</span> цацрагууд анхны системийн шийдүүдийн траектори болох <span class="math inline">\(k\)</span> утгуудыг олно: <span class="math inline">\(k = -\frac{2 + 5k}{1 + 4k}\)</span>, <span class="math inline">\(2k^2 + 3k + 1 = 0\)</span>, <span class="math inline">\(k_1 = -\frac{1}{2}\)</span>, <span class="math inline">\(k_2 = -1\)</span>. Мөн <a href="#e25-3">(3)</a> тэгшитгэлээс траекториуд абсциссын тэнхлэгийг тангенс нь <span class="math inline">\(-2\)</span>-той тэнцүү өнцгөөр, ординатын тэнхлэгийг тангенс нь <span class="math inline">\(-5/4\)</span>-тэй тэнцүү өнцгөөр огтолдог нь харагдаж байна. Олсон мэдээлэл нь шийдүүдийн траекториудыг байгуулахад хангалттай (<a href="#f51">Зураг 51</a>).</p>
+<div id="f51" class="book-figure">
+<p><img src="../images/fig-51.png" class="img-fluid" alt="Ox, Oy координатын тэнхлэгүүд ба координатын эх 0 дээрх тогтворгүй «зангилаа». Координатын эхийг дайран өнгөрөх y = -x ба y = -(x)/(2) шулуун траекториуд болон тэдгээрээр зааглагдсан, абсциссын тэнхлэгийг -2, ординатын тэнхлэгийг -5/4 налуутай огтолж координатын эхээс гадагш гарч буй муруй траекториуд. Бүх сум координатын эхээс гадагш чиглэсэн." width="380"></p>
+<p><strong>Зураг 51.</strong> Бодлого 5.15-ын системийн тогтворгүй зангилаа.</p>
+</div>
+</section>
+</div>
+<div id="p5-16" class="book-example">
+<section id="бодлого-5.16" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.16">Бодлого 5.16</h3>
+<p><span class="math inline">\(\frac{dx}{dt} = -x - y\)</span>, <span class="math inline">\(\frac{dy}{dt} = x - 3y\)</span> тэгшитгэлийн системийн шийдүүдийг тогтвортой байдлын хувьд судалж, шийдүүдийн траекториуд ба тэдгээрийн дагуух хөдөлгөөний чиглэлүүдийг бүдүүвчлэн дүрсэл.</p>
+<p><strong>Бодолт.</strong> Өгөгдсөн системийн матрицын хувийн утгуудыг <span class="math display">\[
+\begin{vmatrix} \lambda + 1 &amp; 1 \\ -1 &amp; \lambda + 3 \end{vmatrix} = 0, \quad \lambda^2 + 4\lambda + 4 = 0, \quad \text{ө.х.} \quad \lambda_1 = \lambda_2 = -2
+\]</span> тэгшитгэлээс тодорхойлно.</p>
+<p>Эдгээр тоо нь бодит бөгөөд сөрөг. Иймд өгөгдсөн системийн бүх шийд асимптот тогтвортой. Шийдүүдийн траекториуд <span class="math display">\[
+\frac{dy}{dx} = \frac{x - 3y}{-x - y} \quad \text{буюу} \quad \frac{dx}{dy} = \frac{-x - y}{x - 3y}
+\]</span> тэгшитгэлээс тодорхойлогдоно.</p>
+<p><span class="math inline">\((0; 0)\)</span> цэг нь «зангилаа» төрлийн онцгой цэг байна. <span class="math inline">\(y = kx\)</span>, <span class="math inline">\(x &gt; 0\)</span> эсвэл <span class="math inline">\(x &lt; 0\)</span> цацраг хэлбэрийн шийдүүдийн траекториуд (<a href="#f52">Зураг 52</a>) нь <span class="math inline">\(k = \frac{1 - 3k}{-1 - k}\)</span>, <span class="math inline">\(k^2 - 2k + 1 = 0\)</span>, <span class="math inline">\(k = 1\)</span>, өөрөөр хэлбэл <span class="math inline">\(y = x\)</span> тэгшитгэлээс тодорхойлогдоно.</p>
+<div id="f52" class="book-figure">
+<p><img src="../images/fig-52.png" class="img-fluid" alt="Ox, Oy координатын тэнхлэгүүд ба координатын эх 0 дээрх асимптот тогтвортой (бөхсөн) «зангилаа». Координатын эхийг дайрах ганц y = x шулуун траектори (сумууд 0 руу чиглэсэн) болон түүнд хоёр талаас нь шүргэлцэн координатын эх рүү муруйн орох бусад траекториуд (бүх сум 0 руу чиглэсэн)." width="376"></p>
+<p><strong>Зураг 52.</strong> Бодлого 5.16-гийн системийн тогтвортой бөхсөн зангилаа.</p>
+</div>
+</section>
+</div>
+<div id="p5-17" class="book-example">
+<section id="бодлого-5.17" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.17">Бодлого 5.17</h3>
+<p>Гронуолл–Беллманы леммийг батал: хэрэв <span class="math inline">\(t \geqslant t_0\)</span> үед тасралтгүй, сөрөг биш <span class="math inline">\(u(t)\)</span> функц нь <span id="e25-4"><span class="math display">\[
+u(t) \leqslant C + \int_{t_0}^{t} v(\tau)u(\tau)\,d\tau \tag{4}
+\]</span></span> тэнцэтгэл бишийг (<span class="math inline">\(C \geqslant 0\)</span>, <span class="math inline">\(v(t)\)</span> нь эерэг функц) хангадаг бол <span class="math display">\[
+u(t) \leqslant C e^{\int_{t_0}^{t} v(\tau)\,d\tau}.
+\]</span></p>
+<p><strong>Бодолт.</strong> Үнэхээр, <a href="#e25-4">(4)</a>-өөс<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> <span class="math display">\[
+\frac{u(\sigma)v(\sigma)}{C + \int_{t_0}^{\sigma} u(\tau)v(\tau)\,d\tau} \leqslant v(\sigma)
+\]</span> болно. Энэ тэнцэтгэл бишийн хоёр талыг <span class="math inline">\(\sigma\)</span>-ийн хувьд <span class="math inline">\(t_0\)</span>-ээс <span class="math inline">\(t\)</span> хүртэл интегралчилбал<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> <span class="math display">\[
+\int_{t_0}^{t} \frac{u(\sigma)v(\sigma)\,d\sigma}{C + \int_{t_0}^{\sigma} u(\tau)v(\tau)\,d\tau} \leqslant \int_{t_0}^{t} v(\sigma)\,d\sigma,
+\]</span> <span class="math display">\[
+\ln\left(C + \int_{t_0}^{t} u(\tau)v(\tau)\,d\tau\right) - \ln C \leqslant \int_{t_0}^{t} v(\sigma)\,d\sigma,
+\]</span> буюу <span class="math inline">\(C + \int_{t_0}^{t} u(\tau)v(\tau)\,d\tau \leqslant C e^{\int_{t_0}^{t} v(\sigma)\,d\sigma}\)</span> болно. Тиймээс <span class="math display">\[
+u(t) \leqslant C + \int_{t_0}^{t} u(\tau)v(\tau)\,d\tau \leqslant C e^{\int_{t_0}^{t} v(\sigma)\,d\sigma}.
+\]</span></p>
+</section>
+</div>
+<div id="p5-18" class="book-example">
+<section id="бодлого-5.18" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.18">Бодлого 5.18</h3>
+<p>Хэрэв <span id="e25-5"><span class="math display">\[
+\frac{dx}{dt} = Ax \tag{5}
+\]</span></span> тэгшитгэлийн системийн шийдүүд тогтвортой бол <span class="math inline">\(\int_0^\infty \|B(t)\|\,dt &lt; \infty\)</span> нөхцөлд <span id="e25-6"><span class="math display">\[
+\frac{dx}{dt} = (A + B(t))x \tag{6}
+\]</span></span> тэгшитгэлийн системийн шийдүүд мөн тогтвортой болохыг батал.</p>
+<p><strong>Бодолт.</strong> <a href="#e25-6">(6)</a> тэгшитгэлийн системийн дурын хоёр <span class="math inline">\(x(t)\)</span>, <span class="math inline">\(x(0) = x_0\)</span> ба <span class="math inline">\(y(t)\)</span>, <span class="math inline">\(y(0) = y_0\)</span> шийдийн ялгавар нь <span id="e25-7"><span class="math display">\[
+x(t) - y(t) = e^{At}(x_0 - y_0) + \int_0^t e^{A(t-\tau)} B(\tau)(x(\tau) - y(\tau))\,d\tau \tag{7}
+\]</span></span> интеграл илэрхийллийг зөвшөөрдөг.</p>
+<p><a href="#e25-5">(5)</a> системийн шийдүүд зааглагдсан гэсэн таамаглалаар <span class="math inline">\(\sup_{t \geqslant 0} \|e^{At}\| \leqslant C\)</span> байх эерэг <span class="math inline">\(C\)</span> тоог зааж болно. <a href="#e25-7">(7)</a> тэнцэтгэлээс <span class="math display">\[
+\|x(t) - y(t)\| \leqslant C\|x_0 - y_0\| + \int_0^t C\|B(\tau)\|\|x(\tau) - y(\tau)\|\,d\tau
+\]</span> болно. Эндээс Гронуолл–Беллманы лемм (Бодлого <a href="#p5-17">5.17</a>-г үз) ёсоор <span id="e25-8"><span class="math display">\[
+\|x(t) - y(t)\| \leqslant C e^{C \int_0^t \|B(\tau)\|\,d\tau} \|x_0 - y_0\| \leqslant K\|x_0 - y_0\|, \tag{8}
+\]</span></span> энд <span class="math inline">\(K = C e^{C \int_0^\infty \|B(\tau)\|\,d\tau}\)</span>. <a href="#e25-8">(8)</a> үнэлгээнээс харахад дурын <span class="math inline">\(\varepsilon &gt; 0\)</span>-ийн хувьд <span class="math inline">\(\delta = \delta(\varepsilon) = \varepsilon/K\)</span> гэж сонгож болох ба <a href="#e25-6">(6)</a> тэгшитгэлийн системийн<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> дурын хоёр <span class="math inline">\(x(t)\)</span> ба <span class="math inline">\(y(t)\)</span> шийдийн хувьд <span class="math inline">\(\|x_0 - y_0\| &lt; \delta\)</span> нөхцөлөөс бүх <span class="math inline">\(t \geqslant 0\)</span> үед <span class="math display">\[
+\|x(t) - y(t)\| \leqslant K\|x_0 - y_0\| &lt; K\delta = \varepsilon
+\]</span> гарна. Өөрөөр хэлбэл <a href="#e25-6">(6)</a> тэгшитгэлүүдийн бүх шийд тогтвортой.</p>
+</section>
+</div>
+<div id="p5-19" class="book-example">
+<section id="бодлого-5.19" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлого-5.19">Бодлого 5.19</h3>
+<p><span class="math inline">\(\frac{d^2 x}{dt^2} + \left(a - \frac{1}{1 + t^2}\right)x = 0\)</span>, <span class="math inline">\(a &gt; 0\)</span> тэгшитгэлийн бүх шийд нь <span class="math inline">\(t \in \mathbf{R}\)</span> үед нэгдүгээр уламжлалуудынхаа хамт зааглагдсан болохыг батал.</p>
+<p><strong>Бодолт.</strong> Тэгшитгэлд <span class="math inline">\(t\)</span>-г <span class="math inline">\(-t\)</span>-ээр солиход тэгшитгэл өөрчлөгддөггүйг анзаарвал түүний шийдүүд нэгдүгээр уламжлалуудынхаа хамт <span class="math inline">\(t \geqslant 0\)</span> үед зааглагдсаныг батлахад хангалттай.</p>
+<p>Энэ тэгшитгэлийг хоёр тэгшитгэлийн систем хэлбэрээр бичье: <span id="e25-9"><span class="math display">\[
+\frac{dx}{dt} = y, \quad \frac{dy}{dt} = -ax + \frac{1}{1 + t^2}x, \tag{9}
+\]</span></span> буюу <span class="math display">\[
+\frac{dz}{dt} = Az + B(t)z,
+\]</span> энд <span class="math display">\[
+z = \begin{pmatrix} x \\ y \end{pmatrix}, \quad A = \begin{pmatrix} 0 &amp; 1 \\ -a &amp; 0 \end{pmatrix}, \quad B(t) = \begin{pmatrix} 0 &amp; 0 \\ \frac{1}{1 + t^2} &amp; 0 \end{pmatrix}.
+\]</span></p>
+<p><span class="math inline">\(A\)</span> матрицын хувийн утгууд нь <span class="math inline">\(\lambda_{1,2}(A) = \pm i\sqrt{a}\)</span><a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> тул <span class="math inline">\(\frac{dz}{dt} = Az\)</span> системийн шийдүүд тогтвортой, харин <span class="math display">\[
+\int_0^t \|B(\tau)\|\,d\tau = \int_0^t \frac{d\tau}{1 + \tau^2} = \operatorname{arctg} t &lt; \frac{\pi}{2}.
+\]</span></p>
+<p>Өмнөх бодлогын үр дүнгээр <a href="#e25-9">(9)</a> тэгшитгэлийн системийн<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a> бүх шийд тогтвортой, тэгэхээр зааглагдсан байна (<a href="#e25-9">(9)</a> систем нь шугаман). <a href="#e25-9">(9)</a> системийн <span class="math inline">\(z(t)\)</span> шийдийн <span class="math inline">\(y(t)\)</span> компонент нь өгөгдсөн тэгшитгэлийн <span class="math inline">\(x(t)\)</span> шийдийн уламжлал юм. Ийнхүү өгөгдсөн тэгшитгэлийн шийдүүд уламжлалуудынхаа хамт зааглагдсан болохыг батлав.</p>
+</section>
+</div>
+
+
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд <span class="math inline">\(5/2 &lt; \alpha &lt; -2\)</span> гэж хасах тэмдгийг орхин хэвлэснийг засав.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд <span class="math inline">\(\alpha &gt; -2{,}5\)</span> гэж тэмдгийг буруу хэвлэснийг засав.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Ерөнхий тохиолдолд яг гипербол нь <span class="math inline">\(\lambda_1 = -\lambda_2\)</span> үед гардаг бөгөөд энэ бодлогод (<span class="math inline">\(\lambda_1 = -1\)</span>, <span class="math inline">\(\lambda_2 = 2\)</span>) траекториуд нь хувийн координат дахь <span class="math inline">\(\xi^2 \eta = C\)</span> хэлбэрийн гипербол маягийн муруйнууд болно.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд тодорхойлогчийг бодохдоо <span class="math inline">\((1-\lambda)(-1-\lambda) + 4 = \lambda^2 + 3\)</span>-ийн оронд <span class="math inline">\(\lambda^2 + 4 = 0\)</span>, <span class="math inline">\(\lambda_1 = -2i\)</span>, <span class="math inline">\(\lambda_2 = 2i\)</span> гэж алдаатай хэвлэснийг засав.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Энд хуваагдалд тэг гарахаас зайлсхийхийн тулд эхлээд <span class="math inline">\(C &gt; 0\)</span> гэж үзсэн; хэрэв <span class="math inline">\(C = 0\)</span> бол <span class="math inline">\(C\)</span>-г дурын <span class="math inline">\(\varepsilon &gt; 0\)</span>-ээр сольж дүгнэлтийг гаргаад <span class="math inline">\(\varepsilon \to 0\)</span> хязгаарт шилжүүлнэ.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд интегралын хуваарь дахь дээд хязгаарыг <span class="math inline">\(\sigma\)</span>-ийн оронд <span class="math inline">\(\tau\)</span>, мөн логарифмын доторх интегралд <span class="math inline">\(v(\tau)\)</span> үржигдэхүүнийг орхиж хэвлэснийг засав.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд (6)-гийн оронд (2) гэж буруу иш татсаныг засав.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд <span class="math inline">\(\pm i\sqrt{a}\)</span>-ийн оронд <span class="math inline">\(+i\sqrt{a}\)</span> гэж хэвлэснийг засав.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номд (9)-ийн оронд (1) гэж буруу иш татсаныг засав.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
+// (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
+document.addEventListener("DOMContentLoaded", function () {
+  if (!window.tippy) return;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const pages = {};
+  const here = location.href.split("#")[0];
+
+  function page(url) {
+    if (url === here) return Promise.resolve(document);
+    if (!pages[url]) {
+      pages[url] = fetch(url).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      }).then(function (t) { return new DOMParser().parseFromString(t, "text/html"); });
+      pages[url].catch(function () { delete pages[url]; });
+    }
+    return pages[url];
+  }
+
+  function preview(doc, id) {
+    let el = doc.getElementById(id);
+    if (!el) return null;
+    if (id.startsWith("int-")) el = el.closest("p") || el;
+    const box = document.createElement("div");
+    box.className = "xref-preview";
+    box.appendChild(document.importNode(el, true));
+    box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
+    box.querySelectorAll("[id]").forEach(function (n) {
+      if (!n.closest("svg")) n.removeAttribute("id");
+    });
+    return box;
+  }
+
+  document.querySelectorAll('main a[href*="#"]').forEach(function (a) {
+    const id = decodeURIComponent(a.hash.slice(1));
+    if (!isTarget.test(id) || a.origin !== location.origin) return;
+    const url = a.href.split("#")[0];
+    let ready = false, loading = false;
+    window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+      interactive: true, interactiveBorder: 10, placement: "bottom-start",
+      appendTo: function () { return document.body; },
+      touch: false,
+      onShow: function (tip) {
+        if (ready) return;
+        if (!loading) {
+          loading = true;
+          page(url).then(function (doc) {
+            const box = preview(doc, id);
+            if (!box) return;
+            tip.setContent(box);
+            ready = true;
+            if (a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () {}).finally(function () { loading = false; });
+        }
+        return false;
+      },
+      onMount: function (tip) {
+        // Бусад хуудаснаас авсан томьёог зурна
+        const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
+          return !m.querySelector("mjx-container");
+        });
+        if (!raw || !window.MathJax || !MathJax.typeset) return;
+        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        try {
+          MathJax.typeset([tip.popper]);
+          done();
+        } catch (e) {
+          MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
+        }
+      }
+    });
+  });
+});
+
+// Мөрөнд багтахгүй урт томьёог (утасны дэлгэцэд) дотор нь гүйлгэдэг болгоно.
+window.addEventListener("load", function () {
+  const main = document.querySelector("main");
+  if (!main || !window.MathJax || !MathJax.startup) return;
+  function mark() {
+    const all = Array.from(main.querySelectorAll("span.math.inline"));
+    all.forEach(function (m) { m.classList.remove("math-wide"); });
+    const wide = all.filter(function (m) {
+      const c = m.querySelector("mjx-container"), box = m.closest("p, li, td, th, div");
+      if (!c || !box || m.closest("table")) return false;
+      const edge = box.getBoundingClientRect().right + 2;
+      return Array.from(c.querySelectorAll("mjx-math, mjx-math > *")).concat(c).some(function (e) {
+        return e.getBoundingClientRect().right > edge;
+      });
+    });
+    wide.forEach(function (m) { m.classList.add("math-wide"); });
+  }
+  MathJax.startup.promise.then(mark);
+  let width = window.innerWidth, timer;
+  window.addEventListener("resize", function () {
+    if (window.innerWidth === width) return;
+    width = window.innerWidth;
+    clearTimeout(timer);
+    timer = setTimeout(mark, 300);
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Харанхуй горим");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Харанхуй горим");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Хууллаа!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Хууллаа!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(шинэ tab-д нээгдэнэ)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Гүйлгэж үзэх код","output":"Гүйлгэж үзэх үр дүн"};
+  </script>
+<nav class="page-navigation" aria-label="Өмнөх ба дараах хуудас">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/ch5-sec24.html" class="pagination-link" aria-label="§ 24. Шийдийн тогтвортой байдлын ойлголт">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">§ 24. Шийдийн тогтвортой байдлын ойлголт</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/ch5-sec26.html" class="pagination-link" aria-label="§ 26. Эхний ойролцооллоор тогтвортой байдлыг шинжлэх шинжүүр">
+        <span class="nav-page-text">§ 26. Эхний ойролцооллоор тогтвортой байдлыг шинжлэх шинжүүр</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
