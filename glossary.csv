@@ -1,0 +1,92 @@
+Орос,Англи,Монгол,Хэсэг,Эх сурвалж
+обыкновенное дифференциальное уравнение,Ordinary differential equation,ердийн дифференциал тэгшитгэл,intro,diff
+порядок уравнения,Order,тэгшитгэлийн эрэмбэ,9,diff
+уравнение высшего порядка,Higher-order equation,өндөр эрэмбийн тэгшитгэл,9,diff
+задача Коши,Cauchy problem (initial value problem),Кошийн бодлого (анхны нөхцөлтэй бодлого),1,энэ ном
+начальное условие,Initial condition,анхны нөхцөл,1,diff
+общее решение,General solution,ерөнхий шийд,9,diff
+частное решение,Particular solution,тухайн шийд,12,diff
+общий интеграл,General integral,ерөнхий интеграл,9,энэ ном
+особое решение,Singular solution,онцгой шийд,7,diff
+интегральная кривая,Integral curve (solution curve),интеграл муруй (шийдийн муруй),1,энэ ном
+фазовая кривая (траектория),Phase curve (trajectory),фазын муруй (траектори),1,diff
+поле направлений,Direction field,чиглэлийн орон,1,diff
+векторное поле,Vector field,вектор орон,2,diff
+изоклина,Isocline,изоклин,1,энэ ном
+уравнение с разделяющимися переменными,Separable equation,хувьсагч нь ялгагдах тэгшитгэл,2,diff
+однородное уравнение,Homogeneous equation,нэгэн төрлийн тэгшитгэл,4,diff
+неоднородное уравнение,Nonhomogeneous equation,нэгэн төрлийн бус тэгшитгэл,12,diff
+квазиоднородное уравнение,Quasi-homogeneous equation,квазинэгэн төрлийн тэгшитгэл,4,энэ ном
+обобщенно-однородное уравнение,Generalized homogeneous equation,өргөтгөсөн нэгэн төрлийн тэгшитгэл,9,энэ ном
+линейное уравнение,Linear equation,шугаман тэгшитгэл,5,diff
+метод вариации произвольных постоянных,Variation of parameters,параметр вариацлах арга (Лагранжийн арга),5,diff
+метод неопределенных коэффициентов,Method of undetermined coefficients,тодорхойгүй коэффициентийн арга,14,diff
+уравнение Бернулли,Bernoulli equation,Бернуллийн тэгшитгэл,5,diff
+уравнение Риккати,Riccati equation,Риккатийн тэгшитгэл,5,diff
+уравнение Лагранжа,Lagrange equation,Лагранжийн тэгшитгэл,8,энэ ном
+уравнение Клеро,Clairaut equation,Клерогийн тэгшитгэл,8,diff
+уравнение в полных дифференциалах,Exact differential equation,бүтэн дифференциалт тэгшитгэл,6,diff
+интегрирующий множитель,Integrating factor,интегралчлах үржигдэхүүн,6,diff
+условие Липшица,Lipschitz condition,Липшицийн нөхцөл,7,diff
+последовательные приближения,Successive approximations,дараалсан ойролцоолол,7,diff
+дискриминантная кривая,Discriminant curve,дискриминант муруй,8,энэ ном
+огибающая,Envelope,ороогч муруй,8,diff
+ортогональные траектории,Orthogonal trajectories,ортогонал траекториуд,8,энэ ном
+уравнение в точных производных,Exact derivative equation,яг уламжлалын тэгшитгэл,9,энэ ном
+линейно зависимые / независимые функции,Linearly dependent / independent functions,шугаман хамааралтай / хамааралгүй функцүүд,11,diff
+фундаментальная система решений,Fundamental system of solutions,шийдүүдийн суурь систем,11,diff
+фундаментальная матрица,Fundamental matrix,суурь матриц,21,diff
+определитель Грама,Gram determinant,Грамын тодорхойлогч,11,энэ ном
+определитель Вронского (вронскиан),Wronskian,Вронскийн тодорхойлогч (вронскиан),11,diff
+формула Лиувилля—Остроградского,Liouville–Ostrogradsky formula,Лиувилль–Остроградскийн томьёо,11,энэ ном
+принцип суперпозиции,Principle of superposition,суперпозицийн зарчим,12,diff
+характеристическое уравнение,Characteristic equation,характеристик тэгшитгэл,13,diff
+характеристический многочлен,Characteristic polynomial,характеристик олон гишүүнт,13,diff
+кратность корня,Multiplicity of a root,язгуурын давхардлын зэрэг,13,diff
+контрольное число,Control number,хяналтын тоо,14,энэ ном
+уравнение Эйлера,Euler equation,Эйлерийн тэгшитгэл,13,энэ ном
+уравнение Чебышева,Chebyshev equation,Чебышевын тэгшитгэл,13,энэ ном
+самосопряженный вид,Self-adjoint form,өөртөө хосмог хэлбэр,15,энэ ном
+инвариант уравнения,Invariant of an equation,тэгшитгэлийн инвариант,13,энэ ном
+степенной ряд,Power series,зэрэгт цуваа,16,diff
+рекуррентное соотношение,Recurrence relation,рекуррент хамаарал,16,diff
+регулярная особая точка,Regular singular point,регуляр онцгой цэг,16,diff
+определяющее уравнение,Indicial equation,тодорхойлогч тэгшитгэл,16,diff
+гипергеометрическое уравнение,Hypergeometric equation,гипергеометр тэгшитгэл,17,diff
+полиномы Лежандра / Лагерра / Эрмита,Legendre / Laguerre / Hermite polynomials,Лежандрын / Лагеррын / Эрмитийн олон гишүүнт,17,diff
+функции Бесселя,Bessel functions,Бесселийн функцүүд,18,diff
+краевая задача,Boundary value problem,захын нөхцөлтэй бодлого,19,diff
+функция Грина,Green's function,Гриний функц,19,энэ ном
+собственное значение,Eigenvalue,хувийн утга,19,diff
+собственная функция,Eigenfunction,хувийн функц,19,diff
+собственный вектор,Eigenvector,хувийн вектор,22,diff
+первый интеграл,First integral,нэгдүгээр интеграл,20,энэ ном
+нормальная форма системы,Normal form of a system,системийн нормал хэлбэр,20,diff
+симметричная форма системы,Symmetric form of a system,системийн симметр хэлбэр,20,энэ ном
+матрицант,Matrizant (state transition matrix),матрицант,21,энэ ном
+матричная экспонента,Matrix exponential,матрицан экспонент,22,diff
+жорданова форма,Jordan form,Жорданы хэлбэр,22,энэ ном
+затухающие колебания,Damped oscillations,замхрах хэлбэлзэл,13,diff
+амплитуда,Amplitude,далайц,14,diff
+собственная частота,Natural frequency,хувийн давтамж,23,diff
+периодическое решение,Periodic solution,үелэх шийд,5,diff
+устойчивость по Ляпунову,Lyapunov stability,Ляпуновын утгаар тогтвортой байдал,24,diff
+асимптотически устойчивое решение,Asymptotically stable solution,асимптот тогтвортой шийд,24,diff
+неустойчивое решение,Unstable solution,тогтворгүй шийд,24,diff
+устойчивость в целом,Global stability,бүхэлдээ (глобал) тогтвортой байдал,27,энэ ном
+критерий Рауса—Гурвица,Routh–Hurwitz criterion,Раус–Гурвицын шинжүүр,25,энэ ном
+знакоопределенная / знакопостоянная / знакопеременная функция,Definite / semidefinite / indefinite function,тэмдэг нь тодорхой / тэмдэг нь тогтмол / тэмдэг нь хувьсах функц,27,энэ ном
+фазовая плоскость,Phase plane,фазын хавтгай,28,diff
+положение равновесия,Equilibrium position,тэнцвэрийн байрлал,28,diff
+узел,Node,зангилаа,28,diff
+дикритический / вырожденный узел,Proper (star) / degenerate node,дикритик / бөхсөн зангилаа,28,энэ ном
+седло,Saddle point,эмээлийн цэг,28,diff
+фокус,Spiral point (focus),мушгиа цэг,28,diff
+центр,Center,төв,28,diff
+сепаратриса,Separatrix,сепаратрис,28,diff
+предельный цикл,Limit cycle,хязгаарын цикл,28,diff
+автоколебания,Self-oscillations,өөрийн хэлбэлзэл,28,энэ ном
+уравнение с частными производными,Partial differential equation,тухайн уламжлалт дифференциал тэгшитгэл,supp,diff
+квазилинейное уравнение,Quasilinear equation,квазишугаман тэгшитгэл,supp,энэ ном
+характеристика уравнения,Characteristic,характеристик,supp,энэ ном
+ударная волна,Shock wave,цохилтын долгион,supp,энэ ном

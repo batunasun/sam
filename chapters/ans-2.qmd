@@ -1,0 +1,363 @@
+# 2-р бүлгийн бодлогын хариу {.unnumbered}
+
+::: {.to-ans}
+[← Бодлого руу буцах](ch2-exercises.qmd)
+:::
+
+::: {.ans}
+
+::: {#a2-15}
+**15.** $y = x^3 + x^2$.
+:::
+
+::: {#a2-16}
+**16.** $y = x + 1$, $y = x^2 - x + 2$.
+:::
+
+::: {#a2-17}
+**17.** $y = C_1 x^3 + C_2 x + C_3$.
+:::
+
+::: {#a2-18}
+**18.** $y = \dfrac{1}{3}(x + 1)^3 + \dfrac{2}{3}$; $y = \dfrac{x^3}{3}$, $y = 0$.
+:::
+
+::: {#a2-19}
+**19.** $y = e^{\operatorname{sh} x}$.
+:::
+
+::: {#a2-20}
+**20.** $y = C_2 x^{\frac{x^2}{2}} e^{C_1 x^2 - \frac{x^2}{4}}$.
+:::
+
+::: {#a2-21}
+**21.** $x = \ln t + e^t + C_1$, $y = t + te^t - e^t + C_2$.
+:::
+
+::: {#a2-22}
+**22.** $y = \dfrac{C_1}{x^2} + \dfrac{x^4}{6} + C_2 x$.
+:::
+
+::: {#a2-23}
+**23.** $y = \dfrac{1}{2}(1 - e^{-x^2})$.
+:::
+
+::: {#a2-24}
+**24.** $y = \dfrac{1}{C_1}\operatorname{ch}(C_1 x + C_2)$ ($k = 1$); $(x + C_2)^2 + y^2 = C_1^2$ ($k = -1$); $2C_1 y = (\pm C_1 x + C_2)^2 + 1$ ($k = 2$); $x = C_1(t - \sin t) + C_2$, $y = C_1(1 - \cos t)$ ($k = -2$).
+:::
+
+::: {#a2-25}
+**25.** $y = \dfrac{1}{k}\operatorname{ch} k(x + C_2) + C_1$, $k = \dfrac{s}{H}$ ($H$ нь хэвтээ таталтын хэмжээ, $s$ нь олсны нэгж уртын жин).
+:::
+
+::: {#a2-26}
+**26.** $3y' y''^2 - (1 + y'^2)y''' = 0$.
+:::
+
+::: {#a2-27}
+**27.** $y = C_1\dfrac{\sin x}{x} + C_2\dfrac{\cos x}{x}$.
+:::
+
+::: {#a2-28}
+**28.** $y = C_1\cos x + C_2 e^x$.
+:::
+
+::: {#a2-29}
+**29.** $y = C_1(x^2 + 1) + C_2 e^x$.
+:::
+
+::: {#a2-30}
+**30.** $y = C_1 x^2 + C_2\ln x$.
+:::
+
+::: {#a2-31}
+**31.** $y = C_1 x + C_2 x^2 + C_3 e^x$.
+:::
+
+::: {#a2-32}
+**32.** $y = C_1 e^{-x} + C_2 e^{4x} + C_3 e^{-3x}$.
+:::
+
+::: {#a2-33}
+**33.** $y = C_1 e^x + C_2 e^{2x} + C_3 e^{-x}$.
+:::
+
+::: {#a2-34}
+**34.** $y = C_1 + C_2 e^{2x}$.
+:::
+
+::: {#a2-35}
+**35.** $y = e^{\frac{x}{2}}\left(C_1\cos\dfrac{\sqrt{3}}{2}x + C_2\sin\dfrac{\sqrt{3}}{2}x\right)$.
+:::
+
+::: {#a2-36}
+**36.** $y = C_1 + C_2 e^x + C_3 e^{-x} + C_4 e^{3x} + C_5 e^{-3x}$.
+:::
+
+::: {#a2-37}
+**37.** $y = e^{-x}(C_1\cos x + C_2\sin x)$.
+:::
+
+::: {#a2-38}
+**38.** $y = C_1\cos 2x + C_2\sin 2x$.
+:::
+
+::: {#a2-39}
+**39.** $y = C_1 e^x + C_2 e^{-x} + C_3\cos x + C_4\sin x$.
+:::
+
+::: {#a2-40}
+**40.** $y = e^{\frac{\sqrt{2}}{2}x}\left(C_1\cos\dfrac{\sqrt{2}}{2}x + C_2\sin\dfrac{\sqrt{2}}{2}x\right) + e^{-\frac{\sqrt{2}}{2}x}\left(C_3\cos\dfrac{\sqrt{2}}{2}x + C_4\sin\dfrac{\sqrt{2}}{2}x\right)$.
+:::
+
+::: {#a2-41}
+**41.** $y = C_1\cos x + C_2\sin x + C_3\cos 3x + C_4\sin 3x$.
+:::
+
+::: {#a2-42}
+**42.** $y = C_1 e^{3x} + e^{2x}(C_2 + C_3 x)$.
+:::
+
+::: {#a2-43}
+**43.** $y = e^x(C_1 + C_2 x) + e^{-x}(C_3\cos 2x + C_4\sin 2x)$.
+:::
+
+::: {#a2-44}
+**44.** $y = e^x(C_1 + C_2 x) + C_3\cos x + C_4\sin x$.
+:::
+
+::: {#a2-45}
+**45.** $y = e^{-\frac{x}{2}}\left[(C_1 + C_2 x)\cos\dfrac{\sqrt{3}}{2}x + (C_3 + C_4 x)\sin\dfrac{\sqrt{3}}{2}x\right]$.
+:::
+
+::: {#a2-46}
+**46.** $y = C_1 e^{-x} + (C_2 + C_3 x)\cos x + (C_4 + C_5 x)\sin x$.
+:::
+
+::: {#a2-47}
+**47.** $y = C_1 e^x + C_2 e^{-x} + 2\cos x - \sin x$.
+:::
+
+::: {#a2-48}
+**48.** $y = C_1\cos 2x + C_2\sin 2x - \dfrac{x}{4}\cos 2x$.
+:::
+
+::: {#a2-49}
+**49.** $y = C_1\cos x + C_2\sin x + \dfrac{x}{2}\sin x - \dfrac{1}{3}\cos 2x$.
+:::
+
+::: {#a2-50}
+**50.** $y = C_1 e^{3x} + C_2 + \dfrac{x}{3}e^{3x} + 3x^2 + 2x$.
+:::
+
+::: {#a2-51}
+**51.** $y = e^x(C_1 + C_2 x) + 2x^2 e^x$.
+:::
+
+::: {#a2-52}
+**52.** $y = (C_1 + C_2 x)\cos x + (C_3 + C_4 x)\sin x - \dfrac{x^2}{8}\cos x$.
+:::
+
+::: {#a2-53}
+**53.** $y = (C_1 + C_2 x + C_3 x^2)e^x + \dfrac{1}{3}x^3 e^x$.
+:::
+
+::: {#a2-54}
+**54.** $y = (C_1 + x)\cos x + (C_2 + x^2)\sin x$.
+:::
+
+::: {#a2-55}
+**55.** $y = C_1 e^{3x} + C_2 e^{-3x} + \dfrac{1}{37}e^{3x}(6\sin x - \cos x)$.
+:::
+
+::: {#a2-56}
+**56.** $y = C_1 e^x + C_2 e^{-x} + C_3\cos x + C_4\sin x - e^x\sin x$.
+:::
+
+::: {#a2-57}
+**57.** $y = C_1 + C_2 e^{2x} + e^{-x}(C_3\cos\sqrt{3}x + C_4\sin\sqrt{3}x) + \dfrac{1}{48}e^{2x}(x^2 - 2x)$.
+:::
+
+::: {#a2-58}
+**58.** $y = e^{-x}\left(C_1 + C_2 x + \dfrac{x^3}{6} - \cos x\right)$.
+:::
+
+::: {#a2-59}
+**59.** $y = C_1 e^{-x} + e^{\frac{x}{2}}\left(C_2\cos\dfrac{\sqrt{3}}{2}x + C_3\sin\dfrac{\sqrt{3}}{2}x\right) + x^2 - x + 1$.
+:::
+
+::: {#a2-60}
+**60.** $y = C_1 e^x + C_2 e^{(3 + \sqrt{15})x} + C_3 e^{(3 - \sqrt{15})x} + \dfrac{x^2}{6} + \dfrac{7}{18}$.
+:::
+
+::: {#a2-61}
+**61.** $y = x(Ax + B) + Ce^{-3x} + (Dx + E)\cos 3x + (Fx + G)\sin 3x$.
+:::
+
+::: {#a2-62}
+**62.** $y = Ax + Bxe^{2x} + e^{2x}(C\cos 2x + D\sin 2x)$.
+:::
+
+::: {#a2-63}
+**63.** $y = x(Ax^2 + Bx + C) + x(Dx + E)e^{-4x} + x(Fx^2 + Gx + I)e^{-x} + K\cos 2x + L\sin 2x$.
+:::
+
+::: {#a2-64}
+**64.** $y = xe^{-3x}[(Ax + B)\cos x + (Cx + D)\sin x] + x(Ex + F)$.
+:::
+
+::: {#a2-65}
+**65.** $y = A\cos 2x + B\sin 2x + xe^{3x}(Cx^2 + Dx + E) + e^{-2x}(F\cos 3x + G\sin 3x)$.
+:::
+
+::: {#a2-66}
+**66.** $y = (Ax^2 + Bx + C)\cos 2x + (Cx^2 + Dx + E)\sin 2x + e^x[(Fx + G)\cos 2x + (Ix + K)\sin 2x] + xe^{2x}[L\cos x + N\sin x]$.[^ans-ch2-66]
+:::
+
+::: {#a2-67}
+**67.** $y = C_1\cos 2x + C_2\sin 2x + \dfrac{1}{4}\cos 2x \cdot \ln|\cos 2x| + \dfrac{1}{2}x\sin 2x$.
+:::
+
+::: {#a2-68}
+**68.** $y = C_1 + C_2\cos x + C_3\sin x + \dfrac{1}{\cos x} + \cos x\ln|\cos x| + \sin x(x - \operatorname{tg} x)$.
+:::
+
+::: {#a2-69}
+**69.** $y = C_1 e^x + C_2 e^{-x} - 4\sqrt{x}$.
+:::
+
+::: {#a2-70}
+**70.** $y = e^x(C_1 + C_2 x) + \dfrac{1}{x}$.
+:::
+
+::: {#a2-71}
+**71.** $y = e^x$.
+:::
+
+::: {#a2-72}
+**72.** $y = \dfrac{3}{2}x^2 e^{-2x}$.
+:::
+
+::: {#a2-73}
+**73.** $y = -\dfrac{x}{4}\cos 2x + \dfrac{1}{8}\sin 2x$.
+:::
+
+::: {#a2-74}
+**74.** $y = C_1\cos(\ln x) + C_2\sin(\ln x) - \ln x \cdot \cos(\ln x)$.
+:::
+
+::: {#a2-75}
+**75.** $y = x(C_1 + C_2\ln x) + x\ln^3 x$.
+:::
+
+::: {#a2-76}
+**76.** $y = C_1 x + C_2 x^2 + C_3 x^3$.
+:::
+
+::: {#a2-77}
+**77.** $y = x(C_1 + C_2\ln x + C_3\ln^2 x)$.
+:::
+
+::: {#a2-78}
+**78.** $y = C_1 + C_2\ln x + C_3 x^2$.
+:::
+
+::: {#a2-79}
+**79.** $y = C_1 x^2 + \dfrac{C_2}{x^2}$.
+:::
+
+::: {#a2-80}
+**80.** $y = C_1 x + C_2 x^2 + C_3 x^3$.
+:::
+
+::: {#a2-81}
+**81.** $y = C_1(2x + 1) + C_2\sqrt[4]{2x + 1}$.
+:::
+
+::: {#a2-82}
+**82.** $y = C_1(x + 2)^2 + C_2(x + 2)^3$.
+:::
+
+::: {#a2-83}
+**83.** $y = C_1 x^3 + C_2\cos\ln x + C_3\sin\ln x - \dfrac{1}{5}x^2$.
+:::
+
+::: {#a2-84}
+**84.** $y = C_1 + \dfrac{C_2}{x^2} + \dfrac{C_3}{x^3} + \dfrac{1}{12}\ln^2 x - \dfrac{5}{36}\ln x$.
+:::
+
+::: {#a2-85}
+**85.** $y = \dfrac{C_1}{x + 2} + \dfrac{C_2}{(x + 2)^2} + \dfrac{C_3}{(x + 2)^3} + \dfrac{\ln(x + 2)}{6} - \dfrac{11}{36}$.
+:::
+
+::: {#a2-86}
+**86.** $y = C_1\cos(\sqrt{2}\arccos x) + C_2\sin(\sqrt{2}\arccos x)$.
+:::
+
+::: {#a2-87}
+**87.** $y = C_1\cos(3\arccos x) + C_2\sin(3\arccos x)$.
+:::
+
+::: {#a2-88}
+**88.** $y = C_1\operatorname{ch}(4\operatorname{arcch} x) + C_2\operatorname{sh}(4\operatorname{arcch} x)$.
+:::
+
+::: {#a2-89}
+**89.** $y = C_1\operatorname{ch}(\sqrt{2}\operatorname{arcch} x) + C_2\operatorname{sh}(\sqrt{2}\operatorname{arcch} x)$.
+:::
+
+::: {#a2-90}
+**90.** $y = C_1 e^{2\sqrt{x}} + C_2 e^{-2\sqrt{x}}$.
+:::
+
+::: {#a2-91}
+**91.** $y = C_1\cos(2\arccos x) + C_2\sin(2\arccos x)$.
+:::
+
+::: {#a2-92}
+**92.** $y = C_1\cos(3\ln\cos x) + C_2\sin(3\ln\cos x)$.
+:::
+
+::: {#a2-93}
+**93.** $y = -\dfrac{1}{4x} + C_1 e^{2/x} + C_2 e^{-2/x}$.
+:::
+
+::: {#a2-94}
+**94.** $y = x(C_1\cos x + C_2\sin x)$.
+:::
+
+::: {#a2-95}
+**95.** $y = x^2(C_1 e^x + C_2 e^{-x})$.
+:::
+
+::: {#a2-96}
+**96.** $y = \dfrac{C_1 x + C_2}{1 + x^2}$.
+:::
+
+::: {#a2-97}
+**97.** $y = C_1 e^{x^2/2} + C_2 e^{-x^2/2}$.
+:::
+
+::: {#a2-98}
+**98.** $y = C_1\cos\ln\!\left(x + \sqrt{1 + x^2}\right) + C_2\sin\ln\!\left(x + \sqrt{1 + x^2}\right)$.
+:::
+
+::: {#a2-99}
+**99.** а) $\dfrac{E}{R}$; б) $\dfrac{E\sin(\nu t + \varphi - \alpha)}{\sqrt{R^2 + \nu^2 L^2}}$, $\alpha = \operatorname{arctg}\dfrac{\nu L}{R}$.
+:::
+
+::: {#a2-100}
+**100.** $-\dfrac{E\nu\sin(\nu t + \alpha)}{2R\sqrt{\nu^2 + \left(\frac{R}{2L}\right)^2}}$, $\alpha = \operatorname{arctg}\dfrac{R}{2L\nu}$.
+:::
+
+::: {#a2-101}
+**101.** $\dfrac{ER_1 R_2\sin(\nu t + \varphi - \alpha)}{\sqrt{R_1^2 R_2^2 + (R_1 + R_2)^2\nu^2 L^2}}$, $\alpha = \operatorname{arctg}\dfrac{(R_1 + R_2)\nu L}{R_1 R_2}$.
+:::
+
+::: {#a2-102}
+**102.** 1) $z_1 = \dfrac{1}{\omega}e^{-\frac{p}{2}(x - x_0)}\left[\omega\cos\dfrac{\omega}{2}(x - x_0) + p\sin\dfrac{\omega}{2}(x - x_0)\right]$, $z_2 = \dfrac{2}{\omega}e^{-\frac{p}{2}(x - x_0)}\sin\dfrac{\omega}{2}(x - x_0)$ ($\omega = \sqrt{4q - p^2}$), хэрэв $\Delta = p^2 - 4q < 0$; 2) $z_1 = e^{-\frac{p}{2}(x - x_0)}\left[1 + \dfrac{p}{2}(x - x_0)\right]$, $z_2 = e^{-\frac{p}{2}(x - x_0)}(x - x_0)$, хэрэв $\Delta = p^2 - 4q = 0$; 3) $z_1 = \dfrac{1}{2\omega}\left[(p + \omega)e^{-\frac{1}{2}(p - \omega)(x - x_0)} - (p - \omega)e^{-\frac{1}{2}(p + \omega)(x - x_0)}\right]$, $z_2 = \dfrac{1}{\omega}\left[e^{-\frac{1}{2}(p - \omega)(x - x_0)} - e^{-\frac{1}{2}(p + \omega)(x - x_0)}\right]$ ($\omega = \sqrt{p^2 - 4q}$), хэрэв $\Delta = p^2 - 4q > 0$.
+:::
+
+:::
+
+[^ans-ch2-66]: **Орчуулагчийн тайлбар.** Эх номд $C$ тогтмол үсгийг хоёр удаа давтан хэвлэснийг (мөн $H$, $J$, $M$ үсгүүдийг алгассаныг) хэвээр нь үлдээв.

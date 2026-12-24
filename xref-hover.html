@@ -1,0 +1,104 @@
+<script>
+// Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
+// (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
+document.addEventListener("DOMContentLoaded", function () {
+  if (!window.tippy) return;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const pages = {};
+  const here = location.href.split("#")[0];
+
+  function page(url) {
+    if (url === here) return Promise.resolve(document);
+    if (!pages[url]) {
+      pages[url] = fetch(url).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      }).then(function (t) { return new DOMParser().parseFromString(t, "text/html"); });
+      pages[url].catch(function () { delete pages[url]; });
+    }
+    return pages[url];
+  }
+
+  function preview(doc, id) {
+    let el = doc.getElementById(id);
+    if (!el) return null;
+    if (id.startsWith("int-")) el = el.closest("p") || el;
+    const box = document.createElement("div");
+    box.className = "xref-preview";
+    box.appendChild(document.importNode(el, true));
+    box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
+    box.querySelectorAll("[id]").forEach(function (n) {
+      if (!n.closest("svg")) n.removeAttribute("id");
+    });
+    return box;
+  }
+
+  document.querySelectorAll('main a[href*="#"]').forEach(function (a) {
+    const id = decodeURIComponent(a.hash.slice(1));
+    if (!isTarget.test(id) || a.origin !== location.origin) return;
+    const url = a.href.split("#")[0];
+    let ready = false, loading = false;
+    window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+      interactive: true, interactiveBorder: 10, placement: "bottom-start",
+      appendTo: function () { return document.body; },
+      touch: false,
+      onShow: function (tip) {
+        if (ready) return;
+        if (!loading) {
+          loading = true;
+          page(url).then(function (doc) {
+            const box = preview(doc, id);
+            if (!box) return;
+            tip.setContent(box);
+            ready = true;
+            if (a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () {}).finally(function () { loading = false; });
+        }
+        return false;
+      },
+      onMount: function (tip) {
+        // Бусад хуудаснаас авсан томьёог зурна
+        const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
+          return !m.querySelector("mjx-container");
+        });
+        if (!raw || !window.MathJax || !MathJax.typeset) return;
+        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        try {
+          MathJax.typeset([tip.popper]);
+          done();
+        } catch (e) {
+          MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
+        }
+      }
+    });
+  });
+});
+
+// Мөрөнд багтахгүй урт томьёог (утасны дэлгэцэд) дотор нь гүйлгэдэг болгоно.
+window.addEventListener("load", function () {
+  const main = document.querySelector("main");
+  if (!main || !window.MathJax || !MathJax.startup) return;
+  function mark() {
+    const all = Array.from(main.querySelectorAll("span.math.inline"));
+    all.forEach(function (m) { m.classList.remove("math-wide"); });
+    const wide = all.filter(function (m) {
+      const c = m.querySelector("mjx-container"), box = m.closest("p, li, td, th, div");
+      if (!c || !box || m.closest("table")) return false;
+      const edge = box.getBoundingClientRect().right + 2;
+      return Array.from(c.querySelectorAll("mjx-math, mjx-math > *")).concat(c).some(function (e) {
+        return e.getBoundingClientRect().right > edge;
+      });
+    });
+    wide.forEach(function (m) { m.classList.add("math-wide"); });
+  }
+  MathJax.startup.promise.then(mark);
+  let width = window.innerWidth, timer;
+  window.addEventListener("resize", function () {
+    if (window.innerWidth === width) return;
+    width = window.innerWidth;
+    clearTimeout(timer);
+    timer = setTimeout(mark, 300);
+  });
+});
+</script>

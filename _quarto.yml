@@ -1,0 +1,128 @@
+project:
+  type: book
+  output-dir: _book
+
+lang: mn
+
+language:
+  title-block-author-single: "Зохиогчид"
+  title-block-author-plural: "Зохиогчид"
+  copy-button-tooltip: "Кодыг хуулах"
+  copy-button-tooltip-success: "Хууллаа!"
+  back-to-top: "Дээш буцах"
+  skip-to-content: "Үндсэн агуулга руу очих"
+  section-title-footnotes: "Зүүлт тайлбар"
+  callout-note-title: "Тэмдэглэл"
+  callout-tip-title: "Зөвлөмж"
+  search-label: "Хайх"
+  search-text-placeholder: "Хайх"
+  search-no-results-text: "Олдсонгүй"
+  search-matching-documents-text: "хуудас олдлоо"
+  search-copy-link-title: "Хайлтын холбоосыг хуулах"
+  search-hide-matches-text: "Нэмэлт илэрцийг нуух"
+  search-more-match-text: "илэрц энэ хуудсанд нэмж бий"
+  search-more-matches-text: "илэрц энэ хуудсанд нэмж бий"
+  search-clear-button-title: "Арилгах"
+  search-detached-cancel-button-title: "Болих"
+  search-submit-button-title: "Хайх"
+  toggle-section: "Хэсгийг дэлгэх, хураах"
+  toggle-sidebar: "Гарчгийг нээх, хаах"
+  toggle-dark-mode: "Харанхуй горим"
+  toggle-navigation: "Цэсийг нээх, хаах"
+  navigation-site-label: "Номын гарчиг"
+  navigation-section-label: "Хэсэг"
+  navigation-toolbar-label: "Хэрэгслийн мөр"
+  navigation-page-label: "Өмнөх ба дараах хуудас"
+  navigation-breadcrumbs-label: "Байрлал"
+  scrollable-code-label: "Гүйлгэж үзэх код"
+  scrollable-output-label: "Гүйлгэж үзэх үр дүн"
+  link-external-newwindow-label: "(шинэ tab-д нээгдэнэ)"
+
+book:
+  title: "Дифференциал тэгшитгэл"
+  subtitle: "Жишээ ба бодлогууд"
+  author: "А. М. Самойленко, С. А. Кривошея, Н. А. Перестюк"
+  cover-image: images/cover.png
+  sidebar:
+    logo: images/must-logo.png
+    # Зөвхөн уншиж байгаа бүлэг дэлгээстэй байна
+    collapse-level: 1
+  chapters:
+    - index.qmd
+    - chapters/intro.qmd
+    - part: "1. Нэгдүгээр эрэмбийн дифференциал тэгшитгэл"
+      chapters:
+        - chapters/ch1-sec01.qmd
+        - chapters/ch1-sec02.qmd
+        - chapters/ch1-sec03.qmd
+        - chapters/ch1-sec04.qmd
+        - chapters/ch1-sec05.qmd
+        - chapters/ch1-sec06.qmd
+        - chapters/ch1-sec07.qmd
+        - chapters/ch1-sec08.qmd
+        - chapters/ch1-exercises.qmd
+    - part: "2. Өндөр эрэмбийн дифференциал тэгшитгэл"
+      chapters:
+        - chapters/ch2-sec09.qmd
+        - chapters/ch2-sec10.qmd
+        - chapters/ch2-sec11.qmd
+        - chapters/ch2-sec12.qmd
+        - chapters/ch2-sec13.qmd
+        - chapters/ch2-sec14.qmd
+        - chapters/ch2-exercises.qmd
+    - part: "3. Хоёрдугаар эрэмбийн шугаман дифференциал тэгшитгэл"
+      chapters:
+        - chapters/ch3-sec15.qmd
+        - chapters/ch3-sec16.qmd
+        - chapters/ch3-sec17.qmd
+        - chapters/ch3-sec18.qmd
+        - chapters/ch3-sec19.qmd
+        - chapters/ch3-exercises.qmd
+    - part: "4. Дифференциал тэгшитгэлийн систем"
+      chapters:
+        - chapters/ch4-sec20.qmd
+        - chapters/ch4-sec21.qmd
+        - chapters/ch4-sec22.qmd
+        - chapters/ch4-sec23.qmd
+        - chapters/ch4-exercises.qmd
+    - part: "5. Дифференциал тэгшитгэлийн шийдийн тогтвортой байдал"
+      chapters:
+        - chapters/ch5-sec24.qmd
+        - chapters/ch5-sec25.qmd
+        - chapters/ch5-sec26.qmd
+        - chapters/ch5-sec27.qmd
+        - chapters/ch5-sec28.qmd
+        - chapters/ch5-exercises.qmd
+    - part: "Нэмэлт"
+      chapters:
+        - chapters/supplement.qmd
+    - part: "Бодлогын хариу"
+      chapters:
+        - chapters/ans-1.qmd
+        - chapters/ans-2.qmd
+        - chapters/ans-3.qmd
+        - chapters/ans-4.qmd
+        - chapters/ans-5.qmd
+        - chapters/ans-A.qmd
+    - chapters/references.qmd
+    - chapters/glossary.qmd
+
+format:
+  html:
+    toc-title: "Дэд гарчиг"
+    theme:
+      light: cosmo
+      dark: darkly
+    css: custom.css
+    toc: true
+    # Эх номын дугаарлалтыг (Бодлого 1.1, Зураг 1, (1)) гараар бичсэн тул автомат дугаар хэрэглэхгүй
+    number-sections: false
+    code-copy: true
+    # Гадаад холбоосыг шинэ tab-д нээнэ (номын доторх нь нэг tab-д)
+    link-external-newwindow: true
+    # Хайлтын системд оруулахгүй (зөвхөн холбоос авсан хүн нээнэ)
+    include-in-header:
+      text: |
+        <meta name="robots" content="noindex, nofollow">
+    # Холбоос дээр хулгана аваачихад агуулгыг харуулах цонх
+    include-after-body: xref-hover.html

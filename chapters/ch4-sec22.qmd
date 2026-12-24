@@ -1,0 +1,905 @@
+# § 22. Тогтмол коэффициенттэй шугаман систем {.unnumbered}
+
+[$$
+\frac{dx}{dt} = Ax, \tag{1}
+$$]{#e22-1}
+хэлбэрийн тогтмол коэффициенттэй шугаман дифференциал тэгшитгэлийн системийг (энд $x = (x_1, \dots, x_n)$ нь $n$-хэмжээст вектор, $A$ нь $n \times n$ хэмжээст тогтмол квадрат матриц) үл мэдэгдэхүүдийг зайлуулах аргаар нэг үл мэдэгдэх функцтэй илүү өндөр эрэмбийн тэгшитгэлд шилжүүлж болно. Гэвч уг тэгшитгэлүүдийн системийг бодох өөр аргууд бас байдаг.
+
+*Эйлерийн арга* нь дараах байдлаас бүрдэнэ. [(1)](#e22-1) системийн шийдийг
+[$$
+x = e^{\lambda t} a, \quad a = (a_1, \dots, a_n) \tag{2}
+$$]{#e22-2}
+хэлбэрээр хайна.
+
+Хэрэв $\lambda$ нь $A$ матрицын хувийн утга, $a$ нь $\lambda$ тоонд харгалзах энэ матрицын хувийн вектор бол [(2)](#e22-2) функц нь [(1)](#e22-1) системийн шийд болно. Хэрэв $A$ матрицын $\lambda_1, \lambda_2, \dots, \lambda_n$ хувийн утгууд нь хосоороо ялгаатай бөгөөд $a_1, a_2, \dots, a_n$ нь энэ матрицын харгалзах хувийн векторууд бол [(1)](#e22-1) тэгшитгэлүүдийн системийн ерөнхий шийд нь
+$$
+x = C_1 e^{\lambda_1 t} a_1 + C_2 e^{\lambda_2 t} a_2 + \dots + C_n e^{\lambda_n t} a_n
+$$
+томьёогоор тодорхойлогдоно. Энд $C_1, C_2, \dots, C_n$ нь дурын тоонууд юм. Хэрэв $A$ матрицын $k$ давтагдсан $\lambda$ хувийн утгын хувьд түүний давхардлын зэрэгтэй тэнцүү тооны $a_1, a_2, \dots, a_k$ шугаман хамааралгүй хувийн векторууд оршдог бол түүнд анхны системийн $k$ ширхэг шугаман хамааралгүй $e^{\lambda t} a_1, e^{\lambda t} a_2, \dots, e^{\lambda t} a_k$ шийдүүд харгалзана.
+
+Хэрэв $\lambda$ хувийн утгад зөвхөн $m$ ($m < k$) ширхэг шугаман хамааралгүй хувийн векторууд харгалзаж байвал $\lambda$-д харгалзах шийдүүдийг $k - m$ зэргийн вектор олон гишүүнтийг $e^{\lambda t}$-ээр үржүүлсэн хэлбэрээр, өөрөөр хэлбэл
+$$
+x = \bigl(a_0 + a_1 t + \dots + a_{k-m} t^{k-m}\bigr) e^{\lambda t}
+$$
+хэлбэрээр хайж болно.
+
+$a_0, a_1, \dots, a_{k-m}$ векторуудыг олохын тулд энэ илэрхийллийг[^typo-s22-ref] [(1)](#e22-1) системд орлуулна. Системийн зүүн ба баруун талуудын төсөөтэй гишүүдийн коэффициентуудыг тэнцүүлснээр $a_0, a_1, \dots, a_{k-m}$ векторуудыг олох тэгшитгэлүүдийг гарган авна.
+
+Хэрэв $A$ матрицын хувийн утгуудын дунд комплекс тоонууд байвал дээр дурдсан аргаар ийм хувийн утгад харгалзах [(1)](#e22-1) системийн шийдийг комплекс функцүүдээр байгуулна. Шийдийг бодит функцүүдээр илэрхийлэхийн тулд ($A$ нь бодит матриц байх тохиолдолд) $\lambda = \alpha \pm \beta i$ ($\beta \neq 0$) хувийн утгад харгалзах комплекс шийдийн бодит болон хуурмаг хэсгүүд нь шугаман хамааралгүй шийдүүд болно гэдгийг ашиглах хэрэгтэй.
+
+[(1)](#e22-1) тэгшитгэлүүдийн системийг бодох өөр нэг арга нь энэ системийн суурь матрицыг шууд олоход үндэслэдэг.
+
+[$$
+e^A = E + \frac{1}{1!} A + \frac{1}{2!} A^2 + \frac{1}{3!} A^3 + \dots = \sum_{j=0}^{\infty} \frac{1}{j!} A^j \tag{3}
+$$]{#e22-3}
+цувааны нийлбэрийг $A$ матрицын $e^A$ *экспонент* гэж нэрлэнэ. Энд $E$ нь нэгж матриц юм. Матрицан экспонентийн чанарууд:
+
+а) хэрэв $AB = BA$ бол $e^{A+B} = e^A \cdot e^B = e^B \cdot e^A$;
+
+б) хэрэв $A = T^{-1} J T$ бол $e^A = T^{-1} e^J T$;
+
+в) $X(t) = e^{At}$ матриц нь $\dfrac{dX}{dt} = AX$, $X(0) = E$ матрицан Кошийн бодлогын шийд болно, өөрөөр хэлбэл [(1)](#e22-1) системийн суурь матриц болно.
+
+в) чанараас $x(0) = x_0$ нөхцөлийг хангах [(1)](#e22-1) системийн $x(t)$ шийд нь $x(t) = e^{At} x_0$ илэрхийллээр тодорхойлогдох нь мөрдөн гарна. Иймд [(1)](#e22-1) тэгшитгэлүүдийн системийн шийдүүдийг олох бодлого нь $A$ матрицаар $e^{At}$ матрицыг олох бодлоготой эквивалент байна.
+
+$e^{At}$ матрицыг бодохын тулд $e^{At} = T^{-1} e^{J_A t} T$ тул $A$ матрицыг $A = T^{-1} J_A T$ хэлбэртэй тавихад тохиромжтой байдаг. Энд $J_A$ нь $A$ матрицын Жорданы хэлбэр юм.
+
+$J$ нь Жорданы эс:
+$$
+J = \begin{pmatrix}
+\lambda & 1 & 0 & \dots & 0 \\
+0 & \lambda & 1 & \dots & 0 \\
+\cdot & \cdot & \cdot & \cdot & \cdot \\
+0 & 0 & 0 & \dots & \lambda
+\end{pmatrix}
+$$
+тул $J$-ийг $J = \lambda E + I$ хэлбэртэй тавибал (энд
+$$
+I = \begin{pmatrix}
+0 & 1 & 0 & \dots & 0 \\
+0 & 0 & 1 & \dots & 0 \\
+\cdot & \cdot & \cdot & \cdot & \cdot \\
+0 & 0 & 0 & \dots & 0
+\end{pmatrix})
+$$
+$e^{Jt} = e^{\lambda t} e^{It}$ болно. $J$ эсийн хэмжээ $r$ бол $I^r = 0$ тул [(3)](#e22-3) цувааны тусламжтайгаар $e^{It}$ матрицыг хялбархан олж болно; өөрөөр хэлбэл уг цуваанд зөвхөн эхний $r$ гишүүн нь тэгээс ялгаатай байна.
+
+## Бодолттой бодлогууд {.unnumbered}
+
+::: {#p4-32 .book-example}
+### Бодлого 4.32 {.unnumbered}
+
+$$
+\frac{dx}{dt} = 5x + 2y, \quad \frac{dy}{dt} = -4x - y
+$$
+тэгшитгэлүүдийн системийг бод.
+
+**Бодолт.** Энэ системийн тухайн шийдүүдийг $x = \alpha e^{\lambda t}$, $y = \beta e^{\lambda t}$ хэлбэрээр хайя. Эдгээр илэрхийллийг өгөгдсөн системд орлуулбал $\alpha$ ба $\beta$-г тодорхойлох шугаман нэгэн төрлийн тэгшитгэлийн систем гарна:
+[$$
+(5 - \lambda)\alpha + 2\beta = 0, \quad -4\alpha + (-1 - \lambda)\beta = 0. \tag{4}
+$$]{#e22-4}
+
+Уг систем нь өөрийн тодорхойлогч
+$$
+\begin{vmatrix}
+5 - \lambda & 2 \\
+-4 & -1 - \lambda
+\end{vmatrix} = 0,
+$$
+өөрөөр хэлбэл $\lambda_1 = 1$, $\lambda_2 = 3$ үед тривиал бус шийдтэй байна.
+
+$\lambda = \lambda_1 = 1$ үед [(4)](#e22-4) тэгшитгэлүүдийн систем нь $4\alpha + 2\beta = 0$ тэгшитгэлтэй эквивалент бөгөөд түүний нэг шийд нь $\alpha = 1$, $\beta = -2$ юм. Иймээс $x_1 = e^t$, $y_1 = -2e^t$ нь анхны тэгшитгэлүүдийн системийн шийд болно.
+
+$\lambda_2 = 3$ язгуурыг [(4)](#e22-4) системд орлуулбал түүнтэй эквивалент $2\alpha + 2\beta = 0$ тэгшитгэл гарна. Түүний нэг шийд нь $\alpha = 1$, $\beta = -1$. Ийнхүү анхны тэгшитгэлүүдийн системийн өөр нэг шийд $x_2 = e^{3t}$, $y_2 = -e^{3t}$ олдлоо.
+$$
+\begin{vmatrix}
+e^t & e^{3t} \\
+-2e^t & -e^{3t}
+\end{vmatrix} = e^{4t} \neq 0
+$$
+тул[^typo-432] олдсон хоёр шийд нь шугаман хамааралгүй шийдүүд бөгөөд улмаар шийдүүдийн суурь систем (шийдүүдийн огторгуйн базис) үүсгэнэ.
+
+Тиймээс анхны тэгшитгэлүүдийн системийн бүх шийд $x = C_1 e^t + C_2 e^{3t}$, $y = -2C_1 e^t - C_2 e^{3t}$ томьёогоор илэрхийлэгдэнэ. Энд $C_1$ ба $C_2$ нь дурын тогтмолууд.
+:::
+
+::: {#p4-33 .book-example}
+### Бодлого 4.33 {.unnumbered}
+
+$$
+\frac{dx}{dt} = 3x + y, \quad \frac{dy}{dt} = -x + y
+$$
+тэгшитгэлүүдийн системийг бод. Бүх шийдээс $x(0) = 1$, $y(0) = 0$ нөхцөлийг хангах шийдийг ялган ол.
+
+**Бодолт.** Характеристик тэгшитгэлийг зохиож бодъё:
+$$
+\begin{vmatrix}
+3 - \lambda & 1 \\
+-1 & 1 - \lambda
+\end{vmatrix} = 0, \quad \lambda^2 - 4\lambda + 4 = 0, \quad \lambda_1 = \lambda_2 = 2.
+$$
+
+Түүний язгуурууд тэнцүү тул энэ тохиолдолд анхны системийн шугаман хамааралгүй хоёр шийдийг $x = \alpha e^{2t}$, $y = \beta e^{2t}$ хэлбэрээр олж чадахгүй (ийм хэлбэртэй шугаман хамааралгүй хоёр шийд оршихгүй). Энэ хэлбэртэй нэг шийдийг олж болно. Түүний хувьд $\alpha$ ба $\beta$ нь $\alpha + \beta = 0$ тэгшитгэлээс тодорхойлогдох бөгөөд түүний нэг шийд нь $\alpha = 1$, $\beta = -1$ байна. Иймээс $x_1(t) = e^{2t}$, $y_1(t) = -e^{2t}$ нь анхны тэгшитгэлүүдийн системийн шийд болно.
+
+Анхны системийн олдсон шийдээс шугаман хамааралгүй өөр нэг шийдийг $x_2 = (\alpha + \gamma t) e^{2t}$, $y_2 = (\beta + \delta t) e^{2t}$ хэлбэрээр хайя. Эдгээр илэрхийллийг анхны тэгшитгэлүүдэд орлуулбал
+$$
+\begin{aligned}
+\gamma + 2(\alpha + \gamma t) &= 3(\alpha + \gamma t) + \beta + \delta t, \\
+\delta + 2(\beta + \delta t) &= -\alpha - \gamma t + \beta + \delta t
+\end{aligned}
+$$
+гарна. Эдгээр тэнцэтгэл нь $\alpha - \gamma + \beta = 0$, $\gamma + \delta = 0$ байх тэр ба зөвхөн тэр үед адилтгал биелнэ.
+
+Гарсан алгебрийн тэгшитгэлүүдийн систем нь шугаман хамааралгүй хоёр шийдтэй, тухайлбал $\alpha = 1$, $\beta = -1$, $\gamma = \delta = 0$ болон $\alpha = 1$, $\beta = 0$, $\gamma = 1$, $\delta = -1$. Улмаар анхны тэгшитгэлүүдийн шугаман хамааралгүй хоёр шийд олдлоо:
+$$
+x_1(t) = e^{2t}, \quad y_1(t) = -e^{2t} \quad \text{ба} \quad x_2(t) = (1 + t)e^{2t}, \quad y_2(t) = -te^{2t}.
+$$
+
+Анхны тэгшитгэлүүдийн системийн бүх шийд
+$$
+\begin{aligned}
+x &= C_1 e^{2t} + C_2 (1 + t)e^{2t}, \\
+y &= -C_1 e^{2t} - C_2 t e^{2t}
+\end{aligned}
+$$
+хэлбэрээр бичигдэнэ.
+
+Одоо $x(0) = 1$, $y(0) = 0$ байх шийдийг олоход хялбар. $1 = C_1 + C_2$, $0 = -C_1$ тэгшитгэлүүдээс $C_1 = 0$, $C_2 = 1$ гарна. Эрж буй шийд нь $x = (1 + t)e^{2t}$, $y = -t e^{2t}$ байна.
+:::
+
+::: {#p4-34 .book-example}
+### Бодлого 4.34 {.unnumbered}
+
+$$
+\frac{dx}{dt} = 3x + 2y, \quad \frac{dy}{dt} = -x + y
+$$
+тэгшитгэлүүдийн системийг[^typo-434a] бод.
+
+**Бодолт.** Характеристик тэгшитгэлийн язгууруудыг олъё:
+$$
+\begin{vmatrix}
+3 - \lambda & 2 \\
+-1 & 1 - \lambda
+\end{vmatrix} = 0, \quad \lambda^2 - 4\lambda + 5 = 0, \quad \lambda_{1,2} = 2 \pm i.
+$$
+
+$\lambda_1 = 2 - i$ язгуурт харгалзах өгөгдсөн тэгшитгэлүүдийн системийн $x = \alpha e^{\lambda_1 t}$, $y = \beta e^{\lambda_1 t}$ комплекс шийдийг олъё. Энд $\alpha$ ба $\beta$ нь комплекс тоонууд гэдгийг тэмдэглэе. $\alpha$ ба $\beta$ тоонуудыг $(3 - \lambda_1)\alpha + 2\beta = 0$, өөрөөр хэлбэл $(1 + i)\alpha + 2\beta = 0$ тэгшитгэлээс тодорхойлно. Түүний нэг шийд нь $\alpha = 1 - i$, $\beta = -1$; иймээс
+$$
+x = (1 - i) e^{(2-i)t}, \quad y = -e^{(2-i)t}
+$$
+нь анхны тэгшитгэлүүдийн системийн комплекс шийд бөгөөд үүнийг
+$$
+x = (1 - i) e^{2t} (\cos t - i\sin t) = e^{2t} \bigl(\cos t - \sin t - i(\cos t + \sin t)\bigr), \quad y = -e^{2t}(\cos t - i\sin t)
+$$
+хэлбэртэй[^typo-434b] бичье.
+
+Гарсан шийдийн бодит ба хуурмаг хэсгүүд нь тус тусдаа өгөгдсөн тэгшитгэлүүдийн шийд болдог нь мэдэгдэж байгаа.
+
+Ийнхүү анхны системийн бодит хоёр шийдийг гарган авлаа:
+$$
+\begin{aligned}
+x_1(t) &= e^{2t}(\cos t - \sin t), & y_1(t) &= -e^{2t}\cos t, \\
+x_2(t) &= -e^{2t}(\cos t + \sin t), & y_2(t) &= e^{2t}\sin t.
+\end{aligned}
+$$
+
+Олдсон шийдүүд шугаман хамааралгүй шийдүүд гэдэгт итгэхэд төвөггүй тул анхны тэгшитгэлүүдийн системийн ерөнхий шийд нь
+$$
+x = e^{2t}\bigl((C_1 - C_2)\cos t - (C_1 + C_2)\sin t\bigr), \quad y = -e^{2t}(C_1\cos t - C_2\sin t)
+$$
+хэлбэртэй байна.
+:::
+
+::: {#p4-35 .book-example}
+### Бодлого 4.35 {.unnumbered}
+
+$$
+\frac{dx}{dt} = y + z; \quad \frac{dy}{dt} = x + z; \quad \frac{dz}{dt} = x + y
+$$
+тэгшитгэлүүдийн системийг бод.
+
+**Бодолт.** Шийдийг $x = \alpha e^{\lambda t}$, $y = \beta e^{\lambda t}$, $z = \gamma e^{\lambda t}$ хэлбэрээр хайя. $\alpha, \beta, \gamma$ ба $\lambda$-г тодорхойлох
+[$$
+\begin{cases}
+-\lambda \alpha + \beta + \gamma = 0, \\
+\alpha + (-\lambda)\beta + \gamma = 0, \\
+\alpha + \beta - \lambda \gamma = 0
+\end{cases} \tag{5}
+$$]{#e22-5}
+тэгшитгэлүүдийн систем гарна.
+
+Энэ систем нь
+$$
+\begin{vmatrix}
+-\lambda & 1 & 1 \\
+1 & -\lambda & 1 \\
+1 & 1 & -\lambda
+\end{vmatrix} = 0, \quad \lambda^3 - 3\lambda - 2 = 0,
+$$
+өөрөөр хэлбэл $\lambda_1 = 2$, $\lambda_2 = \lambda_3 = -1$ үед тривиал бус шийдтэй байна.
+
+$\lambda_1 = 2$ язгуурт хоёр тэгшитгэлээс тогтох систем харгалзана (гурав дахь нь эхний хоёрын мөрдлөгөө болно):
+$$
+\begin{cases}
+-2\alpha + \beta + \gamma = 0, \\
+\alpha - 2\beta + \gamma = 0.
+\end{cases}
+$$
+
+Түүний нэг шийд нь $\alpha = 1$, $\beta = 1$, $\gamma = 1$. Эндээс анхны тэгшитгэлүүдийн системийн нэг шийд $x_1 = e^{2t}$, $y_1 = e^{2t}$, $z_1 = e^{2t}$ гарна. $\lambda = \lambda_2 = -1$ үед [(5)](#e22-5) алгебрийн тэгшитгэлүүдийн системийн матрицын ранг нэгтэй тэнцүү тул уг систем нь $\alpha + \beta + \gamma = 0$ гэсэн нэг тэгшитгэлд шилжинэ. Энэ тэгшитгэл нь шугаман хамааралгүй хоёр шийдтэй, тухайлбал $\alpha = 1$, $\beta = 0$, $\gamma = -1$ ба $\alpha = 0$, $\beta = -1$, $\gamma = 1$. Тэдгээрийн тус бүрт анхны тэгшитгэлүүдийн системийн нэг шийд харгалзана: $x_2 = e^{-t}$, $y_2 = 0$, $z_2 = -e^{-t}$; $x_3 = 0$, $y_3 = -e^{-t}$, $z_3 = e^{-t}$.
+
+$$
+\left.\begin{vmatrix}
+e^{2t} & e^{2t} & e^{2t} \\
+e^{-t} & 0 & -e^{-t} \\
+0 & -e^{-t} & e^{-t}
+\end{vmatrix}\right|_{t=0} = \begin{vmatrix}
+1 & 1 & 1 \\
+1 & 0 & -1 \\
+0 & -1 & 1
+\end{vmatrix} = -3 \neq 0
+$$
+тул олдсон шийдүүд нь шугаман хамааралгүй шийдүүд бөгөөд улмаар анхны тэгшитгэлүүдийн шийдүүдийн суурь систем үүсгэнэ. Ерөнхий шийд нь $x = C_1 e^{2t} + C_2 e^{-t}$, $y = C_1 e^{2t} - C_3 e^{-t}$, $z = C_1 e^{2t} - C_2 e^{-t} + C_3 e^{-t}$ хэлбэртэй байна.
+:::
+
+::: {#p4-36 .book-example}
+### Бодлого 4.36 {.unnumbered}
+
+1\) $A = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$; 2) $A = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ бол $e^{At}$-г бод.
+
+**Бодолт.** 1) Матрицан экспонентийн тодорхойлолтоор
+$$
+e^{At} = E + At + \frac{A^2 t^2}{2!} + \dots
+$$
+байна. $A^k$ ($k = 2, 3, \dots$) матрицуудыг бодъё:
+$$
+A^2 = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = E,
+$$
+$$
+A^3 = A^2 A = EA = A, \quad A^4 = A^2 \cdot A^2 = E \cdot E = E.
+$$
+
+Ийнхүү $k = 2p + 1$ бол $A^k = A$, $k = 2p$ бол $A^k = E$ байна. Тиймээс
+$$
+\begin{aligned}
+e^{At} &= E + At + E \frac{t^2}{2!} + A \frac{t^3}{3!} + E \frac{t^4}{4!} + \dots = \\
+&= \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} + \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} t + \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} \frac{t^2}{2!} + \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \frac{t^3}{3!} + \dots = \\
+&= \begin{pmatrix}
+1 + \dfrac{t^2}{2!} + \dfrac{t^4}{4!} + \dots & t + \dfrac{t^3}{3!} + \dfrac{t^5}{5!} + \dots \\
+t + \dfrac{t^3}{3!} + \dfrac{t^5}{5!} + \dots & 1 + \dfrac{t^2}{2!} + \dfrac{t^4}{4!} + \dots
+\end{pmatrix} = \begin{pmatrix} \operatorname{ch} t & \operatorname{sh} t \\ \operatorname{sh} t & \operatorname{ch} t \end{pmatrix}.
+\end{aligned}
+$$
+
+2\) Дээрхийн адилаар $A^k$ матрицуудыг бодъё:
+$$
+\begin{aligned}
+A^2 &= \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}; \\
+A^3 &= A^2 \cdot A = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}; \\
+A^4 &= A^3 \cdot A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}.
+\end{aligned}
+$$
+
+Эндээс $A^{2k} = (-1)^k E$, $A^{2k+1} = (-1)^k A$, $k = 0, 1, 2, \dots$ болох нь харагдаж байна. Тиймээс
+$$
+\begin{aligned}
+e^{At} &= E + At - E \frac{t^2}{2!} - A \frac{t^3}{3!} + E \frac{t^4}{4!} + \dots = \\
+&= \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} + \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} t - \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} \frac{t^2}{2!} - \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \frac{t^3}{3!} + \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} \frac{t^4}{4!} + \dots = \\
+&= \begin{pmatrix}
+1 - \dfrac{t^2}{2!} + \dfrac{t^4}{4!} - \dots & t - \dfrac{t^3}{3!} + \dfrac{t^5}{5!} - \dots \\
+-t + \dfrac{t^3}{3!} - \dfrac{t^5}{5!} + \dots & 1 - \dfrac{t^2}{2!} + \dfrac{t^4}{4!} - \dots
+\end{pmatrix} = \begin{pmatrix} \cos t & \sin t \\ -\sin t & \cos t \end{pmatrix}.
+\end{aligned}
+$$[^typo-436]
+:::
+
+::: {#p4-37 .book-example}
+### Бодлого 4.37 {.unnumbered}
+
+1\) $A = \begin{pmatrix} 3 & -2 \\ 4 & -3 \end{pmatrix}$; 2) $A = \begin{pmatrix} 3 & 1 \\ -1 & 1 \end{pmatrix}$ бол $e^{At}$ матрицыг бод.
+
+**Бодолт.** 1) Өгөгдсөн матрицын хувийн утгууд $\lambda_1 = 1$, $\lambda_2 = -1$ байна. $A = T^{-1} J T$ (энд $J = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$) байх бөхөөгүй $T = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ матрицыг олъё. $T$ матрицыг тодорхойлохын тулд
+$$
+\begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} 3 & -2 \\ 4 & -3 \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} a & b \\ c & d \end{pmatrix}
+$$
+буюу
+$$
+\begin{pmatrix} 3a + 4b & -2a - 3b \\ 3c + 4d & -2c - 3d \end{pmatrix} = \begin{pmatrix} a & b \\ -c & -d \end{pmatrix}
+$$
+тэгшитгэл гарна.
+
+Эндээс $a + 2b = 0$, $c + d = 0$. Гарсан тэгшитгэлүүдийн нэг шийд нь $a = 2$, $b = -1$, $c = -1$, $d = 1$ тул $T$ матрицын оронд
+$$
+T = \begin{pmatrix} 2 & -1 \\ -1 & 1 \end{pmatrix}
+$$
+матрицыг авч болно. $T$ матрицын урвуу матриц нь
+$$
+T^{-1} = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}
+$$
+хэлбэртэй гэдгийг шалгахад төвөггүй. Ийнхүү
+$$
+\begin{pmatrix} 3 & -2 \\ 4 & -3 \end{pmatrix} = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} 2 & -1 \\ -1 & 1 \end{pmatrix}
+$$
+тэнцэтгэл биелнэ. $e^{At} = T^{-1} e^{Jt} T$ тэнцэтгэлийг тооцвол
+$$
+e^{At} = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} \begin{pmatrix} e^t & 0 \\ 0 & e^{-t} \end{pmatrix} \begin{pmatrix} 2 & -1 \\ -1 & 1 \end{pmatrix} = \begin{pmatrix} e^t & e^{-t} \\ e^t & 2e^{-t} \end{pmatrix} \begin{pmatrix} 2 & -1 \\ -1 & 1 \end{pmatrix} = \begin{pmatrix} 2e^t - e^{-t} & -e^t + e^{-t} \\ 2e^t - 2e^{-t} & -e^t + 2e^{-t} \end{pmatrix}
+$$
+болно.
+
+2)
+$$
+\begin{vmatrix} 3 - \lambda & 1 \\ -1 & 1 - \lambda \end{vmatrix} = 0, \quad \lambda^2 - 4\lambda + 4 = 0
+$$
+тэгшитгэлээс өгөгдсөн матрицын хувийн утгуудыг олъё: $\lambda_1 = \lambda_2 = 2$.
+$$
+A - \lambda E = \begin{pmatrix} 3 - 2 & 1 \\ -1 & 1 - 2 \end{pmatrix} = \begin{pmatrix} 1 & 1 \\ -1 & -1 \end{pmatrix}
+$$
+матрицын ранг 1 тул $A$ матрицын Жорданы хэлбэр нь $J = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$ байна. $A = T^{-1} J T$ байх $T = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ матрицыг
+$$
+\begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} 3 & 1 \\ -1 & 1 \end{pmatrix} = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix} \begin{pmatrix} a & b \\ c & d \end{pmatrix}
+$$
+тэнцэтгэлээс тодорхойлъё.
+
+$a, b, c$ ба $d$-г олохын тулд $3a - b = 2a + c$, $a + b = 2b + d$, $3c - d = 2c$, $c + d = 2d$ шугаман тэгшитгэлийн систем гарах бөгөөд энэ нь $a - b - c = 0$, $c - d = 0$ системтэй эквивалент байна. Гарсан тэгшитгэлүүдийн нэг шийд нь $a = 3$, $b = 2$, $c = 1$, $d = 1$. Ийнхүү
+$$
+T = \begin{pmatrix} 3 & 2 \\ 1 & 1 \end{pmatrix}.
+$$
+Түүний урвуу матриц нь
+$$
+T^{-1} = \begin{pmatrix} 1 & -2 \\ -1 & 3 \end{pmatrix}
+$$
+хэлбэртэй. $A = T^{-1} J T$ тэнцэтгэлийг ийнхүү бичье:
+$$
+\begin{pmatrix} 3 & 1 \\ -1 & 1 \end{pmatrix} = \begin{pmatrix} 1 & -2 \\ -1 & 3 \end{pmatrix} \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix} \begin{pmatrix} 3 & 2 \\ 1 & 1 \end{pmatrix}.
+$$
+
+$e^{Jt} = e^{2t} \begin{pmatrix} 1 & t \\ 0 & 1 \end{pmatrix}$ тул
+$$
+e^{At} = \begin{pmatrix} 1 & -2 \\ -1 & 3 \end{pmatrix} \begin{pmatrix} e^{2t} & te^{2t} \\ 0 & e^{2t} \end{pmatrix} \begin{pmatrix} 3 & 2 \\ 1 & 1 \end{pmatrix} = \begin{pmatrix} (t+1)e^{2t} & te^{2t} \\ -te^{2t} & (1-t)e^{2t} \end{pmatrix}
+$$
+болно.
+:::
+
+::: {#p4-38 .book-example}
+### Бодлого 4.38 {.unnumbered}
+
+1\) $A = \begin{pmatrix} \alpha & \beta \\ -\beta & \alpha \end{pmatrix}$; 2) $A = \begin{pmatrix} 5 & 10 \\ -2 & -3 \end{pmatrix}$ бол $e^{At}$ матрицыг бод.
+
+**Бодолт.** 1) $A$ матрицыг $A = \alpha E + \beta I$ хэлбэрээр илэрхийлье. Энд
+$$
+E = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}, \quad I = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}.
+$$
+
+$\alpha E$ матриц нь $\beta I$ матрицтай коммутатив тул
+$$
+e^{At} = e^{\alpha Et} e^{\beta It}
+$$
+байна. Харин $e^{\alpha Et} = e^{\alpha t} E$ тул $e^{At} = e^{\alpha t} \cdot e^{\beta It}$. $e^{It}$ матриц нь [4.36](#p4-36) дугаар бодлогод олдсон:
+$$
+e^{It} = \begin{pmatrix} \cos t & \sin t \\ -\sin t & \cos t \end{pmatrix}.
+$$
+Тиймээс
+$$
+e^{\beta It} = \begin{pmatrix} \cos \beta t & \sin \beta t \\ -\sin \beta t & \cos \beta t \end{pmatrix}.
+$$
+Ийнхүү
+$$
+e^{At} = e^{\alpha t} \cdot e^{\beta It} = \begin{pmatrix} e^{\alpha t}\cos \beta t & e^{\alpha t}\sin \beta t \\ -e^{\alpha t}\sin \beta t & e^{\alpha t}\cos \beta t \end{pmatrix}.
+$$
+
+2)
+$$
+\begin{vmatrix} 5 - \lambda & 10 \\ -2 & -3 - \lambda \end{vmatrix} = 0
+$$
+тэгшитгэлээс өгөгдсөн матрицын хувийн утгуудыг олъё: $\lambda_1 = 1 - 2i$, $\lambda_2 = 1 + 2i$. Тиймээс матрицын бодит Жорданы хэлбэр нь $J = \begin{pmatrix} 1 & 2 \\ -2 & 1 \end{pmatrix}$ байна. $A = T^{-1} J T$ байх, өөрөөр хэлбэл
+$$
+\begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} 5 & 10 \\ -2 & -3 \end{pmatrix} = \begin{pmatrix} 1 & 2 \\ -2 & 1 \end{pmatrix} \begin{pmatrix} a & b \\ c & d \end{pmatrix}
+$$
+буюу
+$$
+\begin{pmatrix} 5a - 2b & 10a - 3b \\ 5c - 2d & 10c - 3d \end{pmatrix} = \begin{pmatrix} a + 2c & b + 2d \\ -2a + c & -2b + d \end{pmatrix}
+$$
+тэнцэтгэл биелдэг байх бөхөөгүй бодит $T = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ матрицыг олъё.
+
+$a, b, c$ ба $d$ тогтмолуудыг тодорхойлохын тулд
+$$
+\begin{aligned}
+4a - 2b - 2c &= 0, & 10a - 4b - 2d &= 0; \\
+4c - 2d + 2a &= 0, & 10c - 4d + 2b &= 0
+\end{aligned}
+$$
+тэгшитгэлүүдийн систем гарна. Гарсан тэгшитгэлүүдийн системийн нэг шийд нь $a = 0$, $b = -1$, $c = 1$, $d = 2$. Ийнхүү $T = \begin{pmatrix} 0 & -1 \\ 1 & 2 \end{pmatrix}$. Тэгвэл $T^{-1} = \begin{pmatrix} 2 & 1 \\ -1 & 0 \end{pmatrix}$.
+
+$A = T^{-1} J T$ тэнцэтгэлийг ийнхүү бичье:
+$$
+\begin{pmatrix} 5 & 10 \\ -2 & -3 \end{pmatrix} = \begin{pmatrix} 2 & 1 \\ -1 & 0 \end{pmatrix} \begin{pmatrix} 1 & 2 \\ -2 & 1 \end{pmatrix} \begin{pmatrix} 0 & -1 \\ 1 & 2 \end{pmatrix}.
+$$
+
+Энэ бодлогын 1-р хэсгийн бодолтоос
+$$
+e^{Jt} = e^{\begin{pmatrix} 1 & 2 \\ -2 & 1 \end{pmatrix} t} = \begin{pmatrix} e^t \cos 2t & e^t \sin 2t \\ -e^t \sin 2t & e^t \cos 2t \end{pmatrix}
+$$
+болох нь мөрдөн гарна. Тиймээс
+$$
+\begin{aligned}
+e^{At} &= \begin{pmatrix} 2 & 1 \\ -1 & 0 \end{pmatrix} \begin{pmatrix} e^t \cos 2t & e^t \sin 2t \\ -e^t \sin 2t & e^t \cos 2t \end{pmatrix} \begin{pmatrix} 0 & -1 \\ 1 & 2 \end{pmatrix} = \\
+&= \begin{pmatrix} e^t(2\sin 2t + \cos 2t) & 5e^t \sin 2t \\ -e^t \sin 2t & e^t(\cos 2t - 2\sin 2t) \end{pmatrix}.
+\end{aligned}
+$$
+:::
+
+::: {#p4-39 .book-example}
+### Бодлого 4.39 {.unnumbered}
+
+$$
+\frac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix}, \quad A = \begin{pmatrix} -2 & -2 \\ 4 & 4 \end{pmatrix}
+$$
+тэгшитгэлүүдийн системийг $e^{At}$ матрицыг бодож олсноор бод.
+
+**Бодолт.** $A$ матрицын хувийн утгууд нь $\lambda_1 = 0$, $\lambda_2 = 2$ байна.
+$$
+\begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} -2 & -2 \\ 4 & 4 \end{pmatrix} = \begin{pmatrix} 0 & 0 \\ 0 & 2 \end{pmatrix} \begin{pmatrix} a & b \\ c & d \end{pmatrix}
+$$
+байх[^typo-439a] $T = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ матрицыг олъё. Бичигдсэн тэнцэтгэлийн хоёр тал дахь матрицуудыг үржүүлбэл $a, b, c$ ба $d$ тоонуудыг тодорхойлох $-a + 2b = 0$, $-c + d = 0$ тэгшитгэлүүдийн систем гарна. Энэ алгебрийн тэгшитгэлүүдийн систем нь $a = 2$, $b = 1$, $c = 1$, $d = 1$ гэсэн шийдтэй. Тиймээс
+$$
+T = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}, \quad T^{-1} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}.
+$$
+
+$A = T^{-1} J T$ тэнцэтгэлийг тооцвол
+$$
+\begin{aligned}
+e^{At} &= \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix} e^{\begin{pmatrix} 0 & 0 \\ 0 & 2 \end{pmatrix} t} \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix} \begin{pmatrix} 1 & 0 \\ 0 & e^{2t} \end{pmatrix} \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} = \\
+&= \begin{pmatrix} 1 & -e^{2t} \\ -1 & 2e^{2t} \end{pmatrix} \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} = \begin{pmatrix} 2 - e^{2t} & 1 - e^{2t} \\ -2 + 2e^{2t} & -1 + 2e^{2t} \end{pmatrix}
+\end{aligned}
+$$
+гарна. Ийнхүү өгөгдсөн тэгшитгэлүүдийн системийн $t = 0$ үед $x_0$ цэгээр дайрах дурын $x(t)$ шийдийг[^typo-439b]
+$$
+x(t) = \begin{pmatrix} 2 - e^{2t} & 1 - e^{2t} \\ -2 + 2e^{2t} & -1 + 2e^{2t} \end{pmatrix} x_0
+$$
+хэлбэрээр бичье.
+:::
+
+::: {#p4-40 .book-example}
+### Бодлого 4.40 {.unnumbered}
+
+$e^{At}$ матрицыг бодож,
+$$
+\frac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}, \quad A = \begin{pmatrix} 1 & 1 & -1 \\ -1 & 2 & -1 \\ 2 & -1 & 4 \end{pmatrix}
+$$
+тэгшитгэлүүдийн системийн $x(0) = \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix}$ нөхцөлийг хангах шийдийг ол.
+
+**Бодолт.** $A$ матрицын хувийн утгуудыг
+$$
+\begin{vmatrix} 1 - \lambda & 1 & -1 \\ -1 & 2 - \lambda & -1 \\ 2 & -1 & 4 - \lambda \end{vmatrix} = 0, \quad (\lambda - 2)^2 (\lambda - 3) = 0
+$$
+тэгшитгэлээс тодорхойлъё. $\lambda_1 = \lambda_2 = 2$, $\lambda_3 = 3$ гарна.
+$$
+A - \lambda_1 E = \begin{pmatrix} -1 & 1 & -1 \\ -1 & 0 & -1 \\ 2 & -1 & 2 \end{pmatrix}
+$$
+матрицын ранг хоёртой тэнцүү; улмаар $A$ матрицын Жорданы хэлбэр нь
+$$
+J = \begin{pmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{pmatrix}
+$$
+байна. $A = T^{-1} J T$ байх
+$$
+T = \begin{pmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \end{pmatrix}
+$$
+матрицыг
+$$
+\begin{pmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \end{pmatrix} \begin{pmatrix} 1 & 1 & -1 \\ -1 & 2 & -1 \\ 2 & -1 & 4 \end{pmatrix} = \begin{pmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{pmatrix} \begin{pmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \end{pmatrix}
+$$
+матрицан тэгшитгэлээс тодорхойлно.
+
+Энэ тэгшитгэлтэй эквивалент $a_{ij}$-ийн хувьд алгебрийн тэгшитгэлүүдийн системийг бичиж үзвэл түүний нэг шийд нь $a_{11} = 3$, $a_{13} = 2$, $a_{12} = a_{32} = 0$, $a_{21} = a_{22} = a_{23} = a_{31} = a_{33} = 1$ болоход[^typo-440a] итгэхэд төвөггүй.
+
+$T$ ба $T^{-1}$ матрицуудыг олъё:
+$$
+T = \begin{pmatrix} 3 & 0 & 2 \\ 1 & 1 & 1 \\ 1 & 0 & 1 \end{pmatrix}, \quad T^{-1} = \begin{pmatrix} 1 & 0 & -2 \\ 0 & 1 & -1 \\ -1 & 0 & 3 \end{pmatrix}.
+$$
+$$
+e^{Jt} = \begin{pmatrix} e^{2t} & te^{2t} & 0 \\ 0 & e^{2t} & 0 \\ 0 & 0 & e^{3t} \end{pmatrix}
+$$
+тул
+$$
+\begin{aligned}
+e^{At} &= \begin{pmatrix} 1 & 0 & -2 \\ 0 & 1 & -1 \\ -1 & 0 & 3 \end{pmatrix} \begin{pmatrix} e^{2t} & te^{2t} & 0 \\ 0 & e^{2t} & 0 \\ 0 & 0 & e^{3t} \end{pmatrix} \begin{pmatrix} 3 & 0 & 2 \\ 1 & 1 & 1 \\ 1 & 0 & 1 \end{pmatrix} = \\
+&= \begin{pmatrix}
+e^{2t}(3 + t) - 2e^{3t} & te^{2t} & e^{2t}(2 + t) - 2e^{3t} \\
+e^{2t} - e^{3t} & e^{2t} & e^{2t} - e^{3t} \\
+-(3 + t)e^{2t} + 3e^{3t} & -te^{2t} & -e^{2t}(2 + t) + 3e^{3t}
+\end{pmatrix}.
+\end{aligned}
+$$
+
+Анхны тэгшитгэлүүдийн системийн эрж буй шийд нь[^typo-440b]
+$$
+x(t) = e^{At} \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix} = \begin{pmatrix} te^{2t} \\ e^{2t} \\ -te^{2t} \end{pmatrix}
+$$
+хэлбэртэй байна.
+:::
+
+::: {#p4-41 .book-example}
+### Бодлого 4.41 {.unnumbered}
+
+$$
+\frac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix}, \quad A = \begin{pmatrix} -3 & 4 \\ -1 & 1 \end{pmatrix}
+$$
+тэгшитгэлүүдийн системийн $x(0) = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$ нөхцөлийг хангах шийдийг ол.
+
+**Бодолт.** Характеристикийн
+$$
+\begin{vmatrix} -3 - \lambda & 4 \\ -1 & 1 - \lambda \end{vmatrix} = 0, \quad \lambda^2 + 2\lambda + 1 = 0
+$$
+тэгшитгэлээс $A$ матрицын хувийн утгуудыг олъё: $\lambda_1 = \lambda_2 = -1$.
+$$
+A - \lambda_1 E = \begin{pmatrix} -3 - (-1) & 4 \\ -1 & 1 - (-1) \end{pmatrix} = \begin{pmatrix} -2 & 4 \\ -1 & 2 \end{pmatrix}
+$$
+матрицын ранг 1 тул $A$ матрицын Жорданы хэлбэр нь
+$$
+J = \begin{pmatrix} -1 & 1 \\ 0 & -1 \end{pmatrix}.
+$$
+
+$A = T^{-1} J T$ байх $T = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ матрицыг
+$$
+\begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} -3 & 4 \\ -1 & 1 \end{pmatrix} = \begin{pmatrix} -1 & 1 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} a & b \\ c & d \end{pmatrix}
+$$
+тэнцэтгэлээс тодорхойлъё. Энэ нь $2a + b + c = 0$, $2c + d = 0$ алгебрийн тэгшитгэлүүдийн системтэй эквивалент байна.
+
+Энэ тэгшитгэлүүдийн системийн нэг шийд нь $a = -1$, $b = 1$, $c = 1$, $d = -2$ тул $T = \begin{pmatrix} -1 & 1 \\ 1 & -2 \end{pmatrix}$, $T^{-1} = \begin{pmatrix} -2 & -1 \\ -1 & -1 \end{pmatrix}$.
+
+Ийнхүү
+$$
+e^{At} = \begin{pmatrix} -2 & -1 \\ -1 & -1 \end{pmatrix} e^{\begin{pmatrix} -1 & 1 \\ 0 & -1 \end{pmatrix} t} \begin{pmatrix} -1 & 1 \\ 1 & -2 \end{pmatrix}.
+$$
+
+$e^{\begin{pmatrix} -1 & 1 \\ 0 & -1 \end{pmatrix} t} = e^{-t} \begin{pmatrix} 1 & t \\ 0 & 1 \end{pmatrix}$ тул эцэст нь
+$$
+\begin{aligned}
+e^{At} &= \begin{pmatrix} -2 & -1 \\ -1 & -1 \end{pmatrix} \begin{pmatrix} e^{-t} & te^{-t} \\ 0 & e^{-t} \end{pmatrix} \begin{pmatrix} -1 & 1 \\ 1 & -2 \end{pmatrix} = \\
+&= \begin{pmatrix} -2e^{-t} & -e^{-t}(1 + 2t) \\ -e^{-t} & -e^{-t}(1 + t) \end{pmatrix} \begin{pmatrix} -1 & 1 \\ 1 & -2 \end{pmatrix} = \begin{pmatrix} (1 - 2t)e^{-t} & 4te^{-t} \\ -te^{-t} & (1 + 2t)e^{-t} \end{pmatrix}
+\end{aligned}
+$$
+болно.[^typo-441]
+
+Эрж буй шийдийг
+$$
+x(t) = \begin{pmatrix} (1 - 2t)e^{-t} & 4te^{-t} \\ -te^{-t} & (1 + 2t)e^{-t} \end{pmatrix} \begin{pmatrix} 1 \\ 0 \end{pmatrix} = \begin{pmatrix} (1 - 2t)e^{-t} \\ -te^{-t} \end{pmatrix},
+$$
+$$
+x_1 = (1 - 2t)e^{-t}, \quad x_2 = -te^{-t}
+$$
+хэлбэрээр бичье.
+:::
+
+::: {#p4-42 .book-example}
+### Бодлого 4.42 {.unnumbered}
+
+Хэрэв $P(t)$ матриц нь өөрийн интегралтай коммутатив бол, өөрөөр хэлбэл
+$$
+P(t) \cdot \int_{0}^{t} P(r)\,dr = \int_{0}^{t} P(r)\,dr \cdot P(t)
+$$
+бол
+[$$
+\frac{dx}{dt} = P(t)x \tag{6}
+$$]{#e22-6}
+тэгшитгэлүүдийн системийн шийдүүд $x(t) = e^{\int_{0}^{t} P(r)\,dr} x_0$ томьёогоор илэрхийлэгдэнэ гэдгийг батал.
+
+**Бодолт.** Энэ тохиолдолд [(6)](#e22-6) тэгшитгэлүүдийн системийн матрицант нь
+$$
+\Omega(t) = e^{\int_{0}^{t} P(r)\,dr}
+$$
+хэлбэртэй болохыг харуулъя.
+
+Үнэхээр,
+$$
+\frac{d}{dt} \Omega(t) = e^{\int_{0}^{t} P(r)\,dr} P(t).
+$$
+
+Нөхцөл ёсоор $\int_{0}^{t} P(r)\,dr$ ба $P(t)$ матрицууд коммутатив тул
+$$
+e^{\int_{0}^{t} P(r)\,dr} P(t) = P(t) \cdot e^{\int_{0}^{t} P(r)\,dr}.
+$$
+Тиймээс
+$$
+\frac{d}{dt} \Omega(t) = P(t) \cdot e^{\int_{0}^{t} P(r)\,dr} = P(t)\Omega(t).
+$$
+
+Түүнчлэн $\Omega(0) = E$. Ийнхүү анхны системийн бүх шийд $x(t) = e^{\int_{0}^{t} P(r)\,dr} x_0$ хэлбэрээр бичигдэнэ.
+:::
+
+::: {#p4-43 .book-example}
+### Бодлого 4.43 {.unnumbered}
+
+$$
+\frac{dx}{dt} = x\cos t + y\sin t, \quad \frac{dy}{dt} = x\sin t + y\cos t
+$$
+тэгшитгэлүүдийн системийн матриц нь өөрийн интегралтай коммутатив болохыг шалгаж, энэ тэгшитгэлүүдийн системийн шийдүүдийг ол.
+
+**Бодолт.** Өгөгдсөн тэгшитгэлүүдийн системийн матриц нь
+$$
+P(t) = \begin{pmatrix} \cos t & \sin t \\ \sin t & \cos t \end{pmatrix},
+$$
+харин
+$$
+\int_{0}^{t} P(r)\,dr = \begin{pmatrix} \sin t & 1 - \cos t \\ 1 - \cos t & \sin t \end{pmatrix}.
+$$
+
+Тэдгээрийн үржвэрийг олъё:
+$$
+\begin{aligned}
+P(t) \cdot \int_{0}^{t} P(r)\,dr &= \begin{pmatrix} \sin t & \sin^2 t + \cos t(1 - \cos t) \\ \sin^2 t + \cos t(1 - \cos t) & \sin t \end{pmatrix}; \\
+\int_{0}^{t} P(r)\,dr \cdot P(t) &= \begin{pmatrix} \sin t & \sin^2 t + \cos t(1 - \cos t) \\ \sin^2 t + \cos t(1 - \cos t) & \sin t \end{pmatrix}.
+\end{aligned}
+$$
+
+Ийнхүү $P(t)$ матриц нь өөрийн интегралтай коммутатив тул анхны тэгшитгэлүүдийн системийн матрицант нь
+$$
+\Omega(t) = e^{\int_{0}^{t} P(r)\,dr} = e^{\begin{pmatrix} \sin t & 1 - \cos t \\ 1 - \cos t & \sin t \end{pmatrix}} = e^{\sin t} \begin{pmatrix} \operatorname{ch}(1 - \cos t) & \operatorname{sh}(1 - \cos t) \\ \operatorname{sh}(1 - \cos t) & \operatorname{ch}(1 - \cos t) \end{pmatrix}
+$$
+хэлбэртэй байна.
+
+Матрицантыг мэдэж байгаа тул ([4.36](#p4-36) дугаар бодлогыг үз) анхны тэгшитгэлүүдийн системийн шийдүүдийг бичихэд хялбар:
+$$
+\begin{aligned}
+x(t) &= e^{\sin t}\bigl(\operatorname{ch}(1 - \cos t)x_0 + \operatorname{sh}(1 - \cos t)y_0\bigr), \\
+y(t) &= e^{\sin t}\bigl(\operatorname{sh}(1 - \cos t)x_0 + \operatorname{ch}(1 - \cos t)y_0\bigr).
+\end{aligned}
+$$
+:::
+
+::: {#p4-44 .book-example}
+### Бодлого 4.44 {.unnumbered}
+
+$$
+\frac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix}, \quad A = \begin{pmatrix} 6 & 5 \\ -10 & -8 \end{pmatrix}
+$$
+тэгшитгэлүүдийн системийн $x(0) = \begin{pmatrix} 0 \\ 1 \end{pmatrix}$ анхны нөхцөлийг хангах шийдийг ол.
+
+**Бодолт.**
+$$
+\begin{vmatrix} 6 - \lambda & 5 \\ -10 & -8 - \lambda \end{vmatrix} = 0, \quad \lambda^2 + 2\lambda + 2 = 0
+$$
+тэгшитгэлээс $A$ матрицын хувийн утгуудыг тодорхойлъё: $\lambda_1 = -1 - i$, $\lambda_2 = -1 + i$. Тэдгээр нь комплекс тоонууд тул $A$ матрицын бодит Жорданы хэлбэр нь
+$$
+J = \begin{pmatrix} -1 & 1 \\ -1 & -1 \end{pmatrix}
+$$
+байна. $A = T^{-1} J T$ байх $T = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ матрицыг
+$$
+\begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} 6 & 5 \\ -10 & -8 \end{pmatrix} = \begin{pmatrix} -1 & 1 \\ -1 & -1 \end{pmatrix} \begin{pmatrix} a & b \\ c & d \end{pmatrix}
+$$
+тэнцэтгэлээс тодорхойлно. Энэ нь
+$$
+\begin{cases}
+7a - 10b = c, \\
+5a - 7b = d
+\end{cases}
+$$
+тэгшитгэлүүдийн системтэй эквивалент юм.
+
+Гарсан тэгшитгэлүүдийн системийн нэг шийд нь $a = 3$, $b = 2$, $c = 1$, $d = 1$. Тиймээс $T = \begin{pmatrix} 3 & 2 \\ 1 & 1 \end{pmatrix}$, $T^{-1} = \begin{pmatrix} 1 & -2 \\ -1 & 3 \end{pmatrix}$.
+
+$$
+e^{Jt} = \begin{pmatrix} e^{-t}\cos t & e^{-t}\sin t \\ -e^{-t}\sin t & e^{-t}\cos t \end{pmatrix}
+$$
+гэдгийг бодоход[^typo-444] хялбар ([4.38](#p4-38) дугаар бодлогыг үз). Тиймээс
+$$
+\begin{aligned}
+e^{At} &= \begin{pmatrix} 1 & -2 \\ -1 & 3 \end{pmatrix} \begin{pmatrix} e^{-t}\cos t & e^{-t}\sin t \\ -e^{-t}\sin t & e^{-t}\cos t \end{pmatrix} \begin{pmatrix} 3 & 2 \\ 1 & 1 \end{pmatrix} = \\
+&= e^{-t} \begin{pmatrix} \cos t + 7\sin t & 5\sin t \\ -10\sin t & \cos t - 7\sin t \end{pmatrix}.
+\end{aligned}
+$$
+
+Ийнхүү эрж буй шийд нь
+$$
+x(t) = e^{At} x_0 = e^{-t} \begin{pmatrix} \cos t + 7\sin t & 5\sin t \\ -10\sin t & \cos t - 7\sin t \end{pmatrix} \begin{pmatrix} 0 \\ 1 \end{pmatrix} = e^{-t} \begin{pmatrix} 5\sin t \\ \cos t - 7\sin t \end{pmatrix}.
+$$
+:::
+
+::: {#p4-45 .book-example}
+### Бодлого 4.45 {.unnumbered}
+
+1\) $A = \begin{pmatrix} \alpha & \beta & 0 & 0 \\ -\beta & \alpha & 0 & 0 \\ 0 & 0 & \alpha & \beta \\ 0 & 0 & -\beta & \alpha \end{pmatrix}$; 2) $A = \begin{pmatrix} \alpha & \beta & 1 & 0 \\ -\beta & \alpha & 0 & 1 \\ 0 & 0 & \alpha & \beta \\ 0 & 0 & -\beta & \alpha \end{pmatrix}$ бол $e^{At}$ матрицыг бод.
+
+**Бодолт.** 1) $B = \begin{pmatrix} \alpha & \beta \\ -\beta & \alpha \end{pmatrix}$ гэж авбал $e^{Bt} = e^{\alpha t} \begin{pmatrix} \cos \beta t & \sin \beta t \\ -\sin \beta t & \cos \beta t \end{pmatrix}$ болно ([4.38](#p4-38) дугаар бодлогыг үз). $A = \begin{pmatrix} B & 0 \\ 0 & B \end{pmatrix}$ тул
+$$
+e^{At} = \begin{pmatrix} e^{Bt} & 0 \\ 0 & e^{Bt} \end{pmatrix} = e^{\alpha t} \begin{pmatrix}
+\cos \beta t & \sin \beta t & 0 & 0 \\
+-\sin \beta t & \cos \beta t & 0 & 0 \\
+0 & 0 & \cos \beta t & \sin \beta t \\
+0 & 0 & -\sin \beta t & \cos \beta t
+\end{pmatrix}.
+$$
+
+2\) $A$ матрицыг $A = \Lambda + I$ хэлбэртэй тавья. Энд
+$$
+\Lambda = \begin{pmatrix}
+\alpha & \beta & 0 & 0 \\
+-\beta & \alpha & 0 & 0 \\
+0 & 0 & \alpha & \beta \\
+0 & 0 & -\beta & \alpha
+\end{pmatrix}, \quad
+I = \begin{pmatrix}
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1 \\
+0 & 0 & 0 & 0 \\
+0 & 0 & 0 & 0
+\end{pmatrix}.
+$$
+
+$\Lambda$ ба $I$ матрицуудыг үржүүлэн тэдгээр нь коммутатив болохыг шалгаж болно. Тиймээс $e^{At} = e^{\Lambda t} \cdot e^{It}$. [4.38](#p4-38) дугаар бодлогын үр дүн ёсоор
+$$
+e^{\Lambda t} = e^{\alpha t} \begin{pmatrix}
+\cos \beta t & \sin \beta t & 0 & 0 \\
+-\sin \beta t & \cos \beta t & 0 & 0 \\
+0 & 0 & \cos \beta t & \sin \beta t \\
+0 & 0 & -\sin \beta t & \cos \beta t
+\end{pmatrix}
+$$
+байна.
+
+$I$ нь нильпотент матриц, $I^2 = 0$ тул $e^{It} = E + It$ байна.[^typo-445] Эндээс
+$$
+e^{It} = \begin{pmatrix}
+1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 \\
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1
+\end{pmatrix} + \begin{pmatrix}
+0 & 0 & t & 0 \\
+0 & 0 & 0 & t \\
+0 & 0 & 0 & 0 \\
+0 & 0 & 0 & 0
+\end{pmatrix} = \begin{pmatrix}
+1 & 0 & t & 0 \\
+0 & 1 & 0 & t \\
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1
+\end{pmatrix}.
+$$
+
+Ийнхүү
+$$
+\begin{aligned}
+e^{At} = e^{\Lambda t} \cdot e^{It} &= e^{\alpha t} \begin{pmatrix}
+\cos \beta t & \sin \beta t & 0 & 0 \\
+-\sin \beta t & \cos \beta t & 0 & 0 \\
+0 & 0 & \cos \beta t & \sin \beta t \\
+0 & 0 & -\sin \beta t & \cos \beta t
+\end{pmatrix} \begin{pmatrix}
+1 & 0 & t & 0 \\
+0 & 1 & 0 & t \\
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1
+\end{pmatrix} = \\
+&= e^{\alpha t} \begin{pmatrix}
+\cos \beta t & \sin \beta t & t\cos \beta t & t\sin \beta t \\
+-\sin \beta t & \cos \beta t & -t\sin \beta t & t\cos \beta t \\
+0 & 0 & \cos \beta t & \sin \beta t \\
+0 & 0 & -\sin \beta t & \cos \beta t
+\end{pmatrix}.
+\end{aligned}
+$$
+:::
+
+::: {#p4-46 .book-example}
+### Бодлого 4.46 {.unnumbered}
+
+1\) $A = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}$; 2) $A = \begin{pmatrix} 2 & 1 & 0 \\ 0 & 2 & 1 \\ 0 & 0 & 2 \end{pmatrix}$ бол $e^{At}$ матрицыг бод.
+
+**Бодолт.** 1)
+$$
+A^2 = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix} \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix} = \begin{pmatrix} 0 & 0 & 1 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}
+$$
+ба
+$$
+A^3 = A^2 A = \begin{pmatrix} 0 & 0 & 1 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix} \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix} = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}
+$$
+тул бүх $k \geqslant 3$-ийн хувьд $A^k = 0$ байна. Тиймээс
+$$
+e^{At} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix} + \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix} t + \begin{pmatrix} 0 & 0 & 1 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix} \frac{t^2}{2!} = \begin{pmatrix} 1 & t & \dfrac{t^2}{2} \\ 0 & 1 & t \\ 0 & 0 & 1 \end{pmatrix}.
+$$
+
+2\) Өгөгдсөн матрицыг $A = 2E + B$ хэлбэрээр илэрхийлье. Энд
+$$
+B = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}.
+$$
+
+$2E$ ба $B$ матрицууд коммутатив; тэгвэл
+$$
+e^{At} = e^{2Et + Bt} = e^{2tE} \cdot e^{Bt};
+$$
+$$
+e^{2t \cdot E} = e^{2t} E, \quad e^{Bt} = \begin{pmatrix} 1 & t & \dfrac{t^2}{2} \\ 0 & 1 & t \\ 0 & 0 & 1 \end{pmatrix}.
+$$
+
+Ийнхүү $e^{At} = e^{2t} \begin{pmatrix} 1 & t & \dfrac{t^2}{2} \\ 0 & 1 & t \\ 0 & 0 & 1 \end{pmatrix}$.
+:::
+
+::: {#p4-47 .book-example}
+### Бодлого 4.47 {.unnumbered}
+
+1\) $A = \begin{pmatrix} 2 & 0 & 1 \\ 0 & 1 & 2 \\ 3 & -1 & -3 \end{pmatrix}$; 2) $A = \begin{pmatrix} 1 & 2 & 3 \\ 3 & 2 & 1 \\ 1 & 0 & -1 \end{pmatrix}$ бол $e^A$ матрицыг бодохгүйгээр $e^A$ матрицын тодорхойлогчийг ол.
+
+**Бодолт.** 1) Лиувилль–Остроградскийн томьёог ашиглая:
+$$
+\det e^{At} = e^{\int_{0}^{t} \operatorname{Sp} A\,dr}.
+$$
+$\det e^A = e^{\int_{0}^{1} \operatorname{Sp} A\,dr} = e^0 = 1$ гарна.
+
+2\) $A$ матрицын мөр (след) 2-той тэнцүү тул $\det e^A = e^{\int_{0}^{1} 2\,dr} = e^2$.[^typo-447]
+:::
+
+::: {#p4-48 .book-example}
+### Бодлого 4.48 {.unnumbered}
+
+$$
+\frac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}, \quad A = \begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & -4 \\ -1 & 0 & -2 \end{pmatrix}
+$$
+тэгшитгэлүүдийн системийг бодож, $e^{At}$ матрицыг ол.
+
+**Бодолт.**
+$$
+\begin{vmatrix} 1 - \lambda & 0 & 2 \\ 0 & 1 - \lambda & -4 \\ -1 & 0 & -2 - \lambda \end{vmatrix} = 0, \quad \lambda(\lambda^2 - 1) = 0
+$$
+тэгшитгэлээс $A$ матрицын хувийн утгуудыг олъё: $\lambda_1 = 0$, $\lambda_2 = 1$, $\lambda_3 = -1$. $A$ матрицын Жорданы хэлбэр нь
+$$
+J = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & -1 \end{pmatrix}
+$$
+байна. $A = T^{-1} J T$ байх $T = \begin{pmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \end{pmatrix}$ матрицыг
+$$
+\begin{pmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \end{pmatrix} \begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & -4 \\ -1 & 0 & -2 \end{pmatrix} = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & -1 \end{pmatrix} \begin{pmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \end{pmatrix}
+$$
+тэнцэтгэлээс тодорхойлъё.
+
+Бичигдсэн матрицан тэнцэтгэл нь $a_{11} = a_{13}$, $a_{22} = a_{22}$, $a_{21} = 2a_{22}$, $2a_{31} = a_{33}$, $a_{12} = 0$, $a_{23} = 0$, $a_{32} = 0$ алгебрийн тэгшитгэлүүдийн системтэй тэнцүү хүчтэй байна. Уг алгебрийн системийн нэг шийд нь $a_{11} = a_{13} = a_{22} = a_{31} = 1$, $a_{21} = a_{33} = 2$, $a_{12} = a_{23} = a_{32} = 0$. Тиймээс
+$$
+T = \begin{pmatrix} 1 & 0 & 1 \\ 2 & 1 & 0 \\ 1 & 0 & 2 \end{pmatrix}, \quad T^{-1} = \begin{pmatrix} 2 & 0 & -1 \\ -4 & 1 & 2 \\ -1 & 0 & 1 \end{pmatrix}.
+$$
+
+Ийнхүү
+$$
+\begin{aligned}
+e^{At} &= \begin{pmatrix} 2 & 0 & -1 \\ -4 & 1 & 2 \\ -1 & 0 & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 & 0 \\ 0 & e^t & 0 \\ 0 & 0 & e^{-t} \end{pmatrix} \begin{pmatrix} 1 & 0 & 1 \\ 2 & 1 & 0 \\ 1 & 0 & 2 \end{pmatrix} = \\
+&= \begin{pmatrix}
+2 - e^{-t} & 0 & 2(1 - e^{-t}) \\
+-4 + 2(e^t + e^{-t}) & e^t & -4(1 - e^{-t}) \\
+-1 + e^{-t} & 0 & 2e^{-t} - 1
+\end{pmatrix}.
+\end{aligned}
+$$
+
+Анхны тэгшитгэлүүдийн системийн шийдүүдийг
+$$
+x(t) = \begin{pmatrix}
+2 - e^{-t} & 0 & 2(1 - e^{-t}) \\
+-4 + 2(e^t + e^{-t}) & e^t & -4(1 - e^{-t}) \\
+-1 + e^{-t} & 0 & 2e^{-t} - 1
+\end{pmatrix} x_0
+$$
+хэлбэрээр бичье.
+
+[^typo-s22-ref]: **Орчуулагчийн тайлбар.** Эх номын 277 дугаар хуудсанд "[(2)](#e22-2) илэрхийллийг [(1)](#e22-1) системд орлуулна" гэж хэвлэсэн нь дээрх дугаарлаагүй $x = (a_0 + a_1 t + \dots + a_{k-m} t^{k-m})e^{\lambda t}$ илэрхийллийг хэлсэн байна.
+
+[^typo-432]: **Орчуулагчийн тайлбар.** Эх номд тодорхойлогчийн $(2,2)$ элементийг $-e^{-3t}$ гэж алдаатай хэвлэснийг $y_2 = -e^{3t}$-д харгалзуулан $-e^{3t}$ болгон засав.
+
+[^typo-434a]: **Орчуулагчийн тайлбар.** Эх номын 279 дүгээр хуудсанд хоёр дахь тэгшитгэлийг $\frac{dy}{dt} = -x - y$ гэж алдаатай хэвлэсэн бөгөөд характеристик тодорхойлогч болон олдсон шийдэд харгалзуулан $\frac{dy}{dt} = -x + y$ болгон засав.
+
+[^typo-434b]: **Орчуулагчийн тайлбар.** Эх номын 280 дугаар хуудасны эхэнд $y = e^{2t}(\cos t - i\sin t)$ гэж хасах тэмдэг орхисныг $-e^{2t}(\cos t - i\sin t)$ болгон засав.
+
+[^typo-436]: **Орчуулагчийн тайлбар.** Эх номын 282 дугаар хуудсанд матрицын $(1,1)$ элементийн дөрөв дэх зэргийн гишүүнийг $\frac{t^4}{6!}$ гэж алдаатай хэвлэснийг $\frac{t^4}{4!}$ болгон засав.
+
+[^typo-439a]: **Орчуулагчийн тайлбар.** Эх номын 285 дугаар хуудсанд баруун талын диагональ матрицын $(2,2)$ элементийг $1$ гэж алдаатай хэвлэснийг $\lambda_2 = 2$ хувийн утгад харгалзуулан $2$ болгон засав.
+
+[^typo-439b]: **Орчуулагчийн тайлбар.** Эх номын 286 дугаар хуудсанд $x(t)$-ийн матрицын $(2,1)$ элементийг $-2 + e^{2t}$ гэж алдаатай хэвлэснийг $-2 + 2e^{2t}$ болгон засав.
+
+[^typo-440a]: **Орчуулагчийн тайлбар.** Эх номын 286 дугаар хуудасны доод хэсэгт $a_{12} = a_{32} = 2$ гэж алдаатай хэвлэснийг 287 дугаар хуудасны $T$ матрицтай нийцүүлэн $a_{13} = 2$, $a_{12} = a_{32} = 0$ болгон засав.
+
+[^typo-440b]: **Орчуулагчийн тайлбар.** Эх номын 287 дугаар хуудсанд $x(t)$ векторын хоёр дахь элементийг $e^2$ гэж алдаатай хэвлэснийг $e^{2t}$ болгон засав.
+
+[^typo-441]: **Орчуулагчийн тайлбар.** Эх номын 288 дугаар хуудсанд $e^{At}$ матрицын хоёр дахь мөрний элементүүдийг $te^{-t}$, $(1+t)e^{-t}$ гэж алдаатай хэвлэсэн тул үржүүлгийг шалгаж $-te^{-t}$, $(1+2t)e^{-t}$ (улмаар $x_2 = -te^{-t}$) болгон засав.
+
+[^typo-444]: **Орчуулагчийн тайлбар.** Эх номын 290 дүгээр хуудсанд $e^{Jt}$ матрицын $(2,2)$ элементийг $e^{-t}\sin t$ гэж алдаатай хэвлэснийг $e^{-t}\cos t$ болгон засав.
+
+[^typo-445]: **Орчуулагчийн тайлбар.** Эх номын 291 дүгээр хуудсанд $e^{It} = E + I$ гэж алдаатай хэвлэснийг $E + It$ болгон засав.
+
+[^typo-447]: **Орчуулагчийн тайлбар.** Эх номын 292 дугаар хуудсанд $e^2$ нь $c^2$ мэт бүдэг/алдаатай хэвлэгдсэнийг $e^2$ болгон бичив.
+:::

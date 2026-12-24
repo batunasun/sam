@@ -1,0 +1,1010 @@
+# § 13. Тогтмол коэффициенттэй шугаман нэгэн төрлийн тэгшитгэл {.unnumbered}
+
+**Тодорхойлолт.**
+[$$
+L(y) \equiv y^{(n)} + a_1 y^{(n-1)} + \dots + a_{n-1} y' + a_n y = 0 \tag{1}
+$$]{#e13-1}
+хэлбэрийн тэгшитгэлийг (*энд* $a_j = \operatorname{const}$, $j = 1, \dots, n$) **$n$-р эрэмбийн тогтмол коэффициенттэй шугаман нэгэн төрлийн дифференциал тэгшитгэл** гэж нэрлэнэ.
+[$$
+D(\lambda) = \lambda^n + a_1 \lambda^{n-1} + \dots + a_{n-1}\lambda + a_n \tag{2}
+$$]{#e13-2}
+$n$-р зэргийн олон гишүүнтийг $L(y)$ тогтмол коэффициенттэй шугаман дифференциал операторын **характеристик олон гишүүнт** гэж нэрлэнэ.
+[$$
+D(\lambda) = 0 \tag{3}
+$$]{#e13-3}
+тэгшитгэлийг $L(y)$ операторын **характеристик тэгшитгэл** гэж нэрлэнэ. Хэрэв $\lambda_1, \lambda_2, \dots, \lambda_l$ нь [(3)](#e13-3) тэгшитгэлийн харгалзан $m_1, m_2, \dots, m_l$ давхардлын зэрэгтэй $\left(\sum_{j=1}^l m_j = n\right)$ язгуурууд бол
+[$$
+\begin{gathered}
+e^{\lambda_1 x},\; xe^{\lambda_1 x},\; \dots,\; x^{m_1-1}e^{\lambda_1 x},\; e^{\lambda_2 x},\; xe^{\lambda_2 x},\; \dots,\; x^{m_2-1}e^{\lambda_2 x},\; \dots \\
+\dots,\; e^{\lambda_l x},\; xe^{\lambda_l x},\; \dots,\; x^{m_l-1}e^{\lambda_l x}
+\end{gathered} \tag{4}
+$$]{#e13-4}
+функцүүд [(1)](#e13-1) шугаман нэгэн төрлийн тэгшитгэлийн шийдүүдийн суурь системийг бүрдүүлнэ.
+
+Хэрэв [(1)](#e13-1) тэгшитгэлийн $a_j$ ($j = 1, \dots, n$) коэффициентүүд бодит тоонууд бөгөөд [(3)](#e13-3) тэгшитгэл $m_1$ давхардлын зэрэгтэй $k_1$, $m_2$ давхардлын зэрэгтэй $k_2$, $\dots$, $m_r$ давхардлын зэрэгтэй $k_r$ бодит язгуур, мөн түүнчлэн $\mu_1$ давхардлын зэрэгтэй $\alpha_1 \pm i\beta_1$, $\mu_2$ давхардлын зэрэгтэй $\alpha_2 \pm i\beta_2$, $\dots$, $\mu_s$ давхардлын зэрэгтэй $\alpha_s \pm i\beta_s$ комплекс язгууртай (эдгээр язгуур нь ижил давхардлын зэрэгтэй комплекс хосмог хосуудаар ордог) бол $\left(\sum_{j=1}^r m_j + 2\sum_{l=1}^s \mu_l = n\right)$ [(1)](#e13-1) шугаман нэгэн төрлийн тэгшитгэлийн шийдүүдийн суурь системийг дараах хэлбэрээр сонгон авч болно:
+[$$
+\begin{gathered}
+e^{k_1 x},\; xe^{k_1 x},\; \dots,\; x^{m_1-1}e^{k_1 x},\; e^{k_2 x},\; xe^{k_2 x},\; \dots,\; x^{m_2-1}e^{k_2 x},\; \dots \\
+\dots,\; e^{k_r x},\; xe^{k_r x},\; \dots,\; x^{m_r-1}e^{k_r x}, \\
+e^{\alpha_1 x}\cos\beta_1 x,\; xe^{\alpha_1 x}\cos\beta_1 x,\; \dots,\; x^{\mu_1-1}e^{\alpha_1 x}\cos\beta_1 x, \\
+e^{\alpha_1 x}\sin\beta_1 x,\; xe^{\alpha_1 x}\sin\beta_1 x,\; \dots,\; x^{\mu_1-1}e^{\alpha_1 x}\sin\beta_1 x, \\
+\dots\;\dots\;\dots\;\dots\;\dots\;\dots\;\dots\;\dots\;\dots\;\dots\;\dots\;\dots \\
+e^{\alpha_s x}\cos\beta_s x,\; xe^{\alpha_s x}\cos\beta_s x,\; \dots,\; x^{\mu_s-1}e^{\alpha_s x}\cos\beta_s x, \\
+e^{\alpha_s x}\sin\beta_s x,\; xe^{\alpha_s x}\sin\beta_s x,\; \dots,\; x^{\mu_s-1}e^{\alpha_s x}\sin\beta_s x.
+\end{gathered} \tag{5}
+$$]{#e13-5}
+
+Ийнхүү тогтмол коэффициенттэй шугаман нэгэн төрлийн тэгшитгэлийг ямагт элементар функцүүдээр интегралчилж болох бөгөөд интегралчлах үйлдэл нь алгебрийн үйлдэлд шилжинэ.
+
+Тогтмол коэффициенттэй шугаман тэгшитгэлд шилждэг зарим дифференциал тэгшитгэлийг авч үзье.
+
+## 1. Эйлерийн тэгшитгэл {.unnumbered}
+
+Энэ нь
+$$
+x^n y^{(n)} + a_1 x^{n-1} y^{(n-1)} + \dots + a_{n-1} xy' + a_n y = 0
+$$
+хэлбэрийн тэгшитгэл бөгөөд энд $a_j = \operatorname{const}$ ($j = 1, \dots, n$). $x = e^t$ ($x > 0$ үед) орлуулгаар энэ тэгшитгэл тогтмол коэффициенттэй шугаман тэгшитгэлд шилжинэ. Практикт Эйлерийн тэгшитгэлийн шийдийг $y = e^{rt} = (e^t)^r = x^r$ хэлбэрээр хайдаг. $r$-ийг олохын тулд характеристик тэгшитгэл гаргаж авна. Характеристик тэгшитгэлийн энгийн $r_1$ язгуурт $x^{r_1}$ шийд, харин $m$ давхардлын зэрэгтэй $r_1$ язгуурт $x^{r_1}$, $x^{r_1}\ln x$, $x^{r_1}(\ln x)^2$, $\dots$, $x^{r_1}(\ln x)^{m-1}$ хэлбэрийн шугаман хамааралгүй $m$ шийд харгалзана. Хэрэв тэгшитгэлийн коэффициентүүд бодит бөгөөд характеристик тэгшитгэл $\mu$ давхардлын зэрэгтэй $r_0 = \alpha_0 \pm i\beta_0$ комплекс хосмог язгууртай бол Эйлерийн тэгшитгэл
+$$
+\begin{gathered}
+x^{\alpha_0}\cos(\beta_0\ln x),\; x^{\alpha_0}\ln x\cos(\beta_0\ln x),\; \dots,\; x^{\alpha_0}(\ln x)^{\mu-1}\cos(\beta_0\ln x), \\
+x^{\alpha_0}\sin(\beta_0\ln x),\; x^{\alpha_0}\ln x\sin(\beta_0\ln x),\; \dots,\; x^{\alpha_0}(\ln x)^{\mu-1}\sin(\beta_0\ln x)
+\end{gathered}
+$$
+хэлбэрийн шугаман хамааралгүй $2\mu$ шийдтэй байна.
+
+## 2. Лагранжийн тэгшитгэл {.unnumbered}
+
+Энэ нь
+$$
+(ax + b)^n y^{(n)} + a_1(ax + b)^{n-1} y^{(n-1)} + \dots + a_{n-1}(ax + b)y' + a_n y = 0
+$$
+хэлбэрийн тэгшитгэл бөгөөд энд $a, b, a_j = \operatorname{const}$ ($j = 1, \dots, n$).
+
+$ax + b = e^t$ орлуулгаар Лагранжийн тэгшитгэл тогтмол коэффициенттэй шугаман тэгшитгэлд шилжинэ.
+
+## 3. Чебышевын тэгшитгэл {.unnumbered}
+
+Энэ нь
+$$
+(1 - x^2)y'' - xy' + n^2 y = 0 \quad (n = \operatorname{const})
+$$
+хэлбэрийн тэгшитгэл юм.
+
+$x = \cos t$ ($|x| < 1$ үед) орлуулгаар Чебышевын тэгшитгэл
+$$
+\frac{d^2 y}{dt^2} + n^2 y = 0
+$$
+тэгшитгэлд шилжинэ.
+
+## 4. Хоёрдугаар эрэмбийн шугаман нэгэн төрлийн тэгшитгэл {.unnumbered}
+
+$$
+y'' + h_1(x)y' + h_2(x)y = 0
+$$
+тэгшитгэл[^h2-typo] нь $y = e^{-\frac{1}{2}\int h_1(x)\,dx} u$ орлуулгаар
+$$
+u'' + Q(x)u = 0
+$$
+тэгшитгэлд шилжих бөгөөд энд $Q(x) = h_2(x) - \frac{1}{4}h_1^2(x) - \frac{1}{2}h_1'(x)$ нь тэгшитгэлийн **инвариант** болно. Хэрэв $Q(x) \equiv C$ эсвэл $Q(x) = \frac{C}{(ax+b)^2}$ ($a, b, C = \operatorname{const}$) бол сүүлийн тэгшитгэл нь харгалзан тогтмол коэффициенттэй тэгшитгэл эсвэл Лагранжийн тэгшитгэл байна.
+
+[^h2-typo]: **Орчуулагчийн тайлбар.** Эх номд $h^2(x)$ гэж хэвлэснийг $h_2(x)$ болгон засав.
+
+## Бодолттой бодлогууд {.unnumbered}
+
+::: {#p2-82 .book-example}
+### Бодлого 2.82 {.unnumbered}
+
+$$
+L(e^{\lambda x}) = D(\lambda)e^{\lambda x}
+$$
+адилтгал биелдэгийг батал. Энд $D(\lambda)$ нь $L(y)$ тогтмол коэффициенттэй шугаман дифференциал операторын характеристик олон гишүүнт.
+
+**Бодолт.** Тооцоолбол:
+$$
+\begin{aligned}
+L(e^{\lambda x}) &= (e^{\lambda x})^{(n)} + a_1(e^{\lambda x})^{(n-1)} + \dots + a_{n-1}(e^{\lambda x})' + a_n e^{\lambda x} = \\
+&= \lambda^n e^{\lambda x} + a_1\lambda^{n-1}e^{\lambda x} + \dots + a_{n-1}\lambda e^{\lambda x} + a_n e^{\lambda x} = \\
+&= (\lambda^n + a_1\lambda^{n-1} + \dots + a_{n-1}\lambda + a_n)e^{\lambda x} = D(\lambda)e^{\lambda x}.
+\end{aligned}
+$$
+Иймд $L(e^{\lambda x}) = D(\lambda)e^{\lambda x}$.
+:::
+
+::: {#p2-83 .book-example}
+### Бодлого 2.83 {.unnumbered}
+
+$\lambda_0$ нь $D(\lambda) = 0$ характеристик тэгшитгэлийн $m$ давхардлын зэрэгтэй язгуур байг. $y_k = x^k e^{\lambda_0 x}$ ($k = 0, 1, \dots, m - 1$) функцүүд $L(y) = 0$ шугаман нэгэн төрлийн тэгшитгэлийн шугаман хамааралгүй шийдүүд болохыг батал.
+
+**Бодолт.** $L(e^{\lambda x}) = D(\lambda)e^{\lambda x}$ адилтгалыг $\lambda$-аар Лейбницийн томьёо хэрэглэн $k$ удаа дифференциалчилъя:
+[$$
+\frac{d^k}{d\lambda^k}\bigl(L(e^{\lambda x})\bigr) = L\left(\frac{d^k(e^{\lambda x})}{d\lambda^k}\right) = L(x^k e^{\lambda x}) = \sum_{j=0}^{k} C_k^j D^{(j)}(\lambda) x^{k-j} e^{\lambda x}. \tag{6}
+$$]{#e13-6}
+
+[(6)](#e13-6)-аас $\lambda = \lambda_0$ үед
+[$$
+L(x^k e^{\lambda_0 x}) = \sum_{j=0}^{k} C_k^j D^{(j)}(\lambda_0) x^{k-j} e^{\lambda_0 x} \tag{7}
+$$]{#e13-7}
+гэж гарна.
+
+$\lambda_0$ нь $D(\lambda)$ характеристик олон гишүүнтийн $m$ давхардлын зэрэгтэй язгуур тул $D(\lambda_0) = D'(\lambda_0) = \dots = D^{(m-1)}(\lambda_0) = 0$, $D^{(m)}(\lambda_0) \neq 0$. Иймд [(7)](#e13-7)-оос $k = 0, 1, 2, \dots, m - 1$ үед $L(x^k e^{\lambda_0 x}) = 0$ болох нь мөрдөнө.
+
+Иймд $y_k = x^k e^{\lambda_0 x}$ ($k = 0, 1, \dots, m - 1$) функцүүд [(1)](#e13-1) шугаман нэгэн төрлийн тэгшитгэлийн шийдүүд болно. $y_0, \dots, y_{m-1}$ функцүүдийн шугаман хамааралгүй чанар нь [2.46](ch2-sec11.qmd#p2-46) дугаар бодлогын үр дүнгээс мөрдөнө.
+:::
+
+::: {#p2-84 .book-example}
+### Бодлого 2.84 {.unnumbered}
+
+[$$
+y'' + \omega^2 y = 0 \quad (\omega = \operatorname{const} > 0) \tag{8}
+$$]{#e13-8}
+тэгшитгэлийн ерөнхий шийдийг ол.
+
+**Бодолт.** $\lambda^2 + \omega^2 = 0$ характеристик тэгшитгэлийг зохиож язгууруудыг нь олбол $\lambda_1 = i\omega$, $\lambda_2 = -i\omega$.
+
+Иймд $e^{i\omega x}$, $e^{-i\omega x}$ функцүүд [(8)](#e13-8) тэгшитгэлийн шийдүүдийн суурь системийг бүрдүүлнэ. [(8)](#e13-8) тэгшитгэлийн коэффициентүүд бодит тоонууд тул $y_1 = \operatorname{Re} e^{i\omega x} = \cos\omega x$, $y_2 = \operatorname{Im} e^{i\omega x} = \sin\omega x$ функцүүд мөн [(8)](#e13-8) тэгшитгэлийн шийдүүдийн суурь системийг бүрдүүлнэ. Иймээс $y = C_1\cos\omega x + C_2\sin\omega x$, энд $C_1, C_2$ — дурын тогтмолууд.
+:::
+
+::: {#p2-85 .book-example}
+### Бодлого 2.85 {.unnumbered}
+
+$y'' - \omega^2 y = 0$ ($\omega = \operatorname{const} > 0$) тэгшитгэлийн ерөнхий шийдийг ол.
+
+**Бодолт.** $\lambda^2 - \omega^2 = 0$ характеристик тэгшитгэлийн язгуурууд нь $\lambda_1 = \omega$, $\lambda_2 = -\omega$. Иймд $y_1 = e^{\omega x}$, $y_2 = e^{-\omega x}$ функцүүд шийдүүдийн суурь системийг бүрдүүлнэ. Иймээс $y = C_1 e^{\omega x} + C_2 e^{-\omega x}$, энд $C_1, C_2$ — дурын тогтмолууд.
+:::
+
+::: {#p2-86 .book-example}
+### Бодлого 2.86 {.unnumbered}
+
+[$$
+y'' + py' + qy = 0 \quad (p, q = \operatorname{const}) \tag{9}
+$$]{#e13-9}
+тэгшитгэлийн ерөнхий шийдийг ол.
+
+$(p, q)$ параметрийн хавтгайд [(9)](#e13-9) тэгшитгэлийн ерөнхий шийд өгөгдсөн хэлбэртэй байх олонлогуудыг дүрсэл.
+
+**Бодолт.** $\lambda^2 + p\lambda + q = 0$ характеристик тэгшитгэлийн язгууруудыг олъё. Дараах тохиолдлуудыг авч үзье:
+
+1\) $\Delta = p^2 - 4q = -\omega^2$, энд $\omega = \sqrt{4q - p^2}$. Тэгвэл $\lambda_{1,2} = -\frac{p}{2} \pm i\frac{\omega}{2}$. Шийдүүдийн суурь системийг
+$$
+e^{-\frac{p}{2}x}\cos\frac{\omega}{2}x, \quad e^{-\frac{p}{2}x}\sin\frac{\omega}{2}x
+$$
+функцүүд бүрдүүлнэ.
+
+2\) $\Delta = p^2 - 4q = 0$. Тэгвэл $\lambda_1 = \lambda_2 = -\frac{p}{2}$. Шийдүүдийн суурь системийг $e^{-\frac{p}{2}x}$, $xe^{-\frac{p}{2}x}$ функцүүд бүрдүүлнэ.
+
+3\) $\Delta = p^2 - 4q = \omega^2$, энд $\omega = \sqrt{p^2 - 4q}$. Тэгвэл $\lambda_{1,2} = -\frac{p}{2} \pm \frac{\omega}{2}$. Шийдүүдийн суурь системийг
+$$
+e^{-\frac{1}{2}(p+\omega)x}, \quad e^{-\frac{1}{2}(p-\omega)x}
+$$
+функцүүд бүрдүүлнэ.
+
+$(p, q)$ параметрийн хавтгайд дараах олонлогуудыг дүрсэлье ([Зураг 32](#f32)):
+$$
+\begin{aligned}
+\Lambda_1 &= \{(p, q) \mid \Delta = p^2 - 4q < 0\}, \\
+\Lambda_2 &= \{(p, q) \mid \Delta = p^2 - 4q = 0\}, \\
+\Lambda_3 &= \{(p, q) \mid \Delta = p^2 - 4q > 0\}.
+\end{aligned}
+$$
+
+::: {#f32 .book-figure}
+![](../images/fig-32.png){width=294 fig-alt="(p, q) параметрийн хавтгайд (хэвтээ тэнхлэг p, босоо тэнхлэг q, координатын эх 0) q = (p^2)/(4) парабол (Lambda_2 олонлог) зурагдсан байна. Параболын дотор (дээр) орших хэвтээ зурааслалтай муж нь Lambda_1 (p^2 - 4q &lt; 0), параболын гадна (доор) орших ташуу зурааслалтай муж нь Lambda_3 (p^2 - 4q &gt; 0) олонлог юм."}
+
+**Зураг 32.** $(p, q)$ параметрийн хавтгай дахь $\Lambda_1$, $\Lambda_2$, $\Lambda_3$ олонлогууд.
+:::
+
+Иймд:
+$$
+\begin{aligned}
+y &= e^{-\frac{p}{2}x}\left(C_1\cos\frac{\omega}{2}x + C_2\sin\frac{\omega}{2}x\right) \quad \bigl(\omega = \sqrt{4q - p^2}\bigr), \quad \text{хэрэв } (p, q) \in \Lambda_1, \\
+y &= e^{-\frac{p}{2}x}(C_1 + C_2 x), \quad \text{хэрэв } (p, q) \in \Lambda_2, \\
+y &= C_1 e^{-\frac{1}{2}(p+\omega)x} + C_2 e^{-\frac{1}{2}(p-\omega)x} \quad \bigl(\omega = \sqrt{p^2 - 4q}\bigr), \quad \text{хэрэв } (p, q) \in \Lambda_3,
+\end{aligned}
+$$
+энд $C_1, C_2$ — дурын тогтмолууд.
+:::
+
+::: {#p2-87 .book-example}
+### Бодлого 2.87 {.unnumbered}
+
+Дараах тэгшитгэлүүдийн хувьд шийдүүдийн нормал суурь системийг байгуул:\
+1\) $y'' + \omega^2 y = 0$; 2) $y'' - \omega^2 y = 0$ ($\omega = \operatorname{const} > 0$).
+
+**Бодолт.** Хоёрдугаар эрэмбийн шугаман нэгэн төрлийн тэгшитгэлийн шийдүүдийн нормал суурь системийг [2.70](ch2-sec11.qmd#p2-70) дугаар бодлогын [(59)](ch2-sec11.qmd#e11-59) томьёогоор байгуулж болно:
+$$
+z_k = \frac{W_{k1}(x_0)}{W(x_0)} y_1 + \frac{W_{k2}(x_0)}{W(x_0)} y_2 \quad (k = 1, 2),
+$$
+энд $y_1, y_2$ нь шийдүүдийн ямар нэг суурь систем, $W(x_0) = W[y_1, y_2]\big|_{x=x_0}$, $W_{kl}(x_0)$ нь $W(x_0)$ вронскианы $k$-р мөр, $l$-р баганын элементийн алгебрийн гүйцээлт.
+
+1\) $y_1 = \cos\omega x$, $y_2 = \sin\omega x$ авбал:
+$$
+\begin{gathered}
+W(x_0) = \begin{vmatrix} \cos\omega x_0 & \sin\omega x_0 \\ -\omega\sin\omega x_0 & \omega\cos\omega x_0 \end{vmatrix} = \omega, \\
+W_{11}(x_0) = \omega\cos\omega x_0, \quad W_{12}(x_0) = \omega\sin\omega x_0, \\
+W_{21}(x_0) = -\sin\omega x_0, \quad W_{22}(x_0) = \cos\omega x_0.
+\end{gathered}
+$$
+Иймд
+$$
+\begin{aligned}
+z_1 &= \cos\omega x_0 \cos\omega x + \sin\omega x_0 \sin\omega x = \cos\omega(x - x_0), \\
+z_2 &= -\frac{1}{\omega}\sin\omega x_0 \cos\omega x + \frac{1}{\omega}\cos\omega x_0 \sin\omega x = \frac{1}{\omega}\sin\omega(x - x_0).
+\end{aligned}
+$$
+
+2\) $y_1 = e^{\omega x}$, $y_2 = e^{-\omega x}$ авбал:
+$$
+\begin{gathered}
+W(x_0) = \begin{vmatrix} e^{\omega x_0} & e^{-\omega x_0} \\ \omega e^{\omega x_0} & -\omega e^{-\omega x_0} \end{vmatrix} = -2\omega, \\
+W_{11}(x_0) = -\omega e^{-\omega x_0}, \quad W_{12}(x_0) = -\omega e^{\omega x_0}, \\
+W_{21}(x_0) = -e^{-\omega x_0}, \quad W_{22}(x_0) = e^{\omega x_0}.
+\end{gathered}
+$$
+Иймд
+$$
+\begin{aligned}
+z_1 &= \frac{-\omega e^{-\omega x_0} e^{\omega x}}{-2\omega} + \frac{-\omega e^{\omega x_0} e^{-\omega x}}{-2\omega} = \operatorname{ch}\omega(x - x_0), \\
+z_2 &= \frac{-e^{-\omega x_0} e^{\omega x}}{-2\omega} + \frac{e^{\omega x_0} e^{-\omega x}}{-2\omega} = \frac{1}{\omega}\operatorname{sh}\omega(x - x_0).
+\end{aligned}
+$$
+:::
+
+::: {#p2-88 .book-example}
+### Бодлого 2.88 {.unnumbered}
+
+$y = y(x, y_0, y_0')$ нь $y'' - \omega^2 y = 0$ ($\omega = \operatorname{const} > 0$) тэгшитгэлийн $y(x_0) = y_0$, $y'(x_0) = y_0'$ анхны нөхцөлийг хангах шийд байг.
+
+$(y_0, y_0')$ фазын хавтгайд дараах нөхцөлийг хангах $\Phi_0^+$, $\Phi_0^-$, $\Phi_{+\infty}^+$, $\Phi_{-\infty}^+$, $\Phi_{+\infty}^-$, $\Phi_{-\infty}^-$ олонлогуудыг ол:
+$$
+\begin{gathered}
+\lim_{x\to+\infty} y = 0 \quad ((y_0, y_0') \in \Phi_0^+ \text{ үед}), \\
+\lim_{x\to-\infty} y = 0 \quad ((y_0, y_0') \in \Phi_0^- \text{ үед}), \\
+\lim_{x\to+\infty} y = \begin{cases} +\infty, & (y_0, y_0') \in \Phi_{+\infty}^+ \text{ үед}, \\ -\infty, & (y_0, y_0') \in \Phi_{-\infty}^+ \text{ үед}, \end{cases} \\
+\lim_{x\to-\infty} y = \begin{cases} +\infty, & (y_0, y_0') \in \Phi_{+\infty}^- \text{ үед}, \\ -\infty, & (y_0, y_0') \in \Phi_{-\infty}^- \text{ үед}. \end{cases}
+\end{gathered}
+$$
+
+**Бодолт.** [2.79](ch2-sec12.qmd#p2-79) дүгээр бодлогын үр дүнг ашиглан $y = y(x, y_0, y_0')$ шийдийг
+$$
+y = y_0\operatorname{ch}\omega(x - x_0) + \frac{1}{\omega}y_0'\operatorname{sh}\omega(x - x_0)
+$$
+буюу
+[$$
+y = \frac{1}{2}\left(y_0 + \frac{1}{\omega}y_0'\right)e^{\omega(x-x_0)} + \frac{1}{2}\left(y_0 - \frac{1}{\omega}y_0'\right)e^{-\omega(x-x_0)} \tag{10}
+$$]{#e13-10}
+хэлбэрээр бичье.
+
+[(10)](#e13-10)-оос дараах нь мөрдөнө:
+$$
+\begin{gathered}
+\lim_{x\to+\infty} y = 0, \quad \text{хэрэв } y_0 + \frac{1}{\omega}y_0' = 0, \\
+\lim_{x\to-\infty} y = 0, \quad \text{хэрэв } y_0 - \frac{1}{\omega}y_0' = 0, \\
+\lim_{x\to+\infty} y = \begin{cases} +\infty, & \text{хэрэв } y_0 + \frac{1}{\omega}y_0' > 0, \\ -\infty, & \text{хэрэв } y_0 + \frac{1}{\omega}y_0' < 0, \end{cases} \\
+\lim_{x\to-\infty} y = \begin{cases} +\infty, & \text{хэрэв } y_0 - \frac{1}{\omega}y_0' > 0, \\ -\infty, & \text{хэрэв } y_0 - \frac{1}{\omega}y_0' < 0. \end{cases}
+\end{gathered}
+$$
+
+Иймд:
+$$
+\begin{aligned}
+\Phi_0^+ &= \left\{(y_0, y_0') \;\middle|\; y_0 + \frac{1}{\omega}y_0' = 0\right\}, & \Phi_0^- &= \left\{(y_0, y_0') \;\middle|\; y_0 - \frac{1}{\omega}y_0' = 0\right\}, \\
+\Phi_{+\infty}^+ &= \left\{(y_0, y_0') \;\middle|\; y_0 + \frac{1}{\omega}y_0' > 0\right\}, & \Phi_{-\infty}^+ &= \left\{(y_0, y_0') \;\middle|\; y_0 + \frac{1}{\omega}y_0' < 0\right\}, \\
+\Phi_{+\infty}^- &= \left\{(y_0, y_0') \;\middle|\; y_0 - \frac{1}{\omega}y_0' > 0\right\}, & \Phi_{-\infty}^- &= \left\{(y_0, y_0') \;\middle|\; y_0 - \frac{1}{\omega}y_0' < 0\right\}.
+\end{aligned}
+$$
+
+::: {#f33 .book-figure}
+![](../images/fig-33.png){width=700 .wide fig-alt="(y_0', y_0) фазын хавтгай дахь (хэвтээ тэнхлэг y_0', босоо тэнхлэг y_0, эх 0) гурван зураг: зүүн талд Phi_0^+ (y_0 + (1)/(omega)y_0' = 0) ба Phi_0^- (y_0 - (1)/(omega)y_0' = 0) шулуунууд (эерэг y_0' тэнхлэгтэй үүсгэх Phi_0^- шулууны налалтын өнцөг α, tgα = (1)/(omega)); дунд талд Phi_0^- шулуунаар хуваагдах Phi_+∞^- (дээд хагас хавтгай) ба Phi_-∞^- (доод хагас хавтгай) зурааслалтай мужууд; баруун талд Phi_0^+ шулуунаар хуваагдах Phi_+∞^+ (дээд хагас хавтгай) ба Phi_-∞^+ (доод хагас хавтгай) зурааслалтай мужууд."}
+
+**Зураг 33.** Анхны утгуудын хавтгай дахь $\Phi_0^{\pm}$ шулуунууд ба $\Phi_{\pm\infty}^{\pm}$ мужууд.
+:::
+
+$\Phi_0^+$ олонлог нь $y_0 + \frac{1}{\omega}y_0' = 0$ шулууны цэгүүдээс, $\Phi_0^-$ олонлог нь $y_0 - \frac{1}{\omega}y_0' = 0$ шулууны цэгүүдээс тогтоно ([Зураг 33](#f33)).
+:::
+
+::: {#p2-89 .book-example}
+### Бодлого 2.89 {.unnumbered}
+
+Дараах тэгшитгэлүүдийн ерөнхий шийдийг ол:\
+1\) $y'' + 3y' + 2y = 0$; 2) $y'' - 8y' = 0$;\
+3\) $y'' - 8y' + 16y = 0$; 4) $y'' + 2y' + 9y = 0$.
+
+**Бодолт.**\
+1\) $\lambda^2 + 3\lambda + 2 = 0$ характеристик тэгшитгэлийн язгуурууд нь $\lambda_1 = -2$, $\lambda_2 = -1$. Шийдүүдийн суурь системийг $e^{-2x}$, $e^{-x}$ функцүүд бүрдүүлнэ.\
+2\) $\lambda^2 - 8\lambda = 0$ характеристик тэгшитгэлийн язгуурууд нь $\lambda_1 = 0$, $\lambda_2 = 8$. Шийдүүдийн суурь системийг $1$, $e^{8x}$ функцүүд бүрдүүлнэ.\
+3\) $\lambda^2 - 8\lambda + 16 = 0$ характеристик тэгшитгэлийн язгуурууд нь $\lambda_1 = \lambda_2 = 4$. Шийдүүдийн суурь системийг $e^{4x}$, $xe^{4x}$ функцүүд бүрдүүлнэ.\
+4\) $\lambda^2 + 2\lambda + 9 = 0$ характеристик тэгшитгэлийн язгуурууд нь $\lambda_{1,2} = -1 \pm i2\sqrt{2}$. Шийдүүдийн суурь системийг $e^{-x}\cos 2\sqrt{2}x$, $e^{-x}\sin 2\sqrt{2}x$ функцүүд бүрдүүлнэ.
+
+Иймд:\
+1\) $y = C_1 e^{-2x} + C_2 e^{-x}$;\
+2\) $y = C_1 + C_2 e^{8x}$;\
+3\) $y = e^{4x}(C_1 + C_2 x)$;\
+4\) $y = e^{-x}\bigl(C_1\cos 2\sqrt{2}x + C_2\sin 2\sqrt{2}x\bigr)$,
+энд $C_1, C_2$ — дурын тогтмолууд.
+:::
+
+::: {#p2-90 .book-example}
+### Бодлого 2.90 {.unnumbered}
+
+Дараах тэгшитгэлүүдийн ерөнхий шийдийг ол:\
+1\) $y''' + 8y = 0$; 2) $y''' - 8y = 0$.
+
+**Бодолт.**\
+1\) $\lambda^3 + 8 = 0$ характеристик тэгшитгэлийн язгууруудыг олъё. $(\lambda + 2)(\lambda^2 - 2\lambda + 4) = 0$ болох ба эндээс $\lambda_1 = -2$, $\lambda_{2,3} = 1 \pm i\sqrt{3}$. Шийдүүдийн суурь системийг $e^{-2x}$, $e^x\cos\sqrt{3}x$, $e^x\sin\sqrt{3}x$ функцүүд бүрдүүлнэ.[^p189-typo]\
+2\) $\lambda^3 - 8 = 0$ характеристик тэгшитгэлийн язгууруудыг олъё. $(\lambda - 2)(\lambda^2 + 2\lambda + 4) = 0$ болох ба эндээс $\lambda_1 = 2$, $\lambda_{2,3} = -1 \pm i\sqrt{3}$. Шийдүүдийн суурь системийг $e^{2x}$, $e^{-x}\cos\sqrt{3}x$, $e^{-x}\sin\sqrt{3}x$ функцүүд бүрдүүлнэ.
+
+Ийнхүү:\
+1\) $y = C_1 e^{-2x} + e^x\bigl(C_2\cos\sqrt{3}x + C_3\sin\sqrt{3}x\bigr)$,\
+2\) $y = C_1 e^{2x} + e^{-x}\bigl(C_2\cos\sqrt{3}x + C_3\sin\sqrt{3}x\bigr)$,
+энд $C_1, C_2, C_3$ — дурын тогтмолууд.
+
+[^p189-typo]: **Орчуулагчийн тайлбар.** Эх номд суурь системд $e^{-2x}$ функц орхигдож хэвлэгдсэнийг нэмж засав.
+:::
+
+::: {#p2-91 .book-example}
+### Бодлого 2.91 {.unnumbered}
+
+$y''' - 4y'' + 4y' - y = 0$ тэгшитгэлийн ерөнхий шийдийг ол.
+
+**Бодолт.** $\lambda^3 - 4\lambda^2 + 4\lambda - 1 = 0$ характеристик тэгшитгэлийн язгууруудыг олъё. $\lambda^3 - 1 - 4\lambda(\lambda - 1) = 0$, $(\lambda - 1)(\lambda^2 - 3\lambda + 1) = 0$ болох тул эндээс $\lambda_1 = 1$, $\lambda_{2,3} = \frac{3}{2} \pm \frac{\sqrt{5}}{2}$. Шийдүүдийн суурь системийг $e^x$, $e^{\left(\frac{3}{2}+\frac{\sqrt{5}}{2}\right)x}$, $e^{\left(\frac{3}{2}-\frac{\sqrt{5}}{2}\right)x}$ функцүүд бүрдүүлнэ. Иймд
+$$
+y = C_1 e^x + C_2 e^{\left(\frac{3}{2}+\frac{\sqrt{5}}{2}\right)x} + C_3 e^{\left(\frac{3}{2}-\frac{\sqrt{5}}{2}\right)x},
+$$
+энд $C_1, C_2, C_3$ — дурын тогтмолууд.
+:::
+
+::: {#p2-92 .book-example}
+### Бодлого 2.92 {.unnumbered}
+
+[$$
+y^{\mathrm{IV}} - 4y''' + 5y'' - 4y' + y = 0 \tag{11}
+$$]{#e13-11}
+тэгшитгэлийн ерөнхий шийдийг ол.
+
+**Бодолт.**
+[$$
+\lambda^4 - 4\lambda^3 + 5\lambda^2 - 4\lambda + 1 = 0 \tag{12}
+$$]{#e13-12}
+характеристик тэгшитгэл нь дөрөвдүгээр зэргийн симметр тэгшитгэл юм. $\lambda \neq 0$ нь илэрхий. [(12)](#e13-12) тэгшитгэлийг $\lambda^2$-д хувааж дараах хэлбэрт оруулъя:
+[$$
+\lambda^2 + \frac{1}{\lambda^2} - 4\left(\lambda + \frac{1}{\lambda}\right) + 5 = 0. \tag{13}
+$$]{#e13-13}
+
+[(13)](#e13-13) тэгшитгэлд
+[$$
+\lambda + \frac{1}{\lambda} = t \tag{14}
+$$]{#e13-14}
+орлуулга хийе. Тэгвэл $\lambda^2 + \frac{1}{\lambda^2} = t^2 - 2$. $t$-ийн хувьд $t^2 - 4t + 3 = 0$ тэгшитгэл гарах бөгөөд эндээс $t_1 = 1$, $t_2 = 3$. [(14)](#e13-14) орлуулгыг ашиглавал:
+$$
+\begin{array}{c|c}
+\lambda + \dfrac{1}{\lambda} = 1, & \lambda + \dfrac{1}{\lambda} = 3, \\
+\lambda^2 - \lambda + 1 = 0, & \lambda^2 - 3\lambda + 1 = 0, \\
+\lambda_{1,2} = \dfrac{1 \pm i\sqrt{3}}{2} & \lambda_{3,4} = \dfrac{3 \pm \sqrt{5}}{2}.
+\end{array}
+$$
+
+[(11)](#e13-11) тэгшитгэлийн шийдүүдийн суурь системийг
+$$
+e^{\frac{x}{2}}\cos\frac{\sqrt{3}}{2}x, \quad e^{\frac{x}{2}}\sin\frac{\sqrt{3}}{2}x, \quad e^{\frac{3+\sqrt{5}}{2}x}, \quad e^{\frac{3-\sqrt{5}}{2}x}
+$$
+функцүүд бүрдүүлнэ. Иймд
+$$
+y = e^{\frac{x}{2}}\left(C_1\cos\frac{\sqrt{3}}{2}x + C_2\sin\frac{\sqrt{3}}{2}x\right) + C_3 e^{\frac{3+\sqrt{5}}{2}x} + C_4 e^{\frac{3-\sqrt{5}}{2}x},
+$$
+энд $C_1, C_2, C_3, C_4$ — дурын тогтмолууд.
+:::
+
+::: {#p2-93 .book-example}
+### Бодлого 2.93 {.unnumbered}
+
+$y^{\mathrm{V}} + 2y = 0$ тэгшитгэлийн ерөнхий шийдийг ол.
+
+**Бодолт.** $\lambda^5 + 2 = 0$ характеристик тэгшитгэлийн язгууруудыг
+$$
+\begin{aligned}
+\lambda &= \sqrt[5]{-2} = \sqrt[5]{2(\cos\pi + i\sin\pi)} = \\
+&= \sqrt[5]{2}\left(\cos\frac{\pi + 2k\pi}{5} + i\sin\frac{\pi + 2k\pi}{5}\right)
+\end{aligned}
+$$
+томьёогоор олох бөгөөд энд $k = 0, 1, \dots, 4$. Ингэхэд:
+$$
+\begin{aligned}
+\lambda_1 &= \sqrt[5]{2}\left(\cos\frac{\pi}{5} + i\sin\frac{\pi}{5}\right) \quad (k = 0), \\
+\lambda_2 &= \sqrt[5]{2}\left(\cos\frac{3\pi}{5} + i\sin\frac{3\pi}{5}\right) \quad (k = 1), \\
+\lambda_3 &= \sqrt[5]{2}(\cos\pi + i\sin\pi) = -\sqrt[5]{2} \quad (k = 2), \\
+\lambda_4 &= \sqrt[5]{2}\left(\cos\frac{3\pi}{5} - i\sin\frac{3\pi}{5}\right) \quad (k = 3), \\
+\lambda_5 &= \sqrt[5]{2}\left(\cos\frac{\pi}{5} - i\sin\frac{\pi}{5}\right) \quad (k = 4).
+\end{aligned}
+$$
+
+Шийдүүдийн суурь системийг дараах функцүүд бүрдүүлнэ:
+$$
+\begin{gathered}
+e^{-\sqrt[5]{2}\,x}, \quad e^{\sqrt[5]{2}\,x\cos\frac{\pi}{5}}\cos\left(\sqrt[5]{2}\sin\frac{\pi}{5}\right)x, \\
+e^{\sqrt[5]{2}\,x\cos\frac{\pi}{5}}\sin\left(\sqrt[5]{2}\sin\frac{\pi}{5}\right)x, \\
+e^{\sqrt[5]{2}\,x\cos\frac{3\pi}{5}}\cos\left(\sqrt[5]{2}\sin\frac{3\pi}{5}\right)x, \quad e^{\sqrt[5]{2}\,x\cos\frac{3\pi}{5}}\sin\left(\sqrt[5]{2}\sin\frac{3\pi}{5}\right)x.
+\end{gathered}
+$$
+Иймд
+$$
+\begin{aligned}
+y &= C_1 e^{-\sqrt[5]{2}\,x} + e^{\sqrt[5]{2}\,x\cos\frac{\pi}{5}}\left[C_2\cos\left(\sqrt[5]{2}\sin\frac{\pi}{5}\right)x + \right. \\
+&\quad \left. + C_3\sin\left(\sqrt[5]{2}\sin\frac{\pi}{5}\right)x\right] + e^{\sqrt[5]{2}\,x\cos\frac{3\pi}{5}}\left[C_4\cos\left(\sqrt[5]{2}\sin\frac{3\pi}{5}\right)x + \right. \\
+&\quad \left. + C_5\sin\left(\sqrt[5]{2}\sin\frac{3\pi}{5}\right)x\right],
+\end{aligned}
+$$
+энд $C_1, C_2, \dots, C_5$ — дурын тогтмолууд.
+:::
+
+::: {#p2-94 .book-example}
+### Бодлого 2.94 {.unnumbered}
+
+$$
+y^{\mathrm{VI}} - 4y^{\mathrm{V}} + 8y^{\mathrm{IV}} - 8y''' + 4y'' = 0
+$$
+тэгшитгэлийн ерөнхий шийдийг ол.
+
+**Бодолт.** $\lambda^6 - 4\lambda^5 + 8\lambda^4 - 8\lambda^3 + 4\lambda^2 = 0$ характеристик тэгшитгэлийг зохиож язгууруудыг нь олъё:
+$$
+\begin{gathered}
+\lambda^2(\lambda^4 - 4\lambda^3 + 8\lambda^2 - 8\lambda + 4) = 0, \\
+\lambda^2(\lambda^4 + 4\lambda^2 + 4 - 4\lambda^3 + 4\lambda^2 - 8\lambda) = 0, \\
+\lambda^2(\lambda^2 - 2\lambda + 2)^2 = 0,
+\end{gathered}
+$$
+эндээс $\lambda_1 = \lambda_2 = 0$, $\lambda_3 = \lambda_4 = 1 + i$, $\lambda_5 = \lambda_6 = 1 - i$. Шийдүүдийн суурь системийг
+$$
+1,\; x,\; e^x\cos x,\; e^x\sin x,\; xe^x\cos x,\; xe^x\sin x
+$$
+функцүүд бүрдүүлнэ.
+
+Иймд $y = C_1 + C_2 x + e^x(C_3\cos x + C_4\sin x + C_5 x\cos x + C_6 x\sin x)$, энд $C_1, C_2, \dots, C_6$ — дурын тогтмолууд.
+:::
+
+::: {#p2-95 .book-example}
+### Бодлого 2.95 {.unnumbered}
+
+$$
+\begin{aligned}
+y_1 &= e^{\sqrt{2}\,x}(\cos\sqrt{2}\,x + i\sin\sqrt{2}\,x), \\
+y_2 &= e^{-\sqrt{2}\,x}(\cos\sqrt{2}\,x - i\sin\sqrt{2}\,x)
+\end{aligned}
+$$
+функцүүд
+[$$
+y'' - 4iy = 0 \tag{15}
+$$]{#e13-15}
+тэгшитгэлийн шийдүүдийн суурь системийг бүрдүүлэхийг батал.
+
+$u_1 = \operatorname{Re} y_1$, $u_2 = \operatorname{Re} y_2$, $v_1 = \operatorname{Im} y_1$, $v_2 = \operatorname{Im} y_2$ функцүүд уг тэгшитгэлийн шийд мөн үү? Энэ тэгшитгэл бодит шийдтэй юу?
+
+**Бодолт.** $\lambda^2 - 4i = 0$ характеристик тэгшитгэлийг зохиож язгууруудыг нь олъё:
+$$
+\begin{aligned}
+\lambda_{1,2} &= 2\sqrt{i} = 2\sqrt{\cos\frac{\pi}{2} + i\sin\frac{\pi}{2}} = \\
+&= 2\left(\cos\frac{\frac{\pi}{2} + 2k\pi}{2} + i\sin\frac{\frac{\pi}{2} + 2k\pi}{2}\right),
+\end{aligned}
+$$
+энд $k = 0, 1$. Ингэхэд:
+$$
+\begin{aligned}
+\lambda_1 &= 2\left(\cos\frac{\pi}{4} + i\sin\frac{\pi}{4}\right) = \sqrt{2} + i\sqrt{2} \quad (k = 0), \\
+\lambda_2 &= 2\left(\cos\frac{5\pi}{4} + i\sin\frac{5\pi}{4}\right) = -\sqrt{2} - i\sqrt{2} \quad (k = 1).
+\end{aligned}
+$$
+Иймд
+$$
+\begin{aligned}
+y_1 &= e^{\lambda_1 x} = e^{(\sqrt{2} + i\sqrt{2})x} = e^{\sqrt{2}\,x}(\cos\sqrt{2}\,x + i\sin\sqrt{2}\,x), \\
+y_2 &= e^{\lambda_2 x} = e^{(-\sqrt{2} - i\sqrt{2})x} = e^{-\sqrt{2}\,x}(\cos\sqrt{2}\,x - i\sin\sqrt{2}\,x)
+\end{aligned}
+$$
+функцүүд [(15)](#e13-15) тэгшитгэлийн шийдүүдийн суурь системийг бүрдүүлнэ.
+
+$$
+\begin{aligned}
+u_1 &= e^{\sqrt{2}\,x}\cos\sqrt{2}\,x, & v_1 &= e^{\sqrt{2}\,x}\sin\sqrt{2}\,x, \\
+u_2 &= e^{-\sqrt{2}\,x}\cos\sqrt{2}\,x, & v_2 &= -e^{-\sqrt{2}\,x}\sin\sqrt{2}\,x
+\end{aligned}
+$$
+бодит функцүүд[^p192-typo] нь тус тусдаа уг тэгшитгэлийн шийд болж чадахгүй. Хэрэв $u$ бодит функц [(15)](#e13-15) тэгшитгэлийн шийд гэж таамаглавал $u'' - 4iu = 0$ болох ба эндээс $u'', u \in \mathbf{R}$ тул $u'' = 0$, $-4u = 0$, өөрөөр хэлбэл $u \equiv 0$ болох нь мөрдөнө. Ийнхүү өгөгдсөн тэгшитгэл $y \equiv 0$ тэг (тривиаль) шийдээс өөр ямар ч бодит шийдгүй.
+
+[^p192-typo]: **Орчуулагчийн тайлбар.** Эх номд $u_2$-ийг андуурч $u_1$ гэж хэвлэснийг засав.
+:::
+
+::: {#p2-96 .book-example}
+### Бодлого 2.96 {.unnumbered}
+
+$y''' + \omega^2 y' = 0$ ($\omega = \operatorname{const} > 0$) тэгшитгэлийн шийдүүдийн нормал суурь системийг байгуул.
+
+**Бодолт.** $\lambda^3 + \omega^2\lambda = 0$ характеристик тэгшитгэл $\lambda_1 = 0$, $\lambda_{2,3} = \pm i\omega$ язгууртай. Шийдүүдийн суурь системийг $y_1 = 1$, $y_2 = \cos\omega x$, $y_3 = \sin\omega x$ функцүүд бүрдүүлнэ. [2.70](ch2-sec11.qmd#p2-70) дугаар бодлогын [(59)](ch2-sec11.qmd#e11-59) томьёог[^p193-typo] хэрэглэн $z_1, z_2, z_3$ шийдүүдийн нормал суурь системийг байгуулъя:
+[$$
+z_k = \frac{W_{k1}(x_0)}{W(x_0)} y_1 + \frac{W_{k2}(x_0)}{W(x_0)} y_2 + \frac{W_{k3}(x_0)}{W(x_0)} y_3, \tag{16}
+$$]{#e13-16}
+энд $k = 1, 2, 3$. Тооцоолбол:
+$$
+\begin{gathered}
+W(x_0) = \begin{vmatrix} 1 & \cos\omega x_0 & \sin\omega x_0 \\ 0 & -\omega\sin\omega x_0 & \omega\cos\omega x_0 \\ 0 & -\omega^2\cos\omega x_0 & -\omega^2\sin\omega x_0 \end{vmatrix} = \omega^3, \\
+W_{11}(x_0) = \begin{vmatrix} -\omega\sin\omega x_0 & \omega\cos\omega x_0 \\ -\omega^2\cos\omega x_0 & -\omega^2\sin\omega x_0 \end{vmatrix} = \omega^3, \\
+W_{12}(x_0) = \begin{vmatrix} 0 & \omega\cos\omega x_0 \\ 0 & -\omega^2\sin\omega x_0 \end{vmatrix} = 0, \quad
+W_{13}(x_0) = \begin{vmatrix} 0 & -\omega\sin\omega x_0 \\ 0 & -\omega^2\cos\omega x_0 \end{vmatrix} = 0, \\
+W_{21}(x_0) = -\begin{vmatrix} \cos\omega x_0 & \sin\omega x_0 \\ -\omega^2\cos\omega x_0 & -\omega^2\sin\omega x_0 \end{vmatrix} = 0, \\
+W_{22}(x_0) = \begin{vmatrix} 1 & \sin\omega x_0 \\ 0 & -\omega^2\sin\omega x_0 \end{vmatrix} = -\omega^2\sin\omega x_0, \\
+W_{23}(x_0) = -\begin{vmatrix} 1 & \cos\omega x_0 \\ 0 & -\omega^2\cos\omega x_0 \end{vmatrix} = \omega^2\cos\omega x_0, \\
+W_{31}(x_0) = \begin{vmatrix} \cos\omega x_0 & \sin\omega x_0 \\ -\omega\sin\omega x_0 & \omega\cos\omega x_0 \end{vmatrix} = \omega, \\
+W_{32}(x_0) = -\begin{vmatrix} 1 & \sin\omega x_0 \\ 0 & \omega\cos\omega x_0 \end{vmatrix} = -\omega\cos\omega x_0, \\
+W_{33}(x_0) = \begin{vmatrix} 1 & \cos\omega x_0 \\ 0 & -\omega\sin\omega x_0 \end{vmatrix} = -\omega\sin\omega x_0.
+\end{gathered}
+$$
+
+[(16)](#e13-16)-д орлуулбал:
+$$
+\begin{aligned}
+z_1 &= 1, \\
+z_2 &= \frac{-\omega^2\sin\omega x_0}{\omega^3}\cos\omega x + \frac{\omega^2\cos\omega x_0}{\omega^3}\sin\omega x = \frac{1}{\omega}\sin\omega(x - x_0), \\
+z_3 &= \frac{\omega}{\omega^3}\cdot 1 + \frac{-\omega\cos\omega x_0}{\omega^3}\cos\omega x + \frac{-\omega\sin\omega x_0}{\omega^3}\sin\omega x = \\
+&= \frac{1}{\omega^2}\bigl(1 - \cos\omega(x - x_0)\bigr).
+\end{aligned}
+$$
+
+[^p193-typo]: **Орчуулагчийн тайлбар.** Эх номд [2.76](ch2-sec12.qmd#p2-76) дугаар бодлогын [(59)](ch2-sec11.qmd#e11-59) томьёо гэж андуурч иш татсаныг зөв ишлэл болох [2.70](ch2-sec11.qmd#p2-70) дугаар бодлогын [(59)](ch2-sec11.qmd#e11-59) томьёо болгон засав. (Мөн $W_{12}(x_0)$ тодорхойлогчийн баруун дээд элементийг эх номд $-\omega\cos\omega x_0$ гэж тэмдэг алдаж хэвлэснийг $\omega\cos\omega x_0$ болгов.)
+:::
+
+::: {#p2-97 .book-example}
+### Бодлого 2.97 {.unnumbered}
+
+$m$ масстай $M$ материаллаг цэг өөрийг нь $O$ цэг рүү татах $\vec{f}_1$ хүч ба орчны эсэргүүцлийн $\vec{f}_2$ хүчний үйлчлэлээр $OT$ шулуунаар хөдөлнө. $\vec{f}_1$ хүчний хэмжээ материаллаг цэгийн $O$ байрлалаас хазайсан хазайлттай пропорциональ, харин $\vec{f}_2$ хүчний хэмжээ материаллаг цэгийн хурдтай пропорциональ. Материаллаг цэгийн анхны хазайлт $s_0$, анхны хурд $v_0$ болно. Цэгийн хөдөлгөөний хуулийг ол.[^p194-fn]
+
+[^p194-fn]: 2.97–[2.99](#p2-99) дүгээр бодлогын бодолтыг үзэхийн өмнө 102 дугаар бодлогыг (2-р бүлгийн бие даан бодох бодлогуудыг үз) бодохыг зөвлөж байна.
+
+::: {#f34 .book-figure}
+![](../images/fig-34.png){width=368 fig-alt="O цэгээс эхэлсэн OT (буюу s) координатын тэнхлэг, түүний нэгж вектор i баруун тийш чиглэсэн. Тэнхлэг дээр s(t) координаттай M цэгт зүүн тийш (O цэг рүү) чиглэсэн f_1 хүч, баруун тийш чиглэсэн f_2 хүч үйлчилж буйг харуулжээ; M-ээс баруун тийш s_0 координаттай M_0 цэг тэмдэглэгдсэн байна."}
+
+**Зураг 34.** Материаллаг цэгт үйлчлэх $\vec{f}_1$, $\vec{f}_2$ хүч.
+:::
+
+**Бодолт.** $O$ цэгийг эх болгон авч $Os$ координатын тэнхлэгийг $OT$ шулууны дагуу чиглүүлье ([Зураг 34](#f34)). $Os$ координатын тэнхлэгийн нэгж векторыг $\vec{i}$-ээр, $t$ агшин дахь хөдөлж буй цэгийн координатыг (хазайлтыг) $s = s(t)$-ээр тэмдэглэе. Тэгвэл $\vec{s} = \vec{s}(t) = s(t)\vec{i}$ нь $M$ цэгийн хазайлтын вектор, $\vec{v} = \vec{v}(t) = \vec{s}'(t) = s'(t)\vec{i} = v(t)\vec{i}$ нь $M$ цэгийн агшин зуурын хурд, $\vec{a} = \vec{a}(t) = \vec{s}''(t) = s''(t)\vec{i} = a(t)\vec{i}$ нь $M$ цэгийн агшин зуурын хурдатгал, $\vec{f}_1 = -k\vec{s}(t) = -ks(t)\vec{i}$ ($k = \operatorname{const} > 0$) ($\vec{f}_1$ хүч $M$ цэгээс $O$ эх рүү чиглэсэн), $\vec{f}_2 = -b\vec{v}(t) = -bs'(t)\vec{i}$ ($b = \operatorname{const} > 0$) (орчны эсэргүүцлийн чиглэл цэгийн хурдны чиглэлийн эсрэг).
+
+Ньютоны хоёрдугаар хууль ёсоор $m\vec{a} = \vec{f}_1 + \vec{f}_2$. Энэ вектор тэнцэтгэлийг $Os$ тэнхлэгт проекцловол $ms'' = -ks - bs'$, эндээс
+[$$
+s'' + ps' + qs = 0, \tag{17}
+$$]{#e13-17}
+энд $p = \frac{b}{m}$, $q = \frac{k}{m} > 0$.
+
+Ийнхүү материаллаг цэгийн хөдөлгөөний хуулийг тодорхойлохын тулд Кошийн бодлого гарлаа:
+[$$
+s'' + ps' + qs = 0, \quad s(t_0) = s_0, \quad s'(t_0) = v_0. \tag{18}
+$$]{#e13-18}
+
+Дараах тохиолдлуудыг авч үзье:
+
+1\) $\Delta = p^2 - 4q < 0$. Тэгвэл:
+   а) $p = 0$ (орчны эсэргүүцэлгүй) үед
+   [$$
+   s(t) = s_0\cos\sqrt{q}(t - t_0) + \frac{v_0}{\sqrt{q}}\sin\sqrt{q}(t - t_0); \tag{19}
+   $$]{#e13-19}
+   б) $p > 0$ үед
+   [$$
+   s(t) = \frac{1}{\omega}e^{-\frac{p}{2}(t-t_0)}\left[s_0\omega\cos\frac{\omega}{2}(t - t_0) + (s_0 p + 2v_0)\sin\frac{\omega}{2}(t - t_0)\right], \tag{20}
+   $$]{#e13-20}
+   энд $\omega = \sqrt{4q - p^2}$.
+
+   [(19)](#e13-19), [(20)](#e13-20)-оос харахад $p = 0$ үед материаллаг цэг $Os$ тэнхлэгээр $O$ цэгийн орчим $\frac{2\pi}{\sqrt{q}} = 2\pi\sqrt{\frac{m}{k}}$ үетэй хэлбэлзэнэ (гармоник хэлбэлзэх процесс), харин $p > 0$ үед $O$ цэгийн орчим $\frac{4\pi}{\sqrt{4q - p^2}}$ үетэй замхрах үелэх хэлбэлзэл хийнэ. Хэлбэлзлийн далайц экспоненциал хуулиар буурна.
+
+2\) $\Delta = p^2 - 4q = 0$. Тэгвэл
+[$$
+s(t) = e^{-\frac{p}{2}(t-t_0)}\left[s_0 + \left(\frac{s_0 p}{2} + v_0\right)(t - t_0)\right]. \tag{21}
+$$]{#e13-21}
+
+[(21)](#e13-21)-ээс харахад хугацаа өнгөрөх тусам материаллаг цэг $O$ цэг рүү тэмүүлнэ; $s(t)$ нь зөвхөн $t$-ийн нэг утгад л тэгтэй тэнцүү болж чадах тул хөдөлгөөн хэлбэлзэлгүйгээр явагдана (замхрах апериодик процесс).
+
+3\) $\Delta = p^2 - 4q > 0$. Тэгвэл
+[$$
+\begin{aligned}
+s(t) &= \frac{s_0(p + \omega) + 2v_0}{2\omega}e^{-\frac{1}{2}(p-\omega)(t-t_0)} - \\
+&\quad - \frac{s_0(p - \omega) + 2v_0}{2\omega}e^{-\frac{1}{2}(p+\omega)(t-t_0)},
+\end{aligned} \tag{22}
+$$]{#e13-22}
+энд $\omega = \sqrt{p^2 - 4q} < p$.
+
+$p + \omega > 0$, $p - \omega > 0$ тул [(22)](#e13-22)-оос харахад хугацаа өнгөрөх тусам материаллаг цэг $O$ цэг рүү тэмүүлнэ. Өмнөх тохиолдлын адилаар $s(t)$ нь зөвхөн $t$-ийн нэг утгад л тэгтэй тэнцүү болж чадна. Иймд хөдөлгөөн хэлбэлзэлгүйгээр явагдана (замхрах апериодик процесс).
+:::
+
+::: {#p2-98 .book-example}
+### Бодлого 2.98 {.unnumbered}
+
+**(Математик дүүжингийн шугаман тэгшитгэл.)** $l$ урттай сунадаггүй утсанд дүүжилж хүндийн хүчний үйлчлэлээр хөдөлж буй $m$ масстай $M$ материаллаг цэгийг **математик дүүжин** гэж нэрлэнэ. Дүүжин босоо чиглэлээс бага хазайлт хийдэг, мөн орчны эсэргүүцэл математик дүүжингийн хурдтай пропорциональ гэж үзээд түүний хөдөлгөөний хуулийг ол.
+
+**Бодолт.** $M$ материаллаг цэг $l$ радиустай тойргоор хөдлөх нь илэрхий. Тиймээс $t$ агшин дахь $M$ цэгийн тойрог дээрх байрлалыг утасны босоо чиглэлээс хазайсан $\theta = \theta(t)$ өнцгөөр нэг утгатай тодорхойлж болно.
+
+Утасны босоо чиглэлээс хазайх $\theta(t)$ өнцгийн дифференциал тэгшитгэлийг «Оршил»-д гаргаж авсан бөгөөд энэ нь
+[$$
+\theta'' + p\theta' + q\sin\theta = 0, \tag{23}
+$$]{#e13-23}
+хэлбэртэй, энд
+[$$
+p = \frac{b}{m}, \quad q = \frac{g}{l} \tag{24}
+$$]{#e13-24}
+($b$ коэффициент орчны эсэргүүцлийг тодорхойлно).[^p195-typo]
+
+[(23)](#e13-23) тэгшитгэлийг **математик дүүжингийн тэгшитгэл** гэж нэрлэдэг. $\theta \to 0$ үед $\sin\theta = \theta + o(\theta^2)$ байдаг болон дүүжин босоо чиглэлээс бага хазайлт ($\theta(t) \ll 1$) хийдгийг тооцвол [(23)](#e13-23) тэгшитгэлд $\sin\theta$-ийг ойролцоогоор $\theta$-ээр сольж болно. Ийнхүү математик дүүжингийн ойролцоо шугаман тэгшитгэлийг гаргаж авна:
+[$$
+\theta'' + p\theta' + q\theta = 0, \tag{25}
+$$]{#e13-25}
+энд $p, q$ нь [(24)](#e13-24) томьёогоор тодорхойлогдоно. Хэрэв $p = 0$ (орчны эсэргүүцэл байхгүй) бол дүүжингийн шугаман тэгшитгэл
+[$$
+\theta'' + q\theta = 0 \tag{26}
+$$]{#e13-26}
+хэлбэртэй болно.
+
+[(25)](#e13-25) шугаман тэгшитгэлд анхны нөхцөлүүдийг нэмье:
+[$$
+\theta(t_0) = \theta_0, \quad \theta'(t_0) = \theta_0'. \tag{27}
+$$]{#e13-27}
+
+$p = \frac{b}{m}$, $q = \frac{g}{l}$ гэж үзээд дараах тохиолдлуудыг авч үзье:
+
+1\) $\Delta = p^2 - 4q < 0$. Тэгвэл:
+   а) $p = 0$ (орчны эсэргүүцэл байхгүй) бол
+   $$
+   \theta(t) = \theta_0\cos\sqrt{\frac{g}{l}}(t - t_0) + \theta_0'\sqrt{\frac{l}{g}}\sin\sqrt{\frac{g}{l}}(t - t_0).
+   $$
+   Дүүжин $2\pi\sqrt{\frac{l}{g}}$ үетэй үелэх хэлбэлзэл хийнэ (гармоник хэлбэлзэх процесс);
+
+   б) $p > 0$ бол
+   $$
+   \begin{aligned}
+   \theta(t) &= \frac{1}{\omega}e^{-\frac{p}{2}(t-t_0)}\left[\theta_0\omega\cos\frac{\omega}{2}(t - t_0) + \right. \\
+   &\quad \left. + (\theta_0 p + 2\theta_0')\sin\frac{\omega}{2}(t - t_0)\right],
+   \end{aligned}
+   $$
+   энд $\omega = \sqrt{4q - p^2}$. Дүүжин $\frac{4\pi}{\sqrt{4q - p^2}}$ үетэйгээр экспоненциал хуулиар замхрах хэлбэлзэл хийнэ.
+
+2\) $\Delta = p^2 - 4q = 0$. Тэгвэл
+$$
+\theta(t) = e^{-\frac{p}{2}(t-t_0)}\left[\theta_0 + \left(\frac{\theta_0 p}{2} + \theta_0'\right)(t - t_0)\right].
+$$
+Дүүжин босоо байрлалд очихоор тэмүүлнэ. Хөдөлгөөн хэлбэлзэлгүйгээр явагдана (замхрах апериодик процесс).
+
+3\) $\Delta = p^2 - 4q > 0$. Тэгвэл
+$$
+\theta(t) = \frac{\theta_0(p + \omega) + 2\theta_0'}{2\omega}e^{-\frac{1}{2}(p-\omega)(t-t_0)} - \frac{\theta_0(p - \omega) + 2\theta_0'}{2\omega}e^{-\frac{1}{2}(p+\omega)(t-t_0)},
+$$
+энд $\omega = \sqrt{p^2 - 4q}$.[^p196-typo] $p + \omega > 0$, $p - \omega > 0$ тул дүүжин босоо байрлалд очихоор тэмүүлнэ. Хөдөлгөөн хэлбэлзэлгүйгээр явагдана (замхрах апериодик процесс).
+
+[^p195-typo]: **Орчуулагчийн тайлбар.** Эх номд [(24)](#e13-24) томьёонд $q = \frac{g}{m}$ гэж алдаж хэвлэснийг зөв болох $q = \frac{g}{l}$ болгон засав.
+
+[^p196-typo]: **Орчуулагчийн тайлбар.** Эх номд хоёр дахь бутархайн хүртвэрт $s_0$ гэж алдаж хэвлэснийг $\theta_0$ болгон засав.
+:::
+
+::: {#p2-99 .book-example}
+### Бодлого 2.99 {.unnumbered}
+
+$C$ багтаамжтай конденсатор $R$ эсэргүүцэл, $L$ өөрийн индукцлэлийн коэффициенттэй хэлхээгээр цэнэггүй болно. Хэрэв анхны $t_0$ агшинд $v(t_0) = v_0$, хэлхээн дэх гүйдлийн хүч $i = i(t)$ нь $i(t_0) = i_0$ бол конденсаторын ялтас хоорондын $v = v(t)$ хүчдэл өөрчлөгдөх хуулийг ол.
+
+**Бодолт.** Кирхгофын хуулиудын үндсэн дээр:
+[$$
+i = -Cv', \tag{28}
+$$]{#e13-28}
+[$$
+v = Ri + Li'. \tag{29}
+$$]{#e13-29}
+
+[(28)](#e13-28)-ийг [(29)](#e13-29)-д орлуулбал $v = R(-Cv') + L(-Cv'')$,[^p197-typo] буюу
+[$$
+v'' + pv' + qv = 0, \tag{30}
+$$]{#e13-30}
+энд
+[$$
+p = \frac{R}{L}, \quad q = \frac{1}{LC} > 0. \tag{31}
+$$]{#e13-31}
+
+Ийнхүү $v(t)$-ийг тодорхойлохын тулд Кошийн бодлого гарлаа:
+[$$
+v'' + pv' + qv = 0, \quad v(t_0) = v_0, \quad v'(t_0) = -\frac{i_0}{C}. \tag{32}
+$$]{#e13-32}
+
+[(30)](#e13-30) шугаман тэгшитгэл нь [2.97](#p2-97) ба [2.98](#p2-98) дугаар бодлогод авч үзсэн [(17)](#e13-17) ба [(25)](#e13-25) тэгшитгэлтэй харгалзан давхцаж байна. $p = \frac{R}{L}$, $q = \frac{1}{LC}$ гэж үзээд дараах тохиолдлуудыг авч үзье:
+
+1\) $\Delta = p^2 - 4q < 0$. Тэгвэл:
+   а) $p = 0$ (хэлхээний актив бүрэлдэхүүн байхгүй: $R = 0$) бол
+   $$
+   v(t) = v_0\cos\frac{t - t_0}{\sqrt{LC}} - i_0\sqrt{\frac{L}{C}}\sin\frac{t - t_0}{\sqrt{LC}}.
+   $$
+   Конденсаторын ялтас хоорондын $v(t)$ хүчдэл $2\pi\sqrt{LC}$ үетэй гармоник хуулиар үелэн өөрчлөгдөнө (гармоник хэлбэлзэх процесс);
+
+   б) $p > 0$ бол
+   $$
+   \begin{aligned}
+   v(t) &= \frac{1}{\omega}e^{-\frac{p}{2}(t-t_0)}\left[v_0\omega\cos\frac{\omega}{2}(t - t_0) + \left(v_0 p - \frac{2i_0}{C}\right)\times\right. \\
+   &\quad \left.\times\sin\frac{\omega}{2}(t - t_0)\right],
+   \end{aligned}
+   $$
+   энд $\omega = \sqrt{4q - p^2}$. $v(t)$ хүчдэл $\frac{4\pi}{\sqrt{4q - p^2}}$ үетэйгээр экспоненциал хуулиар замхрах хэлбэлзэл хийн тэг рүү тэмүүлнэ.
+
+2\) $\Delta = p^2 - 4q = 0$. Тэгвэл
+$$
+v(t) = e^{-\frac{p}{2}(t-t_0)}\left[v_0 + \left(\frac{v_0 p}{2} - \frac{i_0}{C}\right)(t - t_0)\right].
+$$
+$t \to +\infty$ үед $v(t)$ хүчдэл тэг рүү тэмүүлэх ба хэлбэлзэлгүйгээр өөрчлөгдөнө (замхрах апериодик процесс).
+
+3\) $\Delta = p^2 - 4q > 0$. Тэгвэл
+$$
+v(t) = \frac{Cv_0(p + \omega) - 2i_0}{2\omega C}e^{-\frac{1}{2}(p-\omega)(t-t_0)} - \frac{Cv_0(p - \omega) - 2i_0}{2\omega C}e^{-\frac{1}{2}(p+\omega)(t-t_0)},
+$$
+энд $\omega = \sqrt{p^2 - 4q}$. $t \to +\infty$ үед $v(t)$ хүчдэл тэг рүү тэмүүлэх ба хэлбэлзэлгүйгээр өөрчлөгдөнө (замхрах апериодик процесс).
+
+[^p197-typo]: **Орчуулагчийн тайлбар.** Эх номд зүүн талд $v'$ гэж алдаатай хэвлэгдсэнийг $v$ болгон засав.
+:::
+
+::: {#p2-100 .book-example}
+### Бодлого 2.100 {.unnumbered}
+
+Урт нарийн хоолой өөртөө перпендикуляр босоо тэнхлэгийг тойрон тогтмол $\omega$ өнцөг хурдаар эргэнэ. Анхны агшинд хоолой дотор тэнхлэгээс $a_0$ зайд $m$ масстай бөмбөлөг байна. Анхны агшинд бөмбөлгийн хоолойтой харьцангуй хурд тэгтэй тэнцүү байсан гэж үзээд бөмбөлгийн хоолойтой харьцангуй хөдөлгөөний хуулийг ол.
+
+::: {#f35 .book-figure}
+![](../images/fig-35.png){width=311 fig-alt="Нарийн хоолойн дагуу баруун тийш чиглэсэн x координатын тэнхлэг, хоолойн зүүн үзүүрт координатын эх 0. Тэнхлэг дээр a_0 координаттай M_0 (анхны байрлал) ба түүнээс баруун тийш x(t) координаттай M (бөмбөлөг) цэгүүд тэмдэглэгдсэн байна."}
+
+**Зураг 35.** Эргэлдэх хоолой доторх бөмбөлөг.
+:::
+
+**Бодолт.** $O$ цэгийг эх болгон авч $Ox$ координатын тэнхлэгийг хоолойн тэнхлэг дагуу чиглүүлье ([Зураг 35](#f35)). $t$ агшин дахь бөмбөлгийн ($M$ цэгийн) координатыг $x = x(t)$-ээр тэмдэглэе. Нөхцөл ёсоор бөмбөлөг хоолой дотор үрэлтгүй хөдөлдөг тул түүнд зөвхөн төвөөс зугтаах $f_c = m\omega^2 x$ хүч үйлчилнэ. Иймд харьцангуй хөдөлгөөний хувьд Ньютоны хоёрдугаар хууль ёсоор $mx'' = m\omega^2 x$, буюу
+[$$
+x'' - \omega^2 x = 0. \tag{33}
+$$]{#e13-33}
+
+[(33)](#e13-33) тэгшитгэлд $x(t_0) = a_0$, $x'(t_0) = 0$ анхны нөхцөлүүдийг нэмье. [(33)](#e13-33) тэгшитгэлийн шийдүүдийн нормал суурь системийг [2.87](#p2-87) дугаар бодлогод байгуулсан. Түүнийг ашиглавал $x(t) = a_0\operatorname{ch}\omega(t - t_0)$ болно.
+:::
+
+::: {#p2-101 .book-example}
+### Бодлого 2.101 {.unnumbered}
+
+Өмнөх бодлогыг бөмбөлөг $O$ цэгт пүршээр бэхлэгдсэн гэсэн таамаглалаар бод. Пүршний бөмбөлөгт үйлчлэх хүч пүршний хэв гажилттай пропорциональ: пропорционалийн коэффициент $k$. Пүршний чөлөөт төлөв дэх урт $a_0$.
+
+**Бодолт.** Бөмбөлөгт хоёр хүч үйлчилнэ: төвөөс зугтаах $f_c = m\omega^2 x$ хүч ба пүршний уян хатан $f = -k(x - a_0)$ хүч.
+
+Харьцангуй хөдөлгөөний хувьд Ньютоны хоёрдугаар хууль ёсоор $mx'' = m\omega^2 x - k(x - a_0)$, буюу
+[$$
+mx'' + (k - m\omega^2)x = a_0 k. \tag{34}
+$$]{#e13-34}
+Анхны нөхцөлүүд: $x(t_0) = a_0$, $x'(t_0) = 0$. Дараах тохиолдлуудыг авч үзье:
+
+1\) $k = m\omega^2$. Тэгвэл [(34)](#e13-34) нь $x'' = \frac{a_0 k}{m}$ хэлбэртэй болох ба $x'(t_0) = 0$, $x(t_0) = a_0$ нөхцөлийг тооцвол
+$$
+x' = \frac{a_0 k}{m}(t - t_0), \quad x = \frac{a_0 k}{m}\int_{t_0}^{t}(t - t_0)\,dt + a_0 = \frac{a_0 k}{2m}(t - t_0)^2 + a_0.
+$$
+
+2\) $k - m\omega^2 \neq 0$. $y = x - \frac{a_0 k}{k - m\omega^2}$ орлуулгаар [(34)](#e13-34) тэгшитгэлийг шугаман нэгэн төрлийн тэгшитгэлд шилжүүлье. Шинэ үл мэдэгдэх $y$ функцийн хувьд
+[$$
+y'' + \nu y = 0 \tag{35}
+$$]{#e13-35}
+тэгшитгэл гарах бөгөөд энд $\nu = \frac{k}{m} - \omega^2$. Анхны нөхцөлүүд нь
+$$
+y(t_0) = -\frac{m\omega^2 a_0}{k - m\omega^2}, \quad y'(t_0) = 0
+$$
+хэлбэртэй.
+
+$\nu > 0$ ба $\nu < 0$ тохиолдлуудын хувьд [(35)](#e13-35) тэгшитгэлийн шийдүүдийн суурь системүүдийг [2.87](#p2-87) дугаар бодлогод байгуулсан. Ингэхэд:
+
+а) $\nu > 0$. Тэгвэл $y = -\frac{m\omega^2 a_0}{k - m\omega^2}\cos\sqrt{\nu}(t - t_0)$, эндээс
+$$
+x = \frac{a_0}{k - m\omega^2}\left[k - m\omega^2\cos\sqrt{\frac{k}{m} - \omega^2}\,(t - t_0)\right];
+$$
+
+б) $\nu < 0$. Тэгвэл $y = -\frac{m\omega^2 a_0}{k - m\omega^2}\operatorname{ch}\sqrt{-\nu}(t - t_0)$, эндээс
+$$
+x = \frac{a_0}{k - m\omega^2}\left[k - m\omega^2\operatorname{ch}\sqrt{\omega^2 - \frac{k}{m}}\,(t - t_0)\right].
+$$
+
+Иймд:
+
+- хэрэв $k = m\omega^2$ бол $x = \dfrac{a_0 k}{2m}(t - t_0)^2 + a_0$;
+- хэрэв $k > m\omega^2$ бол $x = \dfrac{a_0}{k - m\omega^2}\left[k - m\omega^2\cos\sqrt{\dfrac{k}{m} - \omega^2}\,(t - t_0)\right]$;
+- хэрэв $k < m\omega^2$ бол $x = \dfrac{a_0}{k - m\omega^2}\left[k - m\omega^2\operatorname{ch}\sqrt{\omega^2 - \dfrac{k}{m}}\,(t - t_0)\right]$.
+:::
+
+::: {#p2-102 .book-example}
+### Бодлого 2.102 {.unnumbered}
+
+Дараах Эйлерийн тэгшитгэлүүдийг интегралчил:\
+1\) $x^2 y'' + xy' + \omega^2 y = 0$;\
+2\) $x^2 y'' + xy' - \omega^2 y = 0$;\
+3\) $x^2 y'' + 6xy' + 4y = 0$;\
+4\) $x^2 y'' + 5xy' + 4y = 0$;\
+5\) $x^2 y'' + 3xy' + 2y = 0$ ($\omega = \operatorname{const}$, $x > 0$).
+
+**Бодолт.** Эйлерийн тэгшитгэлийн шийдийг $y = x^r$ хэлбэрээр хайя. Тэгвэл:
+
+1\) $x^2 r(r - 1)x^{r-2} + xrx^{r-1} + \omega^2 x^r = 0$, $r(r - 1) + r + \omega^2 = 0$, $r^2 + \omega^2 = 0$, эндээс $r_{1,2} = \pm i\omega$.
+
+   $\omega = 0$ үед характеристик тэгшитгэл $r_{1,2} = 0$ давхар язгууртай. Иймд ерөнхий шийд нь $y = C_1 + C_2\ln x$ хэлбэрээр бичигдэнэ.
+
+   $\omega \neq 0$ үед $y = C_1\cos(\omega\ln x) + C_2\sin(\omega\ln x)$ байна.
+
+2\) $x^2 r(r - 1)x^{r-2} + xrx^{r-1} - \omega^2 x^r = 0$, $r(r - 1) + r - \omega^2 = 0$, $r^2 - \omega^2 = 0$, эндээс $r_{1,2} = \pm\omega$.
+
+   $\omega = 0$ тохиолдлыг 1)-д авч үзсэн. $\omega \neq 0$ үед ерөнхий шийд нь $y = C_1 x^\omega + C_2 x^{-\omega}$ хэлбэртэй байна.
+
+3\) $x^2 r(r - 1)x^{r-2} + 6xrx^{r-1} + 4x^r = 0$, $r(r - 1) + 6r + 4 = 0$, $r^2 + 5r + 4 = 0$, эндээс $r_1 = -1$, $r_2 = -4$. Иймд $y = C_1 x^{-1} + C_2 x^{-4}$.
+
+4\) $x^2 r(r - 1)x^{r-2} + 5xrx^{r-1} + 4x^r = 0$,[^p199-typo] $r(r - 1) + 5r + 4 = 0$, $r^2 + 4r + 4 = 0$, эндээс $r_{1,2} = -2$ нь характеристик тэгшитгэлийн давхар язгуур. Иймд ерөнхий шийд нь $y = C_1 x^{-2} + C_2 x^{-2}\ln x$ хэлбэртэй.
+
+5\) $x^2 r(r - 1)x^{r-2} + 3xrx^{r-1} + 2x^r = 0$, $r(r - 1) + 3r + 2 = 0$, $r^2 + 2r + 2 = 0$, эндээс $r_{1,2} = -1 \pm i$. Иймд $y = C_1 x^{-1}\cos(\ln x) + C_2 x^{-1}\sin(\ln x)$.
+
+[^p199-typo]: **Орчуулагчийн тайлбар.** Эх номд тэгшитгэлийн зүүн талд илүү $-1$ гишүүн хэвлэгдсэнийг хасав.
+:::
+
+::: {#p2-103 .book-example}
+### Бодлого 2.103 {.unnumbered}
+
+Дараах Чебышевын тэгшитгэлүүдийн ерөнхий шийдийг ол:\
+1\) $(1 - x^2)y'' - xy' + 3y = 0$;\
+2\) $(1 - x^2)y'' - xy' + 4y = 0$ ($|x| < 1$).
+
+**Бодолт.**\
+1\) $x = \cos t$ ($t \in (0, \pi)$) томьёогоор хувьсагчийн орлуулга хийе. Тэгвэл:
+$$
+\begin{aligned}
+y' &= \frac{dy}{dx} = \frac{dy}{dt}\frac{dt}{dx} = \frac{dy}{dt}\left(-\frac{1}{\sin t}\right), \\
+y'' &= \frac{d^2 y}{dx^2} = \frac{d}{dt}\left(\frac{dy}{dt}\left(-\frac{1}{\sin t}\right)\right)\frac{dt}{dx} = \\
+&= \left(\frac{d^2 y}{dt^2}\left(-\frac{1}{\sin t}\right) + \frac{dy}{dt}\frac{\cos t}{\sin^2 t}\right)\left(-\frac{1}{\sin t}\right) = \\
+&= \frac{d^2 y}{dt^2}\cdot\frac{1}{\sin^2 t} - \frac{dy}{dt}\frac{\cos t}{\sin^3 t}.
+\end{aligned}
+$$
+Эдгээр илэрхийллийг тэгшитгэлд орлуулбал:
+$$
+(1 - \cos^2 t)\left(\frac{d^2 y}{dt^2}\frac{1}{\sin^2 t} - \frac{dy}{dt}\frac{\cos t}{\sin^3 t}\right) + \cos t\frac{dy}{dt}\frac{1}{\sin t} + 3y = 0,
+$$
+$$
+\frac{d^2 y}{dt^2} + 3y = 0,
+$$
+эндээс
+$$
+\begin{aligned}
+y &= C_1\cos\sqrt{3}\,t + C_2\sin\sqrt{3}\,t = \\
+&= C_1\cos(\sqrt{3}\arccos x) + C_2\sin(\sqrt{3}\arccos x).
+\end{aligned}
+$$
+
+2\) $x = \cos t$ ($t \in (0, \pi)$) орлуулгын үр дүнд
+$$
+\frac{d^2 y}{dt^2} + 4y = 0
+$$
+тэгшитгэл гарах бөгөөд эндээс
+$$
+\begin{aligned}
+y &= C_1\cos 2t + C_2\sin 2t = C_1\cos(2\arccos x) + \\
+&\quad + C_2\sin(2\arccos x) = C_1(2x^2 - 1) + 2C_2 x\sqrt{1 - x^2}.
+\end{aligned}
+$$
+[^p200-typo]
+
+[^p200-typo]: **Орчуулагчийн тайлбар.** Эх номд $C_2\sin(2\arcsin x)$ гэж хэвлэсэн бөгөөд $t = \arccos x$ тул $C_2\sin(2\arccos x)$ болгов (гэхдээ $|x| < 1$ үед $\sin(2\arccos x) = \sin(2\arcsin x) = 2x\sqrt{1 - x^2}$ тул эцсийн илэрхийлэл ижил байна).
+:::
+
+::: {#p2-104 .book-example}
+### Бодлого 2.104 {.unnumbered}
+
+$$
+(1 - x^2)y'' - xy' + n^2 y = 0 \quad (n = \operatorname{const} \neq 0,\; |x| > 1)
+$$
+Чебышевын тэгшитгэлийг интегралчил.
+
+**Бодолт.** $x = \pm\operatorname{ch} t$ ($t \in \mathbf{R}$) ($x > 1$ үед $x = \operatorname{ch} t$, $x < -1$ үед $x = -\operatorname{ch} t$) томьёогоор үл хамаарах хувьсагчийн орлуулга хийе. Тэгвэл:
+$$
+\begin{aligned}
+y' &= \frac{dy}{dx} = \frac{dy}{dt}\cdot\frac{dt}{dx} = \frac{dy}{dt}\cdot\frac{\pm 1}{\operatorname{sh} t}, \\
+y'' &= \frac{d^2 y}{dx^2} = \frac{d}{dt}\left(\frac{dy}{dt}\frac{\pm 1}{\operatorname{sh} t}\right)\frac{dt}{dx} = \left(\frac{d^2 y}{dt^2}\cdot\frac{\pm 1}{\operatorname{sh} t} + \frac{dy}{dt}\left(\frac{\mp\operatorname{ch} t}{\operatorname{sh}^2 t}\right)\right)\frac{\pm 1}{\operatorname{sh} t} = \\
+&= \frac{d^2 y}{dt^2}\cdot\frac{1}{\operatorname{sh}^2 t} - \frac{dy}{dt}\cdot\frac{\operatorname{ch} t}{\operatorname{sh}^3 t}, \quad 1 - x^2 = 1 - \operatorname{ch}^2 t = -\operatorname{sh}^2 t.
+\end{aligned}
+$$
+Эдгээр илэрхийллийг тэгшитгэлд орлуулбал:
+$$
+-\operatorname{sh}^2 t\left(\frac{d^2 y}{dt^2}\cdot\frac{1}{\operatorname{sh}^2 t} - \frac{dy}{dt}\cdot\frac{\operatorname{ch} t}{\operatorname{sh}^3 t}\right) \mp \operatorname{ch} t\cdot\frac{dy}{dt}\cdot\frac{\pm 1}{\operatorname{sh} t} + n^2 y = 0,
+$$
+$$
+\frac{d^2 y}{dt^2} - n^2 y = 0.
+$$
+Эндээс шийдүүдийн суурь системийг $y_1 = \operatorname{ch} nt$, $y_2 = \operatorname{sh} nt$ хэлбэрээр сонгон авбал
+$$
+y = C_1\operatorname{ch} nt + C_2\operatorname{sh} nt = C_1\operatorname{ch}(n\operatorname{arcch} x) + C_2\operatorname{sh}(n\operatorname{arcch} x)
+$$
+гэж олно.
+:::
+
+::: {#p2-105 .book-example}
+### Бодлого 2.105 {.unnumbered}
+
+$$
+(1 - x^2)y'' - xy' + 4y = 0, \quad y(\sqrt{2}) = 1, \quad y'(\sqrt{2}) = 0
+$$
+Кошийн бодлогын шийдийг ол.
+
+**Бодолт.** $x = \operatorname{ch} t$ ($x > 1$) орлуулгын үр дүнд
+$$
+\frac{d^2 y}{dt^2} - 4y = 0
+$$
+тэгшитгэл гарах ба түүний ерөнхий шийд нь
+$$
+\begin{aligned}
+y &= C_1\operatorname{ch} 2t + C_2\operatorname{sh} 2t = C_1\operatorname{ch}(2\operatorname{arcch} x) + C_2\operatorname{sh}(2\operatorname{arcch} x) = \\
+&= C_1\bigl[2\operatorname{ch}^2(\operatorname{arcch} x) - 1\bigr] + C_2\cdot 2\operatorname{sh}(\operatorname{arcch} x)\operatorname{ch}(\operatorname{arcch} x) = \\
+&= C_1(2x^2 - 1) + 2C_2 x\sqrt{x^2 - 1}
+\end{aligned}
+$$
+хэлбэртэй. (Энд $\operatorname{ch} 2\alpha = 2\operatorname{ch}^2\alpha - 1$, $\operatorname{sh} 2\alpha = 2\operatorname{sh}\alpha\operatorname{ch}\alpha$ хамаарлуудыг ашиглав.) Уламжлалыг нь олбол:
+$$
+\begin{aligned}
+y' &= 4xC_1 + 2C_2\sqrt{x^2 - 1} + 2C_2 x\frac{2x}{2\sqrt{x^2 - 1}} = \\
+&= 4xC_1 + 2C_2\sqrt{x^2 - 1} + 2C_2\frac{x^2}{\sqrt{x^2 - 1}}.
+\end{aligned}
+$$
+Анхны нөхцөлүүдийг тооцвол:
+$$
+\begin{cases}
+(4 - 1)C_1 + 2\sqrt{2}\,C_2 = 1, \\
+4\sqrt{2}\,C_1 + 2C_2 + 4C_2 = 0;
+\end{cases}
+\quad
+\begin{cases}
+3C_1 + 2\sqrt{2}\,C_2 = 1, \\
+4\sqrt{2}\,C_1 + 6C_2 = 0,
+\end{cases}
+$$
+[^p201-typo] эндээс $C_1 = 3$, $C_2 = -2\sqrt{2}$.
+
+Кошийн бодлогын шийд нь
+$$
+y = 3(2x^2 - 1) - 4\sqrt{2}\,x\sqrt{x^2 - 1}
+$$
+хэлбэртэй байна.
+
+[^p201-typo]: **Орчуулагчийн тайлбар.** Эх номд хоёр дахь системийн хоёрдугаар тэгшитгэлд $4\sqrt{2} + 6C_2 = 0$ гэж $C_1$ үсгийг орхиж хэвлэснийг $4\sqrt{2}\,C_1 + 6C_2 = 0$ болгон засав.
+:::
+
+::: {#p2-106 .book-example}
+### Бодлого 2.106 {.unnumbered}
+
+$$
+y'' + 2xy' + (x^2 + 6)y = 0
+$$
+тэгшитгэлийг интегралчил.
+
+**Бодолт.** Тэгшитгэлийн инвариантыг олъё:
+$$
+Q = h_2(x) - \frac{1}{4}h_1^2(x) - \frac{1}{2}h_1'(x) = x^2 + 6 - \frac{1}{4}\cdot 4x^2 - \frac{1}{2}\cdot 2 = 5.
+$$
+$y = e^{-\frac{1}{2}\int 2x\,dx} u$ орлуулгаар өгөгдсөн тэгшитгэл $u'' + 5u = 0$ тэгшитгэлд шилжинэ. Иймд
+$$
+y = e^{-\frac{x^2}{2}}\bigl(C_1\cos\sqrt{5}\,x + C_2\sin\sqrt{5}\,x\bigr).
+$$
+:::
+
+::: {#p2-107 .book-example}
+### Бодлого 2.107 {.unnumbered}
+
+$$
+y'' - \operatorname{tg}\frac{x}{2}\,y' + \frac{8 - x^2}{4x^2}y = 0 \quad (0 < x < \pi)
+$$
+тэгшитгэлийг интегралчил.
+
+**Бодолт.** Тэгшитгэлийн инвариантыг олъё:
+$$
+\begin{aligned}
+Q &= \frac{8 - x^2}{4x^2} - \frac{1}{4}\operatorname{tg}^2\frac{x}{2} + \frac{1}{2}\cdot\frac{1}{2}\frac{1}{\cos^2\frac{x}{2}} = \\
+&= \frac{2}{x^2} - \frac{1}{4} - \frac{1}{4}\left(\operatorname{tg}^2\frac{x}{2} - \frac{1}{\cos^2\frac{x}{2}}\right) = \frac{2}{x^2} - \frac{1}{4} + \frac{1}{4} = \frac{2}{x^2}.
+\end{aligned}
+$$
+$y = e^{\frac{1}{2}\int \operatorname{tg}\frac{x}{2}\,dx} u = e^{-\ln\cos\frac{x}{2}}\cdot u = \frac{1}{\cos\frac{x}{2}}u$ орлуулгаар өгөгдсөн тэгшитгэл $u'' + \frac{2}{x^2}u = 0$ Эйлерийн тэгшитгэлд шилжинэ.[^p202-typo] Шийдийг $u = x^r$ хэлбэрээр хайя. Тэгвэл $r(r - 1)x^{r-2} + 2x^{r-2} = 0$, $r^2 - r + 2 = 0$, $r_{1,2} = \frac{1}{2} \pm \frac{i\sqrt{7}}{2}$.
+
+Иймд
+$$
+\begin{aligned}
+u &= C_1\sqrt{x}\cos\left(\frac{\sqrt{7}}{2}\ln x\right) + C_2\sqrt{x}\sin\left(\frac{\sqrt{7}}{2}\ln x\right), \\
+y &= \frac{\sqrt{x}}{\cos\frac{x}{2}}\left[C_1\cos\left(\frac{\sqrt{7}}{2}\ln x\right) + C_2\sin\left(\frac{\sqrt{7}}{2}\ln x\right)\right].
+\end{aligned}
+$$
+
+[^p202-typo]: **Орчуулагчийн тайлбар.** Эх номд $y = e^{-\frac{1}{2}\int h_1(x)\,dx}u$ томьёоны $\frac{1}{2}$ үржигдэхүүнийг орхиж $y = e^{\int \operatorname{tg}\frac{x}{2}\,dx}u = e^{-2\ln\cos\frac{x}{2}}\cdot u = \frac{1}{\cos^2\frac{x}{2}}u$, эцсийн хариунд $\frac{\sqrt{x}}{\cos^2\frac{x}{2}}[\dots]$ гэж алдаатай бичсэнийг $h_1(x) = -\operatorname{tg}\frac{x}{2}$ тул $y = e^{\frac{1}{2}\int \operatorname{tg}\frac{x}{2}\,dx}u = \frac{1}{\cos\frac{x}{2}}u$ болгон зөвөөр засав.
+:::

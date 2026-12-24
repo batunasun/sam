@@ -1,0 +1,40 @@
+# Quarto temporary files
+.quarto/
+**/*.quarto_ipynb
+
+# Rendered book files
+_book/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# RStudio
+.Rproj.user/
+
+# R session files
+.Rhistory
+.RData
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# Positron / VS Code хувийн тохиргоо
+.vscode/
+.positron/
+
+# Хэрэв санамсаргүй quarto publish локал дээр ажиллуулбал үлддэг түр хавтас
+.quarto-publish-worktree-*/
+
+# Зарим үед санамсаргүй үүсэх docs/ хавтас (gh-pages горимд хэрэггүй)
+docs/
+
+/.quarto/
+
+# Зохиогчийн эрхтэй эх ном: git-д оруулахгүй
+*.pdf
+
+# Хуучин хувилбарын файлууд
+/_old/
+*.zip

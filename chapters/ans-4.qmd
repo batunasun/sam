@@ -1,0 +1,179 @@
+# 4-р бүлгийн бодлогын хариу {.unnumbered}
+
+::: {.to-ans}
+[← Бодлого руу буцах](ch4-exercises.qmd)
+:::
+
+::: {.ans}
+
+::: {#a4-1}
+**1.** $x = C_2 e^{C_1 t^2}$, $y = \dfrac{1}{2C_1 C_2}e^{-C_1 t^2}$.
+:::
+
+::: {#a4-2}
+**2.** $x = \dfrac{C_1}{C_2}t e^{-C_1 t^2}$, $y = 2C_2 e^{C_1 t^2}$.
+:::
+
+::: {#a4-3}
+**3.** $x^2 - y^2 = C_1$, $2x + (x - y)^2 = C_2$.
+:::
+
+::: {#a4-4}
+**4.** $\dfrac{x}{y} = C_1$, $xy + z^2 = C_2$.
+:::
+
+::: {#a4-5}
+**5.** $x + y = C_1$, $(x + y + z)(y - 3x - z) = C_2$.
+:::
+
+::: {#a4-6}
+**6.** $x - y + z = C_1$, $\ln|x| + \dfrac{y}{z} = C_2$.
+:::
+
+::: {#a4-7}
+**7.** Тийм; үгүй.
+:::
+
+::: {#a4-8}
+**8.** Үгүй; тийм.
+:::
+
+::: {#a4-9}
+**9.** $x = C_1 e^{2t} + C_2 e^{-2t}$, $y = C_1 e^{2t} - C_2 e^{-2t}$.
+:::
+
+::: {#a4-10}
+**10.** $x = C_1 e^{-t} + C_2 e^{3t}$, $y = 2C_1 e^{-t} - 2C_2 e^{3t}$.
+:::
+
+::: {#a4-11}
+**11.** $x = (2C_1 - C_2 + 2C_2 t)e^t$, $y = (C_1 + C_2 t)e^t$.
+:::
+
+::: {#a4-12}
+**12.** $x = e^{3t}[(2C_1 + C_2)\sin 2t + (C_1 - 2C_2)\cos 2t]$, $y = e^{3t}(C_1\cos 2t + C_2\sin 2t)$.
+:::
+
+::: {#a4-13}
+**13.** $x = C_1 e^{5t} + C_2 e^{-t}$, $y = 2C_1 e^{5t} - C_2 e^{-t}$.
+:::
+
+::: {#a4-14}
+**14.** $x = 5C_1\cos 3t + 5C_2\sin 3t$, $y = C_1(\cos 3t + 3\sin 3t) + C_2(\sin 3t - 3\cos 3t)$.
+:::
+
+::: {#a4-15}
+**15.** $x = (C_1 + C_2 t)e^{2t}$, $y = -(C_1 + C_2(1 + t))e^{2t}$.
+:::
+
+::: {#a4-16}
+**16.** $x = e^t(C_1\cos 3t + C_2\sin 3t)$, $y = e^t(C_1\sin 3t - C_2\cos 3t)$.
+:::
+
+::: {#a4-17}
+**17.** $x = (C_1 + C_2 t)e^t$, $y = (2C_1 - C_2 + 2C_2 t)e^t$.
+:::
+
+::: {#a4-18}
+**18.** $x = (C_1 + 3C_2 t)e^{2t}$, $y = (C_2 - C_1 - 3C_2 t)e^{2t}$.
+:::
+
+::: {#a4-19}
+**19.** а) $\dfrac{1}{2}\begin{pmatrix} e^2 + 1 & e^2 - 1 \\ e^2 - 1 & e^2 + 1 \end{pmatrix}$, б) $e^2\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$, в) $e\begin{pmatrix} \cos 1 & \sin 1 \\ -\sin 1 & \cos 1 \end{pmatrix}$.
+:::
+
+::: {#a4-20}
+**20.** $\begin{pmatrix} x \\ y \\ z \end{pmatrix} = C_1\begin{pmatrix} e^t \\ e^t \\ 0 \end{pmatrix} + C_2\begin{pmatrix} 0 \\ e^{2t} \\ 2e^{2t} \end{pmatrix} + C_3\begin{pmatrix} e^{-t} \\ 0 \\ -e^{-t} \end{pmatrix}$.
+:::
+
+::: {#a4-21}
+**21.** $\begin{pmatrix} x \\ y \\ z \end{pmatrix} = C_1 e^{2t}\begin{pmatrix} 1 \\ 2 \\ 1 \end{pmatrix} + C_2 e^{2t}\begin{pmatrix} t \\ 2t - 1 \\ t - 1 \end{pmatrix} + C_3 e^{2t}\begin{pmatrix} t^2 \\ -2t + 2t^2 \\ 2 - 2t + t^2 \end{pmatrix}$.
+:::
+
+::: {#a4-22}
+**22.** $\begin{pmatrix} x \\ y \\ z \end{pmatrix} = C_1 e^t\begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix} + C_2 e^t\begin{pmatrix} -1 \\ t \\ 1 - t \end{pmatrix} + C_3 e^{2t}\begin{pmatrix} 1 \\ -2 \\ 2 \end{pmatrix}$.
+:::
+
+::: {#a4-23}
+**23.** $\begin{pmatrix} x \\ y \\ z \end{pmatrix} = C_1 e^t\begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix} + C_2 e^{-2t}\begin{pmatrix} 1 \\ 0 \\ -1 \end{pmatrix} + C_3 e^{-2t}\begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix}$.
+:::
+
+::: {#a4-24}
+**24.** $x = C_1 e^{-t}\begin{pmatrix} 1 \\ 1 \end{pmatrix} + C_2 e^{-t}\begin{pmatrix} 2t \\ 2t - 1 \end{pmatrix}$.
+:::
+
+::: {#a4-25}
+**25.** $x = C_1 e^{2t}\begin{pmatrix} 2 \\ 1 \end{pmatrix} + C_2 e^{-3t}\begin{pmatrix} 1 \\ -2 \end{pmatrix}$.
+:::
+
+::: {#a4-26}
+**26.** $x = C_1 e^{at}\begin{pmatrix} \cos t \\ \sin t \end{pmatrix} + C_2 e^{at}\begin{pmatrix} \sin t \\ -\cos t \end{pmatrix}$.
+:::
+
+::: {#a4-27}
+**27.** $x = C_1 e^t\begin{pmatrix} 0 \\ 1 \\ 1 \end{pmatrix} + C_2 e^{2t}\begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix} + C_3 e^{3t}\begin{pmatrix} 1 \\ 0 \\ 1 \end{pmatrix}$.
+:::
+
+::: {#a4-28}
+**28.** $x = C_1\begin{pmatrix} 1 \\ 1 \\ 2 \end{pmatrix} + C_2\begin{pmatrix} t \\ t - 1 \\ 2t - 1 \end{pmatrix} + C_3\begin{pmatrix} t^2 \\ t^2 - 2t + 2 \\ 2t^2 - 2t \end{pmatrix}$.
+:::
+
+::: {#a4-29}
+**29.** $x = C_1 e^t\begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix} + C_2 e^t\begin{pmatrix} 2\sin 2t \\ -\cos 2t \\ -3\cos 2t \end{pmatrix} + C_3 e^t\begin{pmatrix} 2\cos 2t \\ \sin 2t \\ 3\sin 2t \end{pmatrix}$.
+:::
+
+::: {#a4-30}
+**30.** $x = C_1 e^{2t}\begin{pmatrix} 1 \\ 2 \\ 1 \end{pmatrix} + C_2 e^{2t}\begin{pmatrix} t \\ 2t - 1 \\ t - 1 \end{pmatrix} + C_3 e^{2t}\begin{pmatrix} t^2 \\ 2t^2 - 2t \\ t^2 - 2t + 2 \end{pmatrix}$.
+:::
+
+::: {#a4-31}
+**31.** $x = C_1 e^{-2t}\begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix} + C_2 e^{-t}\begin{pmatrix} \cos 2t \\ -\sin 2t \\ \cos 2t \end{pmatrix} + C_3 e^{-t}\begin{pmatrix} \sin 2t \\ \cos 2t \\ \sin 2t \end{pmatrix}$.
+:::
+
+::: {#a4-32}
+**32.** $x = C_1\begin{pmatrix} 1 \\ -1 \\ 1 \end{pmatrix} + C_2 e^t\begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix} + C_3 e^t\begin{pmatrix} 1 \\ t + 1 \\ -t \end{pmatrix}$.
+:::
+
+::: {#a4-33}
+**33.** $e^2$.
+:::
+
+::: {#a4-38}
+**38.** $e^{\int_0^t a(\tau)\,d\tau}\begin{pmatrix} 1 & t & \dfrac{t^2}{2} & \dots & \dfrac{t^{n-2}}{(n-2)!} & \dfrac{t^{n-1}}{(n-1)!} \\ 0 & 1 & t & \dots & \dfrac{t^{n-3}}{(n-3)!} & \dfrac{t^{n-2}}{(n-2)!} \\ \dots & \dots & \dots & \dots & \dots & \dots \\ 0 & 0 & 0 & \dots & 1 & t \\ 0 & 0 & 0 & \dots & 0 & 1 \end{pmatrix}$.[^ans-ch4-38]
+:::
+
+::: {#a4-40}
+**40.** $\dfrac{dx}{dt} = x\cos^2 t - (1 - \cos t\sin t)y$, $\dfrac{dy}{dt} = (1 + \sin t\cos t)x + y \cdot \sin^2 t$.
+:::
+
+::: {#a4-42}
+**42.** $x = C_1\cos t + C_2\sin t + \dfrac{t}{2}\cos t + 1$, $y = -C_1\sin t + C_2\cos t - \dfrac{t}{2}\sin t - \dfrac{1}{2}\cos t$.
+:::
+
+::: {#a4-43}
+**43.** $x = e^{-4t}(C_1 + C_2 t) + \dfrac{4}{25}e^t - \dfrac{1}{36}e^{2t}$, $y = -e^{-4t}(C_1 + C_2 + C_2 t) + \dfrac{1}{25}e^t + \dfrac{7}{36}e^{2t}$.
+:::
+
+::: {#a4-44}
+**44.** $x = C_1 e^t + C_2 e^{-t} + \sin t$, $y = -C_1 e^t + C_2 e^{-t}$.
+:::
+
+::: {#a4-45}
+**45.** $x = C_1 e^t + C_2 e^{3t} + e^t(2\cos t - \sin t)$, $y = C_1 e^t - C_2 e^{3t} + e^t(3\cos t + \sin t)$.
+:::
+
+::: {#a4-46}
+**46.** $x = C_1(\cos 2t - \sin 2t) + C_2(\cos 2t + \sin 2t)$, $y = C_1\cos 2t + C_2\sin 2t + e^{-2t}$.
+:::
+
+::: {#a4-47}
+**47.** $x = C_1 e^t + C_2\sin t + C_3\cos t$, $y = -C_1 e^t + C_2\cos t - C_3\sin t + t$, $z = C_2\sin t + C_3\cos t + 1$.
+:::
+
+::: {#a4-48}
+**48.** $x = \int\limits_{-\infty}^t e^{A(t - \tau)}f(\tau)\,d\tau$.
+:::
+
+:::
+
+[^ans-ch4-38]: **Орчуулагчийн тайлбар.** Эх номд матрицын сүүлийн хоёр мөрийг $(0, 0, 0, \dots, 1)$ болон $(0, 0, 0, \dots, 0)$ гэж буруу хэвлэснийг зөв хэлбэрт оруулан засав.

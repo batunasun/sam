@@ -1,0 +1,537 @@
+# § 6. Бүтэн дифференциалт тэгшитгэл {.unnumbered}
+
+Хэрэв
+[$$
+M(x, y)\,dx + N(x, y)\,dy = 0 \tag{1}
+$$]{#e6-1}
+тэгшитгэлийн зүүн тал нь ямар нэг $U(x, y)$ функцийн бүтэн дифференциал болж байвал, өөрөөр хэлбэл
+$$
+dU(x, y) \equiv \frac{\partial U}{\partial x}\,dx + \frac{\partial U}{\partial y}\,dy = M(x, y)\,dx + N(x, y)\,dy
+$$
+байвал уг тэгшитгэлийг *бүтэн дифференциалт тэгшитгэл* гэж нэрлэдэг.
+
+[(1)](#e6-1) тэгшитгэл бүтэн дифференциалт тэгшитгэл байхын зайлшгүй бөгөөд хүрэлцээтэй нөхцөл нь
+[$$
+\frac{\partial M(x, y)}{\partial y} = \frac{\partial N(x, y)}{\partial x} \tag{2}
+$$]{#e6-2}
+байх явдал юм.
+
+Хэрэв [(1)](#e6-1) тэгшитгэлийн зүүн тал нь бүтэн дифференциал нь болж байх $U(x, y)$ функц мэдэгдэж байвал энэ тэгшитгэлийн бүх шийд $U(x, y) = C$ нөхцөлийг хангах бөгөөд энд $C$ — дурын тогтмол.
+
+$U(x, y)$ функцийг олохын тулд
+[$$
+\frac{\partial U}{\partial x} = M(x, y), \quad \frac{\partial U}{\partial y} = N(x, y) \tag{3}
+$$]{#e6-3}
+тэнцэтгэлүүдийг ашиглая.
+
+Эдгээр тэнцэтгэлийн эхнийхийг $x$-ээр интегралчилбал $U(x, y)$ функцийг дурын дифференциалчлагдах функцийн нарийвчлалтайгаар тодорхойлно:
+[$$
+U(x, y) = \int M(x, y)\,dx = \Phi(x, y) + \varphi(y), \tag{4}
+$$]{#e6-4}
+энд $\varphi(y)$ — дурын дифференциалчлагдах функц; $\Phi(x, y)$ — $M(x, y)$ функцийн эх функц (*первообразная*). [(4)](#e6-4)-ийг $y$-ээр дифференциалчилж, [(3)](#e6-3)-ын хоёр дахь тэнцэтгэлийг тооцвол $\varphi(y)$ функцийг тодорхойлох тэгшитгэл гарна:
+$$
+\frac{\partial \Phi(x, y)}{\partial y} + \frac{d\varphi}{dy} = N(x, y).
+$$
+
+[$$
+M(x, y)\,dx + N(x, y)\,dy = 0 \tag{5}
+$$]{#e6-5}
+тэгшитгэлийг үржүүлсний дараа бүтэн дифференциалт тэгшитгэлд шилжүүлдэг $m(x, y)$ функцийг [(5)](#e6-5) тэгшитгэлийн *интегралчлах үржигдэхүүн* гэж нэрлэдэг.
+
+Хэрэв $m(x, y)$ нь [(5)](#e6-5) тэгшитгэлийн интегралчлах үржигдэхүүн бол $m(x, y)M(x, y)\,dx + m(x, y)N(x, y)\,dy = 0$ тэгшитгэл нь бүтэн дифференциалт тэгшитгэл болно:
+$$
+\frac{\partial}{\partial y}\bigl(m(x, y)M(x, y)\bigr) = \frac{\partial}{\partial x}\bigl(m(x, y)N(x, y)\bigr),
+$$
+өөрөөр хэлбэл интегралчлах үржигдэхүүн нь
+[$$
+m(x, y)\left(\frac{\partial M}{\partial y} - \frac{\partial N}{\partial x}\right) = N\frac{\partial m}{\partial x} - M\frac{\partial m}{\partial y} \tag{6}
+$$]{#e6-6}
+тэгшитгэлийн шийд болно.
+
+Зарим тухайн тохиолдолд [(6)](#e6-6) тэгшитгэл хялбарчлагдаж, [(5)](#e6-5) тэгшитгэлийн интегралчлах үржигдэхүүнийг олоход хялбар байдаг. Ийм хэд хэдэн тохиолдлыг авч үзье.
+
+1. Хэрэв [(5)](#e6-5) тэгшитгэл нь зөвхөн $x$-ээс хамаарах интегралчлах үржигдэхүүнтэй, өөрөөр хэлбэл $m(x, y) = m(x)$ бол [(6)](#e6-6)-аас
+$$
+\frac{1}{m}\frac{dm}{dx} = \frac{\dfrac{\partial M}{\partial y} - \dfrac{\partial N}{\partial x}}{N}
+$$
+гарна.
+
+2. Хэрэв [(5)](#e6-5) тэгшитгэл нь дан $y$ хувьсагчийн функц хэлбэрийн интегралчлах үржигдэхүүнтэй, өөрөөр хэлбэл $m(x, y) = m(y)$ бол
+$$
+\frac{1}{m}\frac{dm}{dy} = \frac{\dfrac{\partial M}{\partial y} - \dfrac{\partial N}{\partial x}}{-M}
+$$
+болно.
+
+3. Хэрэв [(5)](#e6-5) тэгшитгэл нь $m(x, y) = m(\omega(x, y))$ (энд $\omega(x, y)$ — мэдэгдэж буй функц) хэлбэрийн интегралчлах үржигдэхүүнтэй бол
+[$$
+\frac{1}{m}\frac{dm}{d\omega} = \frac{\dfrac{\partial M}{\partial y} - \dfrac{\partial N}{\partial x}}{N\dfrac{\partial \omega}{\partial x} - M\dfrac{\partial \omega}{\partial y}}. \tag{7}
+$$]{#e6-7}
+
+$m_0(x, y)$ нь [(5)](#e6-5) тэгшитгэлийн интегралчлах үржигдэхүүн, харин $U_0(x, y)$ нь түүнд харгалзах уг тэгшитгэлийн интеграл байг. Тэгвэл [(5)](#e6-5) тэгшитгэлийн бүх интегралчлах үржигдэхүүнүүд $m(x, y) = m_0(x, y)\varphi(U_0(x, y))$ томьёогоор илэрхийлэгдэх ба энд $\varphi(z)$ — дурын тасралтгүй дифференциалчлагдах функц.
+
+Энэ батламжийг ашиглан интегралчлах үржигдэхүүнийг заримдаа дараах байдлаар олж болдог. [(5)](#e6-5) тэгшитгэлийг
+$$
+M_1(x, y)\,dx + N_1(x, y)\,dy + M_2(x, y)\,dx + N_2(x, y)\,dy = 0
+$$
+хэлбэрт бичээд, харгалзан $M_1(x, y)\,dx + N_1(x, y)\,dy = 0$ ба $M_2(x, y)\,dx + N_2(x, y)\,dy = 0$ тэгшитгэлүүдийн $m_1(x, y)$, $m_2(x, y)$ интегралчлах үржигдэхүүнүүд болон $U_1(x, y)$, $U_2(x, y)$ интегралуудыг олж чадсан гэж үзье. Тэгвэл эдгээр тэгшитгэлийн эхнийхийн бүх интегралчлах үржигдэхүүнүүд $m(x, y) = m_1(x, y)\varphi_1(U_1(x, y))$ хэлбэрт, хоёр дахийнх нь $m(x, y) = m_2(x, y)\varphi_2(U_2(x, y))$ хэлбэрт бичигдэх бөгөөд энд $\varphi_1(z)$ ба $\varphi_2(z)$ — дурын дифференциалчлагдах функцүүд. Хэрэв $m_1(x, y)\varphi_1^*(U_1(x, y)) = m_2(x, y)\varphi_2^*(U_2(x, y))$ байх $\varphi_1^*(z)$ ба $\varphi_2^*(z)$ функцүүдийг[^typo-phi1] сонгон олж чадвал $m(x, y) = m_1(x, y)\varphi_1^*(U_1(x, y))$ нь [(5)](#e6-5) тэгшитгэлийн интегралчлах үржигдэхүүн болно.
+
+[^typo-phi1]: **Орчуулагчийн тайлбар.** Эх номд «$\varphi_2^*(z)$ и $\varphi_2^*(z)$» гэж хэвлэгдсэнийг «$\varphi_1^*(z)$ ба $\varphi_2^*(z)$» болгон засав.
+
+## Бодолттой бодлогууд {.unnumbered}
+
+::: {#p1-88 .book-example}
+### Бодлого 1.88 {.unnumbered}
+
+$$
+(2xy + 3y^2)\,dx + (x^2 + 6xy - 3y^2)\,dy = 0
+$$
+тэгшитгэлийг бод.
+
+**Бодолт.** Энэ тохиолдолд
+$$
+\begin{aligned}
+M(x, y) &= 2xy + 3y^2, & N(x, y) &= x^2 + 6xy - 3y^2; \\
+\frac{\partial M}{\partial y} &= 2x + 6y, & \frac{\partial N}{\partial x} &= 2x + 6y.
+\end{aligned}
+$$
+Ийнхүү $\dfrac{\partial M}{\partial y} = \dfrac{\partial N}{\partial x}$, өөрөөр хэлбэл өгөгдсөн тэгшитгэлийн зүүн тал нь үнэхээр ямар нэг $U(x, y)$ функцийн бүтэн дифференциал болж байна.
+
+Хайгдаж буй $U(x, y)$ функцийн хувьд
+$$
+\frac{\partial U}{\partial x} = 2xy + 3y^2, \quad \frac{\partial U}{\partial y} = x^2 + 6xy - 3y^2.
+$$
+Эхний тэгшитгэлээс
+$$
+U(x, y) = x^2 y + 3xy^2 + \varphi(y)
+$$
+гэж олно. $\varphi(y)$ функцийг тодорхойлохын тулд сүүлийн тэнцэтгэлийг $y$-ээр дифференциалчилбал
+$$
+\frac{\partial U}{\partial y} = x^2 + 6xy + \frac{d\varphi}{dy} = x^2 + 6xy - 3y^2,
+$$
+өөрөөр хэлбэл $\dfrac{d\varphi}{dy} = -3y^2$. Эндээс $\varphi(y) = -y^3 + C_1$. Иймд $U(x, y) = x^2 y + 3xy^2 - y^3 + C_1$. Тэгшитгэлийн шийдүүд $x^2 y + 3xy^2 - y^3 = C$ хэлбэрээр бичигдэнэ.
+:::
+
+::: {#p1-89 .book-example}
+### Бодлого 1.89 {.unnumbered}
+
+$$
+(3y^2 + 2xy + 2x)\,dx + (6xy + x^2 + 3)\,dy = 0
+$$
+тэгшитгэлийг бод.
+
+**Бодолт.**
+$$
+\frac{\partial}{\partial y}(3y^2 + 2xy + 2x) = 6y + 2x = \frac{\partial}{\partial x}(6xy + x^2 + 3)
+$$
+тул энэ нь бүтэн дифференциалт тэгшитгэл юм.
+
+$U(x, y)$ функцийг
+[$$
+\frac{\partial U}{\partial x} = 3y^2 + 2xy + 2x, \quad \frac{\partial U}{\partial y} = 6xy + x^2 + 3 \tag{8}
+$$]{#e6-8}
+тэгшитгэлүүдээс[^typo-89] олъё.
+
+[^typo-89]: **Орчуулагчийн тайлбар.** Эх номд [(8)](#e6-8) тэгшитгэлд жижиг $u$ үсгээр хэвлэгдсэнийг $U$ болгон жигдрүүлэв.
+
+Жишээ нь, эдгээр тэгшитгэлийн хоёр дахийг $y$-ээр интегралчилбал ($x$-ийг тогтмол гэж үзэн)
+$$
+U(x, y) = \int (6xy + x^2 + 3)\,dy = 3xy^2 + x^2 y + 3y + \varphi(x),
+$$
+энд $\varphi(x)$ — дурын дифференциалчлагдах функц. [(8)](#e6-8)-ын эхний тэгшитгэл ёсоор
+$$
+\frac{\partial}{\partial x}\bigl(3xy^2 + x^2 y + 3y + \varphi(x)\bigr) = 3y^2 + 2xy + 2x.
+$$
+Иймээс
+$$
+\begin{gathered}
+3y^2 + 2xy + \frac{d\varphi}{dx} = 3y^2 + 2xy + 2x, \quad \frac{d\varphi}{dx} = 2x, \\
+\varphi(x) = x^2 + \text{const}, \quad U(x, y) = 3xy^2 + yx^2 + 3y + x^2, \\
+3xy^2 + x^2 y + 3y + x^2 = C.
+\end{gathered}
+$$
+:::
+
+::: {#p1-90 .book-example}
+### Бодлого 1.90 {.unnumbered}
+
+$$
+2x\bigl(1 + \sqrt{x^2 - y}\bigr)\,dx - \sqrt{x^2 - y}\,dy = 0
+$$
+тэгшитгэлийг бод.
+
+**Бодолт.**
+$$
+\begin{aligned}
+\frac{\partial}{\partial y}\bigl(2x(1 + \sqrt{x^2 - y})\bigr) &= -\frac{x}{\sqrt{x^2 - y}}, \\
+\frac{\partial}{\partial x}\bigl(-\sqrt{x^2 - y}\bigr) &= -\frac{x}{\sqrt{x^2 - y}}
+\end{aligned}
+$$
+тул өгөгдсөн тэгшитгэл нь бүтэн дифференциалт тэгшитгэл болно. Бүтэн дифференциал нь өгөгдсөн тэгшитгэлийн зүүн талтай тэнцэх $U(x, y)$ функцийг олъё:
+[$$
+\frac{\partial U}{\partial x} = 2x\bigl(1 + \sqrt{x^2 - y}\bigr), \quad \frac{\partial U}{\partial y} = -\sqrt{x^2 - y}. \tag{9}
+$$]{#e6-9}
+Эдгээр тэгшитгэлийн эхнийхийг $y$-ийг тогтмол гэж үзэн $x$-ээр интегралчилъя:
+$$
+U(x, y) = \int \bigl(2x + 2x\sqrt{x^2 - y}\bigr)\,dx = x^2 + \frac{2}{3}(x^2 - y)^{3/2} + \varphi(y).
+$$
+$U(x, y)$-ийн энэ илэрхийллийг [(9)](#e6-9) тэгшитгэлүүдийн хоёр дахид орлуулбал
+$$
+\begin{gathered}
+\frac{\partial}{\partial y}\left(x^2 + \frac{2}{3}(x^2 - y)^{3/2} + \varphi(y)\right) = -\sqrt{x^2 - y}, \\
+-\sqrt{x^2 - y} + \frac{d\varphi}{dy} = -\sqrt{x^2 - y}, \quad \varphi(y) = \text{const}
+\end{gathered}
+$$
+гэж олно. Иймээс $U(x, y) = x^2 + \dfrac{2}{3}(x^2 - y)^{3/2}$ бөгөөд эхний тэгшитгэлийн шийдүүд
+$$
+x^2 + \frac{2}{3}(x^2 - y)^{3/2} = C \quad \text{буюу} \quad y = x^2 - \left[\frac{3}{2}(C - x^2)\right]^{2/3}
+$$
+хэлбэртэй байна.
+:::
+
+::: {#p1-91 .book-example}
+### Бодлого 1.91 {.unnumbered}
+
+$$
+\left[\frac{1}{x} - \frac{y^2}{(x - y)^2}\right]dx + \left[\frac{x^2}{(x - y)^2} - \frac{1}{y}\right]dy = 0
+$$
+тэгшитгэлийг бод.
+
+**Бодолт.** Энэ тохиолдолд $\dfrac{\partial M}{\partial y} = \dfrac{\partial N}{\partial x} = -\dfrac{2xy}{(x - y)^3}$, өөрөөр хэлбэл тэгшитгэлийн зүүн тал нь ямар нэг $U(x, y)$ функцийн бүтэн дифференциал болно.
+
+Үл мэдэгдэх $U(x, y)$ функцийг
+$$
+\frac{\partial U}{\partial x} = \frac{1}{x} - \frac{y^2}{(x - y)^2}
+$$
+харьцаанаас олъё. Эндээс
+$$
+U(x, y) = \int \left[\frac{1}{x} - \frac{y^2}{(x - y)^2}\right]dx + \varphi(y) = \ln x + \frac{y^2}{x - y} + \varphi(y).
+$$
+$U(x, y)$ функцийн $y$-ээр авсан тухайн уламжлалыг олъё:
+$$
+\begin{gathered}
+\frac{\partial U}{\partial y} = \frac{2xy - y^2}{(x - y)^2} + \frac{d\varphi}{dy}, \quad \frac{\partial U}{\partial y} = \frac{x^2}{(x - y)^2} - \frac{1}{y}; \\
+\frac{2xy - y^2}{(x - y)^2} + \frac{d\varphi(y)}{dy} = \frac{x^2}{(x - y)^2} - \frac{1}{y}, \\
+\frac{d\varphi}{dy} = 1 - \frac{1}{y}, \quad \varphi(y) = y - \ln y + C_1.
+\end{gathered}
+$$
+$U(x, y)$ функц нь
+$$
+U(x, y) = \ln x + \frac{y^2}{x - y} + y - \ln y + C_1
+$$
+хэлбэртэй. Эхний тэгшитгэлийн бүх шийд
+$$
+\ln\frac{x}{y} + \frac{xy}{x - y} = C
+$$
+томьёогоор илэрхийлэгдэнэ.
+
+Хайгдаж буй $U(x, y)$ функцийг
+$$
+\frac{\partial U}{\partial y} = \frac{x^2}{(x - y)^2} - \frac{1}{y}
+$$
+харьцааг ашиглан өөрөөр олж болно. Тэгвэл
+$$
+U(x, y) = \int \left[\frac{x^2}{(x - y)^2} - \frac{1}{y}\right]dy + \psi(x) = \frac{x^2}{x - y} - \ln y + \psi(x).
+$$
+Эндээс
+$$
+\frac{\partial U}{\partial x} = \frac{x^2 - 2xy}{(x - y)^2} + \frac{d\psi}{dx}.
+$$
+Ийнхүү
+$$
+\frac{x^2 - 2xy}{(x - y)^2} + \frac{d\psi}{dx} = \frac{1}{x} - \frac{y^2}{(x - y)^2}, \quad \frac{d\psi}{dx} = \frac{1}{x} - 1,
+$$
+(энд баруун талд $\dfrac{\partial U}{\partial x}$ авсан болно[^typo-91]), $\psi(x) = \ln x - x$. Иймд $U(x, y) = \dfrac{x^2}{x - y} - \ln y + \ln x - x$. Эхний тэгшитгэлийн шийдүүд
+$$
+\frac{xy}{x - y} + \ln\frac{x}{y} = C
+$$
+харьцаагаар тодорхойлогдоно.
+
+[^typo-91]: **Орчуулагчийн тайлбар.** Эх номд баруун талд андуурч $\dfrac{x^2}{(x - y)^2} - \dfrac{1}{y}$ гэж хэвлэгдсэнийг $\dfrac{1}{x} - \dfrac{y^2}{(x - y)^2}$ болгон засав.
+:::
+
+::: {#p1-92 .book-example}
+### Бодлого 1.92 {.unnumbered}
+
+$$
+(y^2 + x^2 + a)y\frac{dy}{dx} + (y^2 + x^2 - a)x = 0
+$$
+тэгшитгэлийг бод.
+
+**Бодолт.** Тэгшитгэлийг
+$$
+(y^2 + x^2 - a)x\,dx + (y^2 + x^2 + a)y\,dy = 0
+$$
+хэлбэрт бичье. Энэ нь бүтэн дифференциалт тэгшитгэл болохыг амархан анзаарч болно:
+$$
+\frac{\partial}{\partial y}\bigl(x(y^2 + x^2 - a)\bigr) = 2xy = \frac{\partial}{\partial x}\bigl(y(y^2 + x^2 + a)\bigr).
+$$
+Түүний шийдийг олъё:
+$$
+\begin{gathered}
+(x^2 + y^2)(x\,dx + y\,dy) - a(x\,dx - y\,dy) = 0, \\
+(x^2 + y^2)\,d(x^2 + y^2) - a\,d(x^2 - y^2) = 0, \\
+(x^2 + y^2)^2 - 2a(x^2 - y^2) = C.
+\end{gathered}
+$$
+Энэ нь Кассинийн зуувангуудын бүл юм. Тэдгээрийн туйлын координатын систем дэх тэгшитгэл нь $\rho^4 = 2a\rho^2\cos 2\varphi + C$.
+:::
+
+::: {#p1-93 .book-example}
+### Бодлого 1.93 {.unnumbered}
+
+$$
+(x\operatorname{ch} y + \operatorname{sh} x)\frac{dy}{dx} + y\operatorname{ch} x + \operatorname{sh} y = 0
+$$
+тэгшитгэлийг бод.
+
+**Бодолт.** Өгөгдсөн тэгшитгэлийг
+$$
+(y\operatorname{ch} x + \operatorname{sh} y)\,dx + (x\operatorname{ch} y + \operatorname{sh} x)\,dy = 0
+$$
+хэлбэрт дахин бичье.
+$$
+\frac{\partial}{\partial y}(y\operatorname{ch} x + \operatorname{sh} y) = \operatorname{ch} x + \operatorname{ch} y, \quad \frac{\partial}{\partial x}(x\operatorname{ch} y + \operatorname{sh} x) = \operatorname{ch} y + \operatorname{ch} x
+$$
+тул энэ нь бүтэн дифференциалт тэгшитгэл бөгөөд
+$$
+\frac{\partial U}{\partial x} = y\operatorname{ch} x + \operatorname{sh} y, \quad \frac{\partial U}{\partial y} = x\operatorname{ch} y + \operatorname{sh} x.
+$$
+Эндээс
+$$
+\begin{gathered}
+U(x, y) = \int (y\operatorname{ch} x + \operatorname{sh} y)\,dx = y\operatorname{sh} x + x\operatorname{sh} y + \varphi(y), \\
+\frac{\partial}{\partial y}\bigl(y\operatorname{sh} x + x\operatorname{sh} y + \varphi(y)\bigr) = x\operatorname{ch} y + \operatorname{sh} x + \frac{d\varphi}{dy}, \\
+\operatorname{sh} x + x\operatorname{ch} y + \frac{d\varphi}{dy} = x\operatorname{ch} y + \operatorname{sh} x, \quad \frac{d\varphi}{dy} = 0, \\
+\varphi(y) = \text{const}.
+\end{gathered}
+$$
+(Хоёр дахь мөрөнд «$+$» тэмдгийг сэргээв[^typo-93].) Иймээс $U(x, y) \equiv y\operatorname{sh} x + x\operatorname{sh} y = C$.
+
+[^typo-93]: **Орчуулагчийн тайлбар.** Эх номд $x\operatorname{ch} y + \operatorname{sh} x\,\frac{d\varphi}{dy}$ гэж «$+$» тэмдэг орхигдож хэвлэгдсэнийг $x\operatorname{ch} y + \operatorname{sh} x + \frac{d\varphi}{dy}$ болгон засав.
+:::
+
+::: {#p1-94 .book-example}
+### Бодлого 1.94 {.unnumbered}
+
+Толь өгөгдсөн цэгээс гарсан бүх цацрагийг өгөгдсөн чиглэлтэй параллель байхаар ойлгоно. Толины хэлбэрийг тодорхойл.
+
+**Бодолт.** Гэрлийн цэгэн үүсгүүрийг координатын эх болгон авч, $Ox$ тэнхлэгийг өгөгдсөн чиглэлтэй параллель чиглүүлье ([Зураг 22](#f22)). $M(x; y)$ нь толины дурын цэг байг. $Ox$ тэнхлэг ба $M(x; y)$ цэгийг дайрсан $xOy$ хавтгайгаар толийг огтолсон огтлолыг авч үзэн, уг огтлолд $M(x; y)$ цэгт $(MN)$ шүргэгчийг татъя.
+
+::: {#f22 .book-figure}
+![](../images/fig-22.png){width=430 .wide fig-alt="Координатын эх O-д гэрлийн цэгэн үүсгүүр байрлах ба x хэвтээ тэнхлэг баруун тийш, y босоо тэнхлэг дээш чиглэсэн. Толины xOy хавтгайн огтлол нь нэгдүгээр мөчид доош хотойсон муруйгаар (параболын салбар) дүрслэгдэнэ. Муруйн M(x; y) цэгээс Ox тэнхлэг рүү MM' перпендикуляр (тасархай шугам) буулгасан. OM туссан цацраг Ox тэнхлэгийн эерэг чиглэлтэй α өнцөг үүсгэх ба M цэгээс Ox тэнхлэгтэй параллель баруун тийш чиглэсэн ойсон цацраг сумтайгаар гарсан байна. M цэгт татсан (MN) шүргэгч шулуун Ox тэнхлэгийн сөрөг хагасыг N цэгт огтлох ба эерэг чиглэлтэй φ өнцөг үүсгэнэ. Мөн M цэг дээрх нормалийг татаж, тусах ба ойх өнцгүүд тэнцүү болохыг хос нумаар тэмдэглэсэн."}
+
+**Зураг 22.** Толины огтлол ба гэрлийн цацрагийн ойлт.
+:::
+
+Цацрагийн ойлтын хуулиас (тусах өнцөг нь ойх өнцөгтэй тэнцүү) $NOM$ гурвалжин адил хажуут болох нь мөрдөнө: $|NO| = |OM|$. Иймд
+$$
+\operatorname{tg}\varphi = \frac{|MM'|}{|NO| + |OM'|} = \frac{|MM'|}{\sqrt{|OM'|^2 + |MM'|^2} + |OM'|}.
+$$
+$\operatorname{tg}\varphi = \dfrac{dy}{dx}$, $|MM'| = y$, $|OM'| = x$ болохыг харгалзан үзвэл толины $xOy$ хавтгайгаарх огтлолын хэлбэрийг дүрслэх дифференциал тэгшитгэл гарна:
+$$
+\frac{dy}{dx} = \frac{y}{x + \sqrt{x^2 + y^2}}.
+$$
+Энэ нь нэгэн төрлийн тэгшитгэл бөгөөд түүнийг $y = zx$ орлуулгаар бодож болно.
+
+Гэвч дараах байдлаар бодох нь илүү хялбар. Иррациональ байдлаас чөлөөлбөл:
+$$
+dy = \frac{y\bigl(x - \sqrt{x^2 + y^2}\bigr)}{x^2 - (x^2 + y^2)}\,dx, \quad x\,dx + y\,dy = \sqrt{x^2 + y^2}\,dx.
+$$
+Тэгшитгэл нь $m(x, y) = \dfrac{1}{\sqrt{x^2 + y^2}}$ интегралчлах үржигдэхүүнтэй; тиймээс
+$$
+\begin{gathered}
+\frac{x\,dx + y\,dy}{\sqrt{x^2 + y^2}} - dx = 0, \quad \frac{d(x^2 + y^2)}{2\sqrt{x^2 + y^2}} - dx = 0, \quad \sqrt{x^2 + y^2} = x + C, \\
+y^2 = 2Cx + C^2.
+\end{gathered}
+$$
+Ийнхүү толины огтлол нь парабол, харин толины гадаргуу нь эргэлтийн параболоид байна.
+:::
+
+::: {#p1-95 .book-example}
+### Бодлого 1.95 {.unnumbered}
+
+Дан $x$ эсвэл $y$ хувьсагчийн функц хэлбэрийн интегралчлах үржигдэхүүнтэй болох нь мэдэгдэж байгаа бол
+$$
+x\frac{dy}{dx} = (3x^2\cos y - \sin y)\cos y
+$$
+тэгшитгэлийг бод.
+
+**Бодолт.** Өгөгдсөн тэгшитгэлийг
+[$$
+(3x^2\cos y - \sin y)\cos y\,dx - x\,dy = 0 \tag{10}
+$$]{#e6-10}
+хэлбэрт бичээд,
+$$
+\begin{aligned}
+\frac{\partial M}{\partial y} - \frac{\partial N}{\partial x} &= -3x^2 2\cos y\sin y - \cos 2y + 1 = \\
+&= -2(3x^2\cos y - \sin y)\sin y
+\end{aligned}
+$$
+илэрхийллийн утгыг тооцоолъё.
+
+Гаргаж авсан илэрхийллийг $-M(x, y) = -(3x^2\cos y - \sin y)\cos y$-д хуваавал ноогдвор нь зөвхөн $y$-ээс хамаарах функц болно; иймээс интегралчлах үржигдэхүүн нь $y$-ээс хамаарах функц байна. Түүнийг дараах тэгшитгэлээс олъё:
+$$
+\begin{gathered}
+\frac{1}{m(y)}\frac{dm}{dy} = \frac{\dfrac{\partial M}{\partial y} - \dfrac{\partial N}{\partial x}}{-M} = 2\operatorname{tg} y; \quad \frac{dm}{m} = 2\operatorname{tg} y\,dy, \\
+\int \frac{dm}{m} = 2\int \operatorname{tg} y\,dy, \quad \ln|m| = -2\ln|\cos y| + \ln C.
+\end{gathered}
+$$
+Интегралчлах үржигдэхүүнээр $m(y) = \dfrac{1}{\cos^2 y}$-г сонгон авъя. [(10)](#e6-10) тэгшитгэлийн хоёр талыг $\dfrac{1}{\cos^2 y}$-ээр үржүүлбэл бүтэн дифференциалт тэгшитгэл гарна:
+$$
+(3x^2 - \operatorname{tg} y)\,dx - \frac{x}{\cos^2 y}\,dy = 0.
+$$
+Түүнийг бодвол:
+$$
+\begin{gathered}
+\frac{\partial U}{\partial x} = 3x^2 - \operatorname{tg} y, \quad \frac{\partial U}{\partial y} = -\frac{x}{\cos^2 y}, \\
+U(x, y) = \int (3x^2 - \operatorname{tg} y)\,dx = x^3 - x\operatorname{tg} y + \varphi(y), \\
+\frac{\partial}{\partial y}\bigl(x^3 - x\operatorname{tg} y + \varphi(y)\bigr) = -\frac{x}{\cos^2 y}, \quad -\frac{x}{\cos^2 y} + \varphi'(y) = -\frac{x}{\cos^2 y}, \quad \varphi'(y) = 0, \\
+\varphi(y) = \text{const}.
+\end{gathered}
+$$
+Иймээс $U(x, y) = x^3 - x\operatorname{tg} y$, $x^3 - x\operatorname{tg} y = C$. $\cos^2 y$-д хуваах үед эхний тэгшитгэлийн $y = \dfrac{\pi}{2} + k\pi$, $k \in \mathbf{Z}$ шийдүүд гээгдсэнийг тэмдэглэе.
+:::
+
+::: {#p1-96 .book-example}
+### Бодлого 1.96 {.unnumbered}
+
+$$
+\left(1 - \frac{x}{y}\right)dx + \left(2xy + \frac{x}{y} + \frac{x^2}{y^2}\right)dy = 0
+$$
+тэгшитгэлийг бод.
+
+**Бодолт.** Өгөгдсөн тэгшитгэл нэг хувьсагчийн функц хэлбэрийн интегралчлах үржигдэхүүнтэй эсэхийг тодруулъя. Тооцоолбол:
+$$
+\frac{\partial M}{\partial y} - \frac{\partial N}{\partial x} = \frac{x}{y^2} - 2y - \frac{1}{y} - \frac{2x}{y^2} = -\left(2y + \frac{1}{y} + \frac{x}{y^2}\right).
+$$
+Тиймээс $\dfrac{\frac{\partial M}{\partial y} - \frac{\partial N}{\partial x}}{N}$ нь зөвхөн $x$-ээс хамаарах функц болно; иймд интегралчлах үржигдэхүүнийг $\dfrac{1}{m}\cdot\dfrac{dm}{dx} = -\dfrac{1}{x}$, $\dfrac{dm}{m} + \dfrac{dx}{x} = 0$ тэгшитгэлээс олно, өөрөөр хэлбэл $m = \dfrac{1}{x}$.
+
+Эхний тэгшитгэлийг $\dfrac{1}{x}$-ээр үржүүлбэл бүтэн дифференциалт тэгшитгэл гарна:
+$$
+\left(\frac{1}{x} - \frac{1}{y}\right)dx + \left(2y + \frac{1}{y} + \frac{x}{y^2}\right)dy = 0.
+$$
+Түүнийг
+$$
+\begin{gathered}
+\frac{dx}{x} + \left(\frac{1}{y} + 2y\right)dy - \frac{y\,dx - x\,dy}{y^2} = 0, \\
+d\left(\ln|x| + \ln|y| + y^2 - \frac{x}{y}\right) = 0
+\end{gathered}
+$$
+хэлбэрт бичвэл[^typo-96]
+$$
+\ln|x| + \ln|y| + y^2 - \frac{x}{y} = C
+$$
+гэж олно.
+
+[^typo-96]: **Орчуулагчийн тайлбар.** Эх номд $-\dfrac{x\,dy - y\,dx}{y^2}$ гэж тэмдгийн алдаатай хэвлэгдсэнийг $-\dfrac{y\,dx - x\,dy}{y^2}$ болгон засав (энэ нь $d\!\left(-\dfrac{x}{y}\right)$-тэй тэнцэнэ).
+:::
+
+::: {#p1-97 .book-example}
+### Бодлого 1.97 {.unnumbered}
+
+$$
+(x^2 - \sin^2 y)\,dx + x\sin 2y\,dy = 0
+$$
+тэгшитгэлийг бод.
+
+**Бодолт.** Энд $M(x, y) = x^2 - \sin^2 y$, $N(x, y) = x\sin 2y$. Тэгвэл
+$$
+\frac{\dfrac{\partial M}{\partial y} - \dfrac{\partial N}{\partial x}}{N} = \frac{-2\sin y\cos y - \sin 2y}{x\sin 2y} = -\frac{2}{x}.
+$$
+Иймээс
+$$
+\frac{1}{m}\frac{dm}{dx} = -\frac{2}{x}, \quad \ln m + 2\ln x = C, \quad m(x, y) = \frac{1}{x^2}.
+$$
+$$
+\left(1 - \frac{\sin^2 y}{x^2}\right)dx + \frac{\sin 2y}{x}\,dy = 0
+$$
+тэгшитгэл нь бүтэн дифференциалт тэгшитгэл юм. Түүнийг
+$$
+dx + \frac{x\sin 2y\,dy - \sin^2 y\,dx}{x^2} = 0
+$$
+хэлбэрт бичье. Тэгвэл
+$$
+d\left(x + \frac{\sin^2 y}{x}\right) = 0, \quad x + \frac{\sin^2 y}{x} = C, \quad x^2 + \sin^2 y = Cx.
+$$
+:::
+
+::: {#p1-98 .book-example}
+### Бодлого 1.98 {.unnumbered}
+
+$x^2 + y^2$-ын функц хэлбэрийн интегралчлах үржигдэхүүнтэй болох нь мэдэгдэж байгаа бол
+$$
+y\,dx - (x + x^2 + y^2)\,dy = 0
+$$
+тэгшитгэлийг бод.
+
+**Бодолт.** Интегралчлах үржигдэхүүнийг [(7)](#e6-7) томьёогоор $\omega = x^2 + y^2$ гэж тавьж олъё. Тэгвэл
+$$
+\begin{gathered}
+\frac{1}{m}\frac{dm}{d\omega} = \frac{1 + 1 + 2x}{-(x + x^2 + y^2)2x - y\,2y} = \frac{2(1 + x)}{-2(1 + x)(x^2 + y^2)} = -\frac{1}{\omega}, \\
+\frac{dm}{m} + \frac{d\omega}{\omega} = 0, \quad m(x, y) = \frac{1}{\omega(x, y)} = \frac{1}{x^2 + y^2}.
+\end{gathered}
+$$
+Эхний тэгшитгэлийг $\dfrac{1}{x^2 + y^2}$-ээр үржүүлбэл бүтэн дифференциалт тэгшитгэл гарна:
+$$
+\frac{y\,dx}{x^2 + y^2} - \left(\frac{x}{x^2 + y^2} + 1\right)dy = 0.
+$$
+Түүнийг бодвол:
+$$
+\begin{gathered}
+\frac{\partial U}{\partial x} = \frac{y}{x^2 + y^2}, \quad \frac{\partial U}{\partial y} = -\left(\frac{x}{x^2 + y^2} + 1\right), \\
+U(x, y) = \int \frac{y}{x^2 + y^2}\,dx = \operatorname{arctg}\frac{x}{y} + \varphi(y), \\
+\frac{\partial}{\partial y}\left(\operatorname{arctg}\frac{x}{y} + \varphi(y)\right) = -\left(\frac{x}{x^2 + y^2} + 1\right), \\
+-\frac{1}{1 + \dfrac{x^2}{y^2}}\cdot\frac{x}{y^2} + \frac{d\varphi}{dy} = -\frac{x}{x^2 + y^2} - 1, \\
+\frac{d\varphi}{dy} = -1, \quad \varphi(y) = -y + \text{const}, \\
+U(x, y) = \operatorname{arctg}\frac{x}{y} - y, \quad \operatorname{arctg}\frac{x}{y} - y = C, \quad y = 0.
+\end{gathered}
+$$
+:::
+
+::: {#p1-99 .book-example}
+### Бодлого 1.99 {.unnumbered}
+
+$$
+(x^3 - xy^2 - y)\,dx + (x^2 y - y^3 + x)\,dy = 0
+$$
+тэгшитгэлийг бод.
+
+**Бодолт.** Тэгшитгэлийг
+$$
+x(x^2 - y^2)\,dx + y(x^2 - y^2)\,dy + x\,dy - y\,dx = 0
+$$
+хэлбэрт дахин бичье.
+[$$
+x(x^2 - y^2)\,dx + y(x^2 - y^2)\,dy = 0 \tag{11}
+$$]{#e6-11}
+тэгшитгэлийг авч үзье. Түүний интегралчлах үржигдэхүүн нь $m_1^0(x, y) = \dfrac{1}{x^2 - y^2}$; тиймээс $x\,dx + y\,dy = 0$, $x^2 + y^2 = C$. Иймд [(11)](#e6-11) тэгшитгэлийн бүх интегралчлах үржигдэхүүн $m_1(x, y) = \dfrac{1}{x^2 - y^2}\varphi_1(x^2 + y^2)$ томьёогоор илэрхийлэгдэх ба энд $\varphi_1(z)$ — дурын дифференциалчлагдах функц.
+
+[$$
+x\,dy - y\,dx = 0 \tag{12}
+$$]{#e6-12}
+тэгшитгэл нь $m_2^0(x, y) = \dfrac{1}{xy}$ интегралчлах үржигдэхүүнтэй; тиймээс $\dfrac{dy}{y} - \dfrac{dx}{x} = 0$, $\dfrac{y}{x} = C$. Иймд [(12)](#e6-12) тэгшитгэлийн бүх интегралчлах үржигдэхүүн $m_2(x, y) = \dfrac{1}{xy}\varphi_2\!\left(\dfrac{y}{x}\right)$ томьёогоор тодорхойлогдох ба энд $\varphi_2(z)$ — дурын дифференциалчлагдах функц.
+
+$\varphi_1(z)$ ба $\varphi_2(z)$ нь дурын функцүүд болохыг ашиглан тэдгээрийг
+$$
+\frac{1}{x^2 - y^2}\varphi_1(x^2 + y^2) = \frac{1}{xy}\varphi_2\!\left(\frac{y}{x}\right)
+$$
+тэнцэтгэл биелж байхаар сонгон авъя. Энэ нь $\varphi_1(z) = 1$, $\varphi_2(z) = \dfrac{z}{1 - z^2}$ үед биелнэ. $\varphi_1(z)$ ба $\varphi_2(z)$ функцүүдийг заасан ёсоор сонгон авснаар эхний тэгшитгэлийн интегралчлах үржигдэхүүнийг олно:
+$$
+m(x, y) = m_1(x, y) = \frac{1}{x^2 - y^2} = m_2(x, y) = \frac{1}{xy}\frac{\dfrac{y}{x}}{1 - \left(\dfrac{y}{x}\right)^2}.
+$$
+Эхний тэгшитгэлийн хоёр талыг $m(x, y) = \dfrac{1}{x^2 - y^2}$-ээр үржүүлбэл бүтэн дифференциалт тэгшитгэл гарна:
+$$
+\left(x - \frac{y}{x^2 - y^2}\right)dx + \left(y + \frac{x}{x^2 - y^2}\right)dy = 0.
+$$
+Түүнийг бодвол:
+$$
+\begin{gathered}
+\frac{\partial U}{\partial x} = x - \frac{y}{x^2 - y^2}, \quad \frac{\partial U}{\partial y} = y + \frac{x}{x^2 - y^2}; \\
+U(x, y) = \frac{x^2}{2} - \frac{1}{2}\ln\left|\frac{x - y}{x + y}\right| + \varphi(y); \\
+\frac{\partial}{\partial y}\left(\frac{x^2}{2} - \frac{1}{2}\ln\left|\frac{x - y}{x + y}\right| + \varphi(y)\right) = y + \frac{x}{x^2 - y^2}; \\
+\frac{x}{x^2 - y^2} + \varphi'(y) = y + \frac{x}{x^2 - y^2}, \quad \varphi'(y) = y, \quad \varphi(y) = \frac{y^2}{2} + \text{const}. \\
+U(x, y) = \frac{x^2}{2} + \frac{y^2}{2} - \frac{1}{2}\ln\left|\frac{x - y}{x + y}\right|; \\
+\frac{x^2}{2} + \frac{y^2}{2} - \frac{1}{2}\ln\left|\frac{x - y}{x + y}\right| = C.
+\end{gathered}
+$$
+:::
