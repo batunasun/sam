@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -753,7 +758,7 @@ a_5 &amp; a_4 &amp; a_3 &amp; a_2 &amp; a_1 &amp; \dots &amp; 0 \\
 \end{aligned}
 \]</span> болно. Энэ системийг <span class="math inline">\(\frac{d\rho}{dt}\)</span> ба <span class="math inline">\(\frac{d\varphi}{dt}\)</span>-ийн хувьд бодвол <span class="math inline">\(\frac{d\rho}{dt} = 2\rho\)</span>, <span class="math inline">\(\frac{d\varphi}{dt} = 1\)</span> болно. Эндээс анхны тэгшитгэлүүдийн шийдүүдийн траекториудыг олно: <span class="math inline">\(\rho = Ce^{2\varphi}\)</span>, <span class="math inline">\(C \geqslant 0\)</span>. Траекториудын нэг нь <span class="math inline">\((0; 0)\)</span> цэг, харин үлдсэн нь логарифм спиралууд байна (<a href="#f47">Зураг 47</a>).</p>
 <div id="f47" class="book-figure">
-<p><img src="../images/fig-47.png" class="img-fluid" alt="Ox, Oy координатын тэнхлэгүүд болон координатын эх дээр төвтэй логарифм спиралууд (rho = Ce^2φ). Спиралууд цагийн зүүний эсрэг чиглэлд координатын эхээс гадагш эрчлэн холдож буйг сумаар заажээ." width="286"></p>
+<p><img src="../images/fig-47.png" loading="lazy" alt="Ox, Oy координатын тэнхлэгүүд болон координатын эх дээр төвтэй логарифм спиралууд (rho = Ce^2φ). Спиралууд цагийн зүүний эсрэг чиглэлд координатын эхээс гадагш эрчлэн холдож буйг сумаар заажээ." width="286" height="307"></p>
 <p><strong>Зураг 47.</strong> <span class="math inline">\(\rho = Ce^{2\varphi}\)</span> логарифм спираль траекториуд.</p>
 </div>
 <p>Эдгээр спирал дагуух хөдөлгөөний чиглэлийг сумаар заасан — <span class="math inline">\((x(t); y(t))\)</span> цэг хугацаа өнгөрөх тусам спиралын дагуу координатын эхээс дурын хэмжээгээр холдоно.</p>
@@ -786,7 +791,7 @@ A = \begin{pmatrix} -2 &amp; 4 \\ 1 &amp; -2 \end{pmatrix}, \quad \lambda_1 = 0,
 (x - 2y)\,dx + 2(x - 2y)\,dy = 0, \quad (x - 2y)\left(\frac{dy}{dx} + \frac{1}{2}\right) = 0
 \]</span> тэгшитгэлээс тодорхойлно.</p>
 <div id="f48" class="book-figure">
-<p><img src="../images/fig-48.png" class="img-fluid" alt="Ox, Oy координатын тэнхлэгүүд болон координатын эх 0-ийг дайран өнгөрөх y = (x)/(2) тэнцвэрийн цэгүүдийн шулуун (цэгүүдээр тэмдэглэсэн). Түүний дээд болон доод талд y = -(x)/(2) + C параллель шулуунуудаас үүсэх цацрагууд дүрслэгдсэн бөгөөд бүх цацрагийн сум хоёр талаасаа y = (x)/(2) шулуун руу чиглэжээ." width="362"></p>
+<p><img src="../images/fig-48.png" loading="lazy" alt="Ox, Oy координатын тэнхлэгүүд болон координатын эх 0-ийг дайран өнгөрөх y = (x)/(2) тэнцвэрийн цэгүүдийн шулуун (цэгүүдээр тэмдэглэсэн). Түүний дээд болон доод талд y = -(x)/(2) + C параллель шулуунуудаас үүсэх цацрагууд дүрслэгдсэн бөгөөд бүх цацрагийн сум хоёр талаасаа y = (x)/(2) шулуун руу чиглэжээ." width="362" height="324"></p>
 <p><strong>Зураг 48.</strong> Бодлого 5.7-гийн системийн траекториуд; <span class="math inline">\(y = \dfrac{x}{2}\)</span> шулуун онцгой цэгүүдээс тогтоно.</p>
 </div>
 <p>Энэ тэгшитгэлээс харахад өгөгдсөн системийн шийдүүдийн траекториуд нь <span class="math inline">\(x - 2y = 0\)</span> шулууны цэгүүдийн олонлог, мөн түүнчлэн <span class="math inline">\(y = -\frac{x}{2} + C\)</span> шулуунуудын <span class="math inline">\(x - 2y = 0\)</span> шулуунтай огтлолцох цэгүүдийг нь хассан цацрагуудаас бүрдэнэ (<a href="#f48">Зураг 48</a>).</p>
@@ -805,7 +810,7 @@ A = \begin{pmatrix} -2 &amp; 4 \\ 1 &amp; -2 \end{pmatrix}, \quad \lambda_1 = 0,
 \frac{dy}{dx} = \frac{-3x + 5y}{-4x + 6y}, \quad k = \frac{-3 + 5k}{-4 + 6k},
 \]</span> өөрөөр хэлбэл <span class="math inline">\(k_1 = \frac{1}{2}\)</span>, <span class="math inline">\(k_2 = 1\)</span> болно. <span class="math inline">\(y = \frac{x}{2}\)</span>, <span class="math inline">\(x \neq 0\)</span> шулууны цацрагууд дээр анхны систем <span class="math inline">\(\frac{dx}{dt} = -x\)</span>, <span class="math inline">\(\frac{dy}{dt} = -y\)</span> хэлбэртэй болно. Эндээс <span class="math inline">\(t \to +\infty\)</span> үед <span class="math inline">\(x(t) \to 0\)</span>, <span class="math inline">\(y(t) \to 0\)</span>, өөрөөр хэлбэл <span class="math inline">\(y = \frac{x}{2}\)</span>, <span class="math inline">\(x \neq 0\)</span> цацрагууд дээрх хөдөлгөөн <span class="math inline">\((0; 0)\)</span> цэг рүү чиглэнэ.</p>
 <div id="f49" class="book-figure">
-<p><img src="../images/fig-49.png" class="wide img-fluid" alt="Ox, Oy координатын тэнхлэгүүд ба координатын эх 0-д байрлах «эмээлийн цэг» төрлийн онцгой цэг. Координатын эхийг дайрсан y = (x)/(2) (сумууд 0 руу чиглэсэн) болон y = x (сумууд 0-ээс гадагш чиглэсэн) сепаратрис шулуунууд болон тэдгээрийн хоорондох дөрвөн секторт байрлах гипербол хэлбэрийн траекториудыг y = (x)/(2)-ийн дагуу орж y = x-ийн дагуу гадагшлах сумнуудтайгаар дүрсэлжээ." width="446"></p>
+<p><img src="../images/fig-49.png" class="wide" loading="lazy" alt="Ox, Oy координатын тэнхлэгүүд ба координатын эх 0-д байрлах «эмээлийн цэг» төрлийн онцгой цэг. Координатын эхийг дайрсан y = (x)/(2) (сумууд 0 руу чиглэсэн) болон y = x (сумууд 0-ээс гадагш чиглэсэн) сепаратрис шулуунууд болон тэдгээрийн хоорондох дөрвөн секторт байрлах гипербол хэлбэрийн траекториудыг y = (x)/(2)-ийн дагуу орж y = x-ийн дагуу гадагшлах сумнуудтайгаар дүрсэлжээ." width="446" height="368"></p>
 <p><strong>Зураг 49.</strong> Бодлого 5.8-ын системийн эмээлийн цэгийн орчин дахь траекториуд.</p>
 </div>
 <p><span class="math inline">\(y = x\)</span>, <span class="math inline">\(x \neq 0\)</span> шулууны цацрагууд дээр анхны систем <span class="math inline">\(\frac{dx}{dt} = 2x\)</span>, <span class="math inline">\(\frac{dy}{dt} = 2y\)</span> системтэй эквивалент байна. Эндээс <span class="math inline">\(x = x_0 e^{2t}\)</span>, <span class="math inline">\(y = y_0 e^{2t}\)</span>, өөрөөр хэлбэл <span class="math inline">\(t \to \infty\)</span> үед <span class="math inline">\(x(t) \to \pm\infty\)</span>, <span class="math inline">\(y(t) \to \pm\infty\)</span> болно. Тиймээс <span class="math inline">\(y = x\)</span>, <span class="math inline">\(x \neq 0\)</span> шулууны цацрагууд дээрх хөдөлгөөн координатын эхээс гадагш чиглэнэ.</p>
@@ -827,7 +832,7 @@ U(x, y) = \int (x - y)\,dx = \frac{x^2}{2} - xy + \varphi(y), \quad -x + \frac{d
 \]</span> болно.</p>
 <p>Ийнхүү өгөгдсөн тэгшитгэлийн системийн шийдүүдийн траекториуд (<a href="#f50">Зураг 50</a>) нь <span class="math inline">\(x^2 - 2xy + 4y^2 = C^2\)</span>, <span class="math inline">\((x - y)^2 + 3y^2 = C^2\)</span> эллипсүүд юм. Эдгээр эллипс дагуух хөдөлгөөнүүд нь үелэх хөдөлгөөнүүд бөгөөд хөдөлгөөний чиглэлийг жишээлбэл ингэж тодорхойлж болно. Ямар нэг эллипсийн дагуу хөдөлж буй <span class="math inline">\((x(t); y(t))\)</span> цэг тухайн агшинд <span class="math inline">\(x = 0\)</span>, <span class="math inline">\(y &gt; 0\)</span> цацрагийг огтолж байна гэж үзье.</p>
 <div id="f50" class="book-figure">
-<p><img src="../images/fig-50.png" class="img-fluid" alt="Ox, Oy координатын тэнхлэгүүд болон координатын эх 0 дээр төвтэй, налуу байрлалтай төвлөрсөн эллипсүүд ((x - y)^2 + 3y^2 = C^2). Бүх эллипс дээр хөдөлгөөний чиглэл цагийн зүүний эсрэг байгааг сумаар заажээ." width="314"></p>
+<p><img src="../images/fig-50.png" loading="lazy" alt="Ox, Oy координатын тэнхлэгүүд болон координатын эх 0 дээр төвтэй, налуу байрлалтай төвлөрсөн эллипсүүд ((x - y)^2 + 3y^2 = C^2). Бүх эллипс дээр хөдөлгөөний чиглэл цагийн зүүний эсрэг байгааг сумаар заажээ." width="314" height="208"></p>
 <p><strong>Зураг 50.</strong> <span class="math inline">\((x - y)^2 + 3y^2 = C^2\)</span> эллипс траекториуд.</p>
 </div>
 <p>Тэгвэл энэ агшинд анхны системийн хоёрдугаар тэгшитгэл ёсоор <span class="math inline">\(\frac{dy(t)}{dt} = -y(t) &lt; 0\)</span>, өөрөөр хэлбэл хөдөлж буй цэгийн ординат энэ хугацааны агшинд буурч байна. Тиймээс эллипсүүд дагуух хөдөлгөөн цагийн зүүний эсрэг явагдана.</p>
@@ -933,7 +938,7 @@ a &gt; 0, \quad \begin{vmatrix} a &amp; 1 \\ c &amp; b \end{vmatrix} &gt; 0, \qu
 \frac{dy}{dx} = -\frac{2x + 5y}{x + 4y} \tag{3}
 \]</span></span> тэгшитгэлд <span class="math inline">\(y = kx\)</span> гэж орлуулснаар <span class="math inline">\(y = kx\)</span>, <span class="math inline">\(x &gt; 0\)</span> ба <span class="math inline">\(x &lt; 0\)</span> цацрагууд анхны системийн шийдүүдийн траектори болох <span class="math inline">\(k\)</span> утгуудыг олно: <span class="math inline">\(k = -\frac{2 + 5k}{1 + 4k}\)</span>, <span class="math inline">\(2k^2 + 3k + 1 = 0\)</span>, <span class="math inline">\(k_1 = -\frac{1}{2}\)</span>, <span class="math inline">\(k_2 = -1\)</span>. Мөн <a href="#e25-3">(3)</a> тэгшитгэлээс траекториуд абсциссын тэнхлэгийг тангенс нь <span class="math inline">\(-2\)</span>-той тэнцүү өнцгөөр, ординатын тэнхлэгийг тангенс нь <span class="math inline">\(-5/4\)</span>-тэй тэнцүү өнцгөөр огтолдог нь харагдаж байна. Олсон мэдээлэл нь шийдүүдийн траекториудыг байгуулахад хангалттай (<a href="#f51">Зураг 51</a>).</p>
 <div id="f51" class="book-figure">
-<p><img src="../images/fig-51.png" class="img-fluid" alt="Ox, Oy координатын тэнхлэгүүд ба координатын эх 0 дээрх тогтворгүй «зангилаа». Координатын эхийг дайран өнгөрөх y = -x ба y = -(x)/(2) шулуун траекториуд болон тэдгээрээр зааглагдсан, абсциссын тэнхлэгийг -2, ординатын тэнхлэгийг -5/4 налуутай огтолж координатын эхээс гадагш гарч буй муруй траекториуд. Бүх сум координатын эхээс гадагш чиглэсэн." width="380"></p>
+<p><img src="../images/fig-51.png" loading="lazy" alt="Ox, Oy координатын тэнхлэгүүд ба координатын эх 0 дээрх тогтворгүй «зангилаа». Координатын эхийг дайран өнгөрөх y = -x ба y = -(x)/(2) шулуун траекториуд болон тэдгээрээр зааглагдсан, абсциссын тэнхлэгийг -2, ординатын тэнхлэгийг -5/4 налуутай огтолж координатын эхээс гадагш гарч буй муруй траекториуд. Бүх сум координатын эхээс гадагш чиглэсэн." width="380" height="305"></p>
 <p><strong>Зураг 51.</strong> Бодлого 5.15-ын системийн тогтворгүй зангилаа.</p>
 </div>
 </section>
@@ -950,7 +955,7 @@ a &gt; 0, \quad \begin{vmatrix} a &amp; 1 \\ c &amp; b \end{vmatrix} &gt; 0, \qu
 \]</span> тэгшитгэлээс тодорхойлогдоно.</p>
 <p><span class="math inline">\((0; 0)\)</span> цэг нь «зангилаа» төрлийн онцгой цэг байна. <span class="math inline">\(y = kx\)</span>, <span class="math inline">\(x &gt; 0\)</span> эсвэл <span class="math inline">\(x &lt; 0\)</span> цацраг хэлбэрийн шийдүүдийн траекториуд (<a href="#f52">Зураг 52</a>) нь <span class="math inline">\(k = \frac{1 - 3k}{-1 - k}\)</span>, <span class="math inline">\(k^2 - 2k + 1 = 0\)</span>, <span class="math inline">\(k = 1\)</span>, өөрөөр хэлбэл <span class="math inline">\(y = x\)</span> тэгшитгэлээс тодорхойлогдоно.</p>
 <div id="f52" class="book-figure">
-<p><img src="../images/fig-52.png" class="img-fluid" alt="Ox, Oy координатын тэнхлэгүүд ба координатын эх 0 дээрх асимптот тогтвортой (бөхсөн) «зангилаа». Координатын эхийг дайрах ганц y = x шулуун траектори (сумууд 0 руу чиглэсэн) болон түүнд хоёр талаас нь шүргэлцэн координатын эх рүү муруйн орох бусад траекториуд (бүх сум 0 руу чиглэсэн)." width="376"></p>
+<p><img src="../images/fig-52.png" loading="lazy" alt="Ox, Oy координатын тэнхлэгүүд ба координатын эх 0 дээрх асимптот тогтвортой (бөхсөн) «зангилаа». Координатын эхийг дайрах ганц y = x шулуун траектори (сумууд 0 руу чиглэсэн) болон түүнд хоёр талаас нь шүргэлцэн координатын эх рүү муруйн орох бусад траекториуд (бүх сум 0 руу чиглэсэн)." width="376" height="302"></p>
 <p><strong>Зураг 52.</strong> Бодлого 5.16-гийн системийн тогтвортой бөхсөн зангилаа.</p>
 </div>
 </section>
@@ -1052,13 +1057,60 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  let mathReady = null;
+  function loadMath(url) {
+    if (!mathReady) mathReady = page(url).then(function (doc) {
+      return new Promise(function (ok, no) {
+        const src = doc.querySelector('script[src*="mathjax" i]');
+        if (!src) { no(); return; }
+        const s = document.createElement("script");
+        s.src = src.getAttribute("src");
+        s.onload = function () { MathJax.startup.promise.then(ok, no); };
+        s.onerror = no;
+        document.head.appendChild(s);
+      });
+    });
+    return mathReady;
+  }
+
+  // Бодлого (b…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул агуулгыг дараагийн бодлого, хариу, гарчиг хүртэл цуглуулна.
+  function answerOf(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
+    // Ашигласан номын id нь мөрийн эхний хоосон тэмдэгт дээр байдаг тул бүтэн мөрийг авна
+    if (el.tagName === "SPAN" && !el.textContent.trim()) el = el.closest("li, p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && /^[bh]/.test(id) ? answerOf(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1070,23 +1122,24 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false, open = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: true,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
           loading = true;
           page(url).then(function (doc) {
             const box = preview(doc, id);
-            if (!box) return;
+            if (!box) { if (tapped) location.href = a.href; return; }
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
-          }).catch(function () {}).finally(function () { loading = false; });
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () { if (tapped) location.href = a.href; }).finally(function () { loading = false; });
         }
         return false;
       },
@@ -1095,8 +1148,18 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (raw && (!window.MathJax || !MathJax.typeset)) {
+          // Өөрөө томьёогүй хуудсанд MathJax ачаалагдаагүй байдаг: эх хуудсынх нь хаягаар ачаална
+          loadMath(url).then(function () { return MathJax.typesetPromise([tip.popper]); }).then(done).catch(done);
+          return;
+        }
+        if (!raw) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1104,6 +1167,14 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (answer) a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: эхний хүрэлтээр цонх нээгдэнэ, цонх нээлттэй үед дахин хүрвэл тэр газар руу очно
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; open = tip.state.isShown; });
+    a.addEventListener("click", function (e) {
+      if (!tapped || open) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

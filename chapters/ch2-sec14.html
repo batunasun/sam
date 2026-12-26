@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1114,7 +1119,7 @@ A(\nu_{\text{рез}}) = \frac{H}{mp\sqrt{q - \frac{p^2}{4}}} = \frac{2mH}{b\sqr
 <h3 class="unnumbered anchored" data-anchor-id="бодлого-2.117">Бодлого 2.117</h3>
 <p>Цуваа хэлбэлзлийн хүрээ нь цуваагаар холбогдсон (<a href="#f36">Зураг 36</a>) хүчдэл нь <span class="math inline">\(u(t) = E\sin(\nu t + \varphi)\)</span> хуулиар өөрчлөгддөг гүйдлийн үүсгүүр, <span class="math inline">\(R\)</span> эсэргүүцэл, <span class="math inline">\(L\)</span> индуктив чанар болон <span class="math inline">\(C\)</span> багтаамжаас бүрдэнэ (<span class="math inline">\(E &gt; 0, R &gt; 0, C &gt; 0, L &gt; 0, \nu &gt; 0, \varphi\)</span> — тогтмолууд). Тогтворжсон горим дахь хүрээний гүйдлийн хүчийг болон тогтворжсон горим дахь гүйдлийн хэлбэлзлийн далайц хамгийн их байх үеийн гүйдлийн үүсгүүрийн <span class="math inline">\(\nu_{\text{рез}}\)</span> давтамжийг (резонансын давтамж) ол. Энэ далайцыг ол.</p>
 <div id="f36" class="book-figure">
-<p><img src="../images/fig-36.png" class="img-fluid" alt="Цуваа RLC хэлбэлзлийн хүрээний цахилгаан схем. Тэгш өнцөгт битүү хүрээний дөрвөн зангилааг a (доод зүүн), b (дээд зүүн), c (дээд баруун), d (доод баруун) гэж тэмдэглэсэн. ab зүүн талд L индуктив ороомог, bc дээд талд R эсэргүүцэл, cd баруун талд C конденсатор, da доод талд U(t) хүчдэлийн үүсгүүр байрлана. Хүрээний дотор i(t) гэж тэмдэглэсэн цагийн зүүний дагуу эргэх нуман сум зурсан байна." width="230"></p>
+<p><img src="../images/fig-36.png" loading="lazy" alt="Цуваа RLC хэлбэлзлийн хүрээний цахилгаан схем. Тэгш өнцөгт битүү хүрээний дөрвөн зангилааг a (доод зүүн), b (дээд зүүн), c (дээд баруун), d (доод баруун) гэж тэмдэглэсэн. ab зүүн талд L индуктив ороомог, bc дээд талд R эсэргүүцэл, cd баруун талд C конденсатор, da доод талд U(t) хүчдэлийн үүсгүүр байрлана. Хүрээний дотор i(t) гэж тэмдэглэсэн цагийн зүүний дагуу эргэх нуман сум зурсан байна." width="230" height="198"></p>
 <p><strong>Зураг 36.</strong> Цуваа хэлбэлзлийн хүрээ.</p>
 </div>
 <p><strong>Бодолт.</strong> Цуваа хэлбэлзлийн хүрээ нь <span class="math inline">\(a, b, c, d\)</span> дөрвөн зангилаа бүхий цахилгаан хэлхээ юм. Кирхгофын нэгдүгээр хуулийг хэрэглэвэл <span class="math display">\[
@@ -1148,7 +1153,7 @@ A(\nu_{\text{рез}}) = \frac{E}{Lp} = \frac{E}{R}.
 <h3 class="unnumbered anchored" data-anchor-id="бодлого-2.118">Бодлого 2.118</h3>
 <p>Трансформатор нь индуктивээр холбогдсон хоёр хүрээнээс (ороомогоос) тогтох цахилгаан хэлхээ юм (<a href="#f37">Зураг 37</a>). Эхний хүрээ (анхдагч ороомог) нь <span class="math inline">\(L_1 &gt; 0\)</span> индуктив чанар, <span class="math inline">\(R_1 \geqslant 0\)</span> дотоод эсэргүүцэл болон хүчдэл нь <span class="math inline">\(u(t) = E\sin(\nu t + \varphi)\)</span> (<span class="math inline">\(E &gt; 0, \nu &gt; 0, \varphi = \text{const}\)</span>) хуулиар өөрчлөгдөх гүйдлийн үүсгүүрээс бүрдэнэ. Хоёр дахь хүрээ (хоёрдогч ороомог) нь <span class="math inline">\(L_2 &gt; 0\)</span> индуктив чанар, <span class="math inline">\(R_2 \geqslant 0\)</span> дотоод эсэргүүцэл болон <span class="math inline">\(R &gt; 0\)</span> ачааллын эсэргүүцлээс бүрдэнэ. Харилцан индукцийн коэффициент <span class="math inline">\(M &gt; 0\)</span> (<span class="math inline">\(M^2 \leqslant L_1 L_2\)</span>). Тогтворжсон горим дахь анхдагч (<span class="math inline">\(i_1(t)\)</span>) ба хоёрдогч (<span class="math inline">\(i_2(t)\)</span>) ороомгийн гүйдлийн хүчнүүдийг ол. Трансформаторыг идеал (<span class="math inline">\(R_1 = R_2 = 0\)</span>, <span class="math inline">\(M^2 = L_1 L_2\)</span>) гэж үзээд <span class="math inline">\(R\)</span> ачаалал дээрх хүчдэлийн уналтын далайцыг ол.</p>
 <div id="f37" class="book-figure">
-<p><img src="../images/fig-37.png" class="img-fluid" alt="Трансформаторын цахилгаан схем. Индуктивээр холбогдсон зэрэгцээ хоёр тэгш өнцөгт хүрээг дээрээс нь M гэж тэмдэглэсэн нумаар холбожээ. Зүүн хүрээ (анхдагч ороомог) нь a_1 (дээд баруун), b_1 (доод баруун), c_1 (доод зүүн) зангилаатай: зүүн талд U(t) үүсгүүр, доод талд R_1 эсэргүүцэл, баруун талд L_1 ороомог байрлах бөгөөд дотор нь i_1(t) гэсэн цагийн зүүний дагуу эргэх нуман сумтай. Баруун хүрээ (хоёрдогч ороомог) нь a_2 (дээд зүүн), b_2 (доод зүүн), c_2 (доод баруун) зангилаатай: зүүн талд L_2 ороомог, доод талд R_2 эсэргүүцэл, баруун талд R ачааллын эсэргүүцэл байрлах бөгөөд дотор нь i_2(t) гэсэн цагийн зүүний эсрэг эргэх нуман сумтай." width="406"></p>
+<p><img src="../images/fig-37.png" loading="lazy" alt="Трансформаторын цахилгаан схем. Индуктивээр холбогдсон зэрэгцээ хоёр тэгш өнцөгт хүрээг дээрээс нь M гэж тэмдэглэсэн нумаар холбожээ. Зүүн хүрээ (анхдагч ороомог) нь a_1 (дээд баруун), b_1 (доод баруун), c_1 (доод зүүн) зангилаатай: зүүн талд U(t) үүсгүүр, доод талд R_1 эсэргүүцэл, баруун талд L_1 ороомог байрлах бөгөөд дотор нь i_1(t) гэсэн цагийн зүүний дагуу эргэх нуман сумтай. Баруун хүрээ (хоёрдогч ороомог) нь a_2 (дээд зүүн), b_2 (доод зүүн), c_2 (доод баруун) зангилаатай: зүүн талд L_2 ороомог, доод талд R_2 эсэргүүцэл, баруун талд R ачааллын эсэргүүцэл байрлах бөгөөд дотор нь i_2(t) гэсэн цагийн зүүний эсрэг эргэх нуман сумтай." width="406" height="194"></p>
 <p><strong>Зураг 37.</strong> Трансформаторын хэлхээ.</p>
 </div>
 <p><strong>Бодолт.</strong> Трансформаторын ороомгууд нь харгалзан <span class="math inline">\(a_1, b_1, c_1\)</span> ба <span class="math inline">\(a_2, b_2, c_2\)</span> зангилаатай цахилгаан хэлхээнүүд болно. Кирхгофын нэгдүгээр хууль ёсоор <span class="math display">\[
@@ -1209,7 +1214,7 @@ A_2(\nu)R = \sqrt{\frac{L_2}{L_1}} E.
 <h3 class="unnumbered anchored" data-anchor-id="бодлого-2.119">Бодлого 2.119</h3>
 <p>Нам давтамжийн цахилгаан шүүлтүүр нь <a href="#f38">Зураг 38</a>-д дүрсэлсэн цахилгаан хэлхээ юм (<span class="math inline">\(u(t) = E\sin(\nu t + \varphi)\)</span>; <span class="math inline">\(E &gt; 0, \nu &gt; 0, L &gt; 0, C &gt; 0, R &gt; 0, \varphi\)</span> — тогтмолууд). Тогтворжсон горим дахь <span class="math inline">\(R\)</span> ачааллын эсэргүүцэл дээрх хүчдэлийн уналтыг ол. <span class="math inline">\(\lim_{\nu \to 0} \frac{A(\nu)}{E} = 1\)</span>, <span class="math inline">\(\lim_{\nu \to +\infty} \frac{A(\nu)}{E} = 0\)</span> болохыг батал, энд <span class="math inline">\(A(\nu)\)</span> нь тогтворжсон горим дахь <span class="math inline">\(R\)</span> ачаалал дээрх хүчдэлийн уналтын далайц.</p>
 <div id="f38" class="book-figure">
-<p><img src="../images/fig-38.png" class="img-fluid" alt="Нам давтамжийн цахилгаан шүүлтүүрийн схем. Хэлхээ нь a (дээд зүүн), b (дээд дунд), c (дээд баруун), d (доод нийтлэг дамжуулагч) зангилаа бүхий зэрэгцээ хоёр тэгш өнцөгт хүрээнээс тогтоно. Зүүн талын da салаанд U(t) хүчдэлийн үүсгүүр, ab ба bc дээд салаануудад тус бүр L индуктив ороомог, bd дунд босоо салаанд C конденсатор, cd баруун босоо салаанд R ачааллын эсэргүүцэл байрлана. Зүүн хүрээний дотор i_1(t), баруун хүрээний дотор i_2(t) гэсэн цагийн зүүний дагуу эргэх нуман сумнууд зуржээ." width="366"></p>
+<p><img src="../images/fig-38.png" loading="lazy" alt="Нам давтамжийн цахилгаан шүүлтүүрийн схем. Хэлхээ нь a (дээд зүүн), b (дээд дунд), c (дээд баруун), d (доод нийтлэг дамжуулагч) зангилаа бүхий зэрэгцээ хоёр тэгш өнцөгт хүрээнээс тогтоно. Зүүн талын da салаанд U(t) хүчдэлийн үүсгүүр, ab ба bc дээд салаануудад тус бүр L индуктив ороомог, bd дунд босоо салаанд C конденсатор, cd баруун босоо салаанд R ачааллын эсэргүүцэл байрлана. Зүүн хүрээний дотор i_1(t), баруун хүрээний дотор i_2(t) гэсэн цагийн зүүний дагуу эргэх нуман сумнууд зуржээ." width="366" height="186"></p>
 <p><strong>Зураг 38.</strong> Нам давтамжийн цахилгаан шүүлтүүр.</p>
 </div>
 <p><strong>Бодолт.</strong> Кирхгофын нэгдүгээр хууль ёсоор<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> <span class="math display">\[
@@ -1281,13 +1286,60 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  let mathReady = null;
+  function loadMath(url) {
+    if (!mathReady) mathReady = page(url).then(function (doc) {
+      return new Promise(function (ok, no) {
+        const src = doc.querySelector('script[src*="mathjax" i]');
+        if (!src) { no(); return; }
+        const s = document.createElement("script");
+        s.src = src.getAttribute("src");
+        s.onload = function () { MathJax.startup.promise.then(ok, no); };
+        s.onerror = no;
+        document.head.appendChild(s);
+      });
+    });
+    return mathReady;
+  }
+
+  // Бодлого (b…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул агуулгыг дараагийн бодлого, хариу, гарчиг хүртэл цуглуулна.
+  function answerOf(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
+    // Ашигласан номын id нь мөрийн эхний хоосон тэмдэгт дээр байдаг тул бүтэн мөрийг авна
+    if (el.tagName === "SPAN" && !el.textContent.trim()) el = el.closest("li, p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && /^[bh]/.test(id) ? answerOf(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1299,23 +1351,24 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false, open = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: true,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
           loading = true;
           page(url).then(function (doc) {
             const box = preview(doc, id);
-            if (!box) return;
+            if (!box) { if (tapped) location.href = a.href; return; }
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
-          }).catch(function () {}).finally(function () { loading = false; });
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () { if (tapped) location.href = a.href; }).finally(function () { loading = false; });
         }
         return false;
       },
@@ -1324,8 +1377,18 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (raw && (!window.MathJax || !MathJax.typeset)) {
+          // Өөрөө томьёогүй хуудсанд MathJax ачаалагдаагүй байдаг: эх хуудсынх нь хаягаар ачаална
+          loadMath(url).then(function () { return MathJax.typesetPromise([tip.popper]); }).then(done).catch(done);
+          return;
+        }
+        if (!raw) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1333,6 +1396,14 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (answer) a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: эхний хүрэлтээр цонх нээгдэнэ, цонх нээлттэй үед дахин хүрвэл тэр газар руу очно
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; open = tip.state.isShown; });
+    a.addEventListener("click", function (e) {
+      if (!tapped || open) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

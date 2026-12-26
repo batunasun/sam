@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -840,7 +845,7 @@ x\frac{dy}{dx} + y = y^2\ln x
 \end{aligned}
 \]</span> Ийнхүү <span class="math inline">\(y(x + \ln x) = 1 - y\)</span> харьцаагаар тодорхойлогдох аливаа тасралтгүй дифференциалчлагдах <span class="math inline">\(y = \varphi(x)\)</span> функц нь өгөгдсөн тэгшитгэлийн шийд байна.</p>
 <div id="f2" class="book-figure">
-<p><img src="../images/fig-2.png" class="img-fluid" alt="xOy координатын систем дээр y = (1)/(1 + x + ln x) функцийн график (интеграл муруйнууд). Босоо тасархай асимптот нь x = b (энд b нь 1 + x + ln x = 0 тэгшитгэлийн язгуур, 0 < b < 1). (0, b) завсарт муруй нь y < 0 хагас хавтгайд x → 0^+ үед 0-ээс эхлэн x → b^- үед -∞ рүү буурна; (b, +∞) завсарт муруй нь y > 0 хагас хавтгайд x → b^+ үед +∞-ээс буурч x → +∞ үед y → 0^+ болно." width="272"></p>
+<p><img src="../images/fig-2.png" loading="lazy" alt="xOy координатын систем дээр y = (1)/(1 + x + ln x) функцийн график (интеграл муруйнууд). Босоо тасархай асимптот нь x = b (энд b нь 1 + x + ln x = 0 тэгшитгэлийн язгуур, 0 < b < 1). (0, b) завсарт муруй нь y < 0 хагас хавтгайд x → 0^+ үед 0-ээс эхлэн x → b^- үед -∞ рүү буурна; (b, +∞) завсарт муруй нь y > 0 хагас хавтгайд x → b^+ үед +∞-ээс буурч x → +∞ үед y → 0^+ болно." width="272" height="345"></p>
 <p><strong>Зураг 2.</strong> <span class="math inline">\(y = \dfrac{1}{1 + x + \ln x}\)</span> интеграл муруйнууд.</p>
 </div>
 <p>Сүүлийн харьцаа нь тус бүрдээ <span class="math inline">\(y = \dfrac{1}{1 + x + \ln x}\)</span> томьёогоор өгөгдөх <span class="math inline">\(\varphi_1(x)\)</span> ба <span class="math inline">\(\varphi_2(x)\)</span> гэсэн хоёр тасралтгүй дифференциалчлагдах функцийг тодорхойлно.</p>
@@ -881,12 +886,12 @@ y(x - 1) = c \tag{6}
 \]</span> хэлбэрээр бичиж болно.</p>
 <p>Тиймээс координатын хавтгайн I ба III мөчид интеграл муруйнууд нь <span class="math inline">\(y = x + C\)</span> функцүүдийн графикууд, харин II ба IV мөчид <span class="math inline">\(y = -x + C\)</span> функцүүдийн графикууд байна (<a href="#f3">Зураг 3</a>).</p>
 <div id="f3" class="book-figure">
-<p><img src="../images/fig-3.png" class="img-fluid" alt="xOy координатын хавтгайд x = 0 ба y = 0 тэнхлэгүүдийн цэгүүдийг оруулаагүй (интеграл муруйнууд тэнхлэгүүд дээр сум/тэмдэглэгээтэйгээр төгссөн). I ба III мөчид налалт нь +1 байх y = x + C параллель шулуунууд, II ба IV мөчид налалт нь -1 байх y = -x + C параллель шулуунууд дүрслэгдсэн." width="306"></p>
+<p><img src="../images/fig-3.png" loading="lazy" alt="xOy координатын хавтгайд x = 0 ба y = 0 тэнхлэгүүдийн цэгүүдийг оруулаагүй (интеграл муруйнууд тэнхлэгүүд дээр сум/тэмдэглэгээтэйгээр төгссөн). I ба III мөчид налалт нь +1 байх y = x + C параллель шулуунууд, II ба IV мөчид налалт нь -1 байх y = -x + C параллель шулуунууд дүрслэгдсэн." width="306" height="287"></p>
 <p><strong>Зураг 3.</strong> <span class="math inline">\(\dfrac{dy}{dx} = \dfrac{|xy|}{xy}\)</span> тэгшитгэлийн интеграл муруйнууд.</p>
 </div>
 <p>2) Тэгшитгэл нь <span class="math inline">\(y = x\)</span> шулуун дээр тодорхойлогдоогүй. <span class="math inline">\(y &lt; x\)</span> хагас хавтгайд тэгшитгэл нь <span class="math inline">\(\dfrac{dy}{dx} = 1\)</span>, өөрөөр хэлбэл <span class="math inline">\(y = x + C\)</span> тэгшитгэлтэй эквивалент. <span class="math inline">\(y &gt; x\)</span> хагас хавтгайд <span class="math inline">\(\dfrac{dy}{dx} = -1\)</span>, өөрөөр хэлбэл <span class="math inline">\(y = -x + C\)</span> болно. Интеграл муруйнуудыг <a href="#f4">Зураг 4</a>-т дүрсэлжээ.</p>
 <div id="f4" class="book-figure">
-<p><img src="../images/fig-4.png" class="img-fluid" alt="xOy координатын хавтгайд y = x шулууныг тасархайгаар зурсан. y < x хагас хавтгайд y = x шулуунтай параллель y = x + C шулуунууд, харин y > x хагас хавтгайд y = x тасархай шулуунд сумтайгаар тулан төгссөн y = -x + C шулуунууд дүрслэгдсэн." width="326"></p>
+<p><img src="../images/fig-4.png" loading="lazy" alt="xOy координатын хавтгайд y = x шулууныг тасархайгаар зурсан. y < x хагас хавтгайд y = x шулуунтай параллель y = x + C шулуунууд, харин y > x хагас хавтгайд y = x тасархай шулуунд сумтайгаар тулан төгссөн y = -x + C шулуунууд дүрслэгдсэн." width="326" height="272"></p>
 <p><strong>Зураг 4.</strong> <span class="math inline">\(\dfrac{dy}{dx} = \dfrac{x - y}{|x - y|}\)</span> тэгшитгэлийн интеграл муруйнууд.</p>
 </div>
 <p>3) Өгөгдсөн тэгшитгэлийн тодорхойлогдох муж нь <span class="math inline">\(xOy\)</span> координатын хавтгайн дээд хагас хавтгай юм. Заасан муж дээр тэгшитгэл нь <span class="math display">\[
@@ -897,12 +902,12 @@ y(x - 1) = c \tag{6}
 \]</span> тэгшитгэлтэй эквивалент.</p>
 <p>Координатын хавтгайн II мөчид <span class="math inline">\(\dfrac{dy}{dx} = 0\)</span> буюу <span class="math inline">\(y = c\)</span> болно. I мөчид тэгшитгэлийг <span class="math inline">\(y\,dy + x\,dx = 0\)</span> буюу <span class="math inline">\(\dfrac{1}{2}d(y^2 + x^2) = 0\)</span> хэлбэрээр илэрхийлж болно. Эндээс <span class="math inline">\(x^2 + y^2 = c^2\)</span>. Тэгшитгэлийн интеграл муруйнуудыг <a href="#f5">Зураг 5</a>-д дүрсэлжээ.</p>
 <div id="f5" class="book-figure">
-<p><img src="../images/fig-5.png" class="img-fluid" alt="xOy координатын хавтгайн дээд хагас хавтгайд (y > 0): II мөчид хэвтээ y = c шулуунууд, тэдгээрт y тэнхлэг дээр гөлгөр залгагдаж I мөчид x^2 + y^2 = c^2 дөрөвний нэг тойргийн нумууд болж үргэлжлээд x тэнхлэгийн эерэг хагаст сумтайгаар тулан төгсөнө." width="302"></p>
+<p><img src="../images/fig-5.png" loading="lazy" alt="xOy координатын хавтгайн дээд хагас хавтгайд (y > 0): II мөчид хэвтээ y = c шулуунууд, тэдгээрт y тэнхлэг дээр гөлгөр залгагдаж I мөчид x^2 + y^2 = c^2 дөрөвний нэг тойргийн нумууд болж үргэлжлээд x тэнхлэгийн эерэг хагаст сумтайгаар тулан төгсөнө." width="302" height="234"></p>
 <p><strong>Зураг 5.</strong> <span class="math inline">\(\dfrac{dy}{dx} = -\dfrac{x + |x|}{y + |y|}\)</span> тэгшитгэлийн интеграл муруйнууд.</p>
 </div>
 <p>4) Тэгшитгэл нь координатын хавтгай дээр бүхэлдээ тодорхойлогдоно. Энэ тэгшитгэлийн интеграл муруйнуудыг <a href="#f6">Зураг 6</a>-д дүрсэлжээ.</p>
 <div id="f6" class="book-figure">
-<p><img src="../images/fig-6.png" class="img-fluid" alt="xOy координатын хавтгайд y = x шулуун бүхэлдээ интеграл муруй болж дүрслэгдсэн ба хэвтээ y = c шулуунууд y = x шулуунтай огтлолцох цэгүүдээ хассан (хэрээс тэмдэгтэйгээр цоолсон) байдалтай зурагдсан." width="296"></p>
+<p><img src="../images/fig-6.png" loading="lazy" alt="xOy координатын хавтгайд y = x шулуун бүхэлдээ интеграл муруй болж дүрслэгдсэн ба хэвтээ y = c шулуунууд y = x шулуунтай огтлолцох цэгүүдээ хассан (хэрээс тэмдэгтэйгээр цоолсон) байдалтай зурагдсан." width="296" height="291"></p>
 <p><strong>Зураг 6.</strong> Бодлого 1.10-ын 4)-р тэгшитгэлийн интеграл муруйнууд.</p>
 </div>
 </section>
@@ -1013,7 +1018,7 @@ y\sin x + \frac{dy}{dx}\cos x = \sin^2 x + \cos^2 x
 \frac{d^2y}{dx^2} = 2(1 - y) - 2x\frac{dy}{dx} = 2(1 - y) - 2x \cdot 2x(1 - y) = 2(1 - y)(1 - 2x^2).
 \]</span> Иймд <span class="math inline">\(y &gt; 1\)</span> байх ординатын тэнхлэгийн цэгүүд нь интеграл муруйнуудын максимумын цэгүүд, харин <span class="math inline">\(y &lt; 1\)</span> байх цэгүүд нь минимумын цэгүүд байна. Хоёрдугаар уламжлалын илэрхийллээс мөн <span class="math inline">\(x = \pm\dfrac{\sqrt{2}}{2}\)</span> шулуунуудын цэгүүд дээр <span class="math inline">\(\dfrac{d^2y}{dx^2}\)</span> тэгтэй тэнцэх тул эдгээр цэгүүд интеграл муруйнуудын нугаралтын цэгүүд болох нь мөрдөж гарна.</p>
 <div id="f7" class="book-figure">
-<p><img src="../images/fig-7.png" class="img-fluid" alt="xOy координатын систем дээр (dy)/(dx) = 2x(1 - y) тэгшитгэлийн интеграл муруйнууд ба изоклинууд. y = 1 хэвтээ шулуун нь интеграл муруй. k = 1 ба k = -1 изоклин болох тасархай гиперболуудыг дээд зүүн талд y = 1 - (1)/(2x), дээд баруун талд y = 1 + (1)/(2x), доод зүүн талд y = 1 + (1)/(2x), доод баруун талд y = 1 - (1)/(2x) гэж тэмдэглэсэн. y > 1 мужид y-тэнхлэгт тэгш хэмтэй, x = 0 дээр максимумтай, x → ±∞ үед y = 1 рүү асимптотоор тэмүүлэх хонх хэлбэрийн интеграл муруйнууд; y < 1 мужид x = 0 дээр минимумтай урвуу хонх хэлбэрийн интеграл муруйнууд дүрслэгдсэн." width="374"></p>
+<p><img src="../images/fig-7.png" loading="lazy" alt="xOy координатын систем дээр (dy)/(dx) = 2x(1 - y) тэгшитгэлийн интеграл муруйнууд ба изоклинууд. y = 1 хэвтээ шулуун нь интеграл муруй. k = 1 ба k = -1 изоклин болох тасархай гиперболуудыг дээд зүүн талд y = 1 - (1)/(2x), дээд баруун талд y = 1 + (1)/(2x), доод зүүн талд y = 1 + (1)/(2x), доод баруун талд y = 1 - (1)/(2x) гэж тэмдэглэсэн. y > 1 мужид y-тэнхлэгт тэгш хэмтэй, x = 0 дээр максимумтай, x → ±∞ үед y = 1 рүү асимптотоор тэмүүлэх хонх хэлбэрийн интеграл муруйнууд; y < 1 мужид x = 0 дээр минимумтай урвуу хонх хэлбэрийн интеграл муруйнууд дүрслэгдсэн." width="374" height="390"></p>
 <p><strong>Зураг 7.</strong> <span class="math inline">\(\dfrac{dy}{dx} = 2x(1 - y)\)</span> тэгшитгэлийн интеграл муруйнууд ба <span class="math inline">\(k = \pm 1\)</span> изоклинууд (тасархай).</p>
 </div>
 <p>Цааш нь <span class="math inline">\(x = 0\)</span> ба <span class="math inline">\(y = 1\)</span> шулуунууд (<span class="math inline">\(k = 0\)</span> үеийн изоклинууд) координатын хавтгайг дөрвөн хэсэгт хуваах бөгөөд тус бүрт нь <span class="math inline">\(\dfrac{dy}{dx}\)</span> уламжлал ижил тэмдэгтэй байна. Иймд <span class="math inline">\(x = 0\)</span> шулууныг огтлохдоо интеграл муруйнууд нь <span class="math inline">\(y &gt; 1\)</span> бол <span class="math inline">\(y(x)\)</span> функц өсөх мужаас буурах муж руу, харин <span class="math inline">\(y &lt; 1\)</span> бол буурах мужаас өсөх муж руу шилжинэ. Дахин хоёр изоклин авч үзье: <span class="math inline">\(k = 1\)</span> үед <span class="math inline">\(y = 1 - \dfrac{1}{2x}\)</span> ба <span class="math inline">\(k = -1\)</span> үед <span class="math inline">\(y = 1 + \dfrac{1}{2x}\)</span>. Заасан изоклинуудтай огтлолцох цэгүүдэд интеграл муруйнуудад татсан шүргэгчүүд нь абсциссын тэнхлэгтэй харгалзан <span class="math inline">\(45^\circ\)</span> ба <span class="math inline">\(135^\circ\)</span> өнцөг үүсгэнэ.</p>
@@ -1029,7 +1034,7 @@ y\sin x + \frac{dy}{dx}\cos x = \sin^2 x + \cos^2 x
 kx = 2y, \qquad y = \frac{k}{2}x
 \]</span> тэгшитгэлээр тодорхойлогдоно.</p>
 <div id="f8" class="book-figure">
-<p><img src="../images/fig-8.png" class="img-fluid" alt="xOy координатын хавтгайд x(dy)/(dx) = 2y тэгшитгэлийн интеграл муруйнууд. Координатын эх O дээр абсциссын тэнхлэгийг шүргэсэн, y-тэнхлэг ба x-тэнхлэгийн хувьд тэгш хэмтэй параболуудын бүл (y > 0 үед дээш, y < 0 үед доош нээгдсэн) болон I мөчид координатын эхээр дайрсан хэд хэдэн цацраг (изоклин y = (k)/(2)x) дүрслэгдсэн." width="263"></p>
+<p><img src="../images/fig-8.png" loading="lazy" alt="xOy координатын хавтгайд x(dy)/(dx) = 2y тэгшитгэлийн интеграл муруйнууд. Координатын эх O дээр абсциссын тэнхлэгийг шүргэсэн, y-тэнхлэг ба x-тэнхлэгийн хувьд тэгш хэмтэй параболуудын бүл (y > 0 үед дээш, y < 0 үед доош нээгдсэн) болон I мөчид координатын эхээр дайрсан хэд хэдэн цацраг (изоклин y = (k)/(2)x) дүрслэгдсэн." width="263" height="337"></p>
 <p><strong>Зураг 8.</strong> <span class="math inline">\(x\dfrac{dy}{dx} = 2y\)</span> тэгшитгэлийн интеграл муруйнууд.</p>
 </div>
 <p>Тиймээс дурын <span class="math inline">\(k &gt; 0\)</span> үед <span class="math inline">\(y = \dfrac{k}{2}x\)</span> шулууны цэгүүд дээр өгөгдсөн тэгшитгэлийн интеграл муруйнуудад татсан шүргэгчүүд нь абсциссын тэнхлэгтэй <span class="math inline">\(\operatorname{arctg} k\)</span>-тай тэнцүү өнцөг үүсгэнэ. Хэд хэдэн изоклин болон чиглэлийн оронг зурснаар тэгшитгэлийн интеграл муруйнуудыг ойролцоогоор байгуулна (<a href="#f8">Зураг 8</a>).</p>
@@ -1043,7 +1048,7 @@ kx = 2y, \qquad y = \frac{k}{2}x
 y = \frac{k - 1}{k + 1}x
 \]</span> <span class="math inline">\(k \to \infty\)</span> үед хязгаарт шилжвэл цэгүүдэд нь интеграл муруйнууд босоо шүргэгчтэй байх <span class="math inline">\(y = x\)</span> изоклин гарна. Эх тэгшитгэлийн интеграл муруйнуудыг схемчлэн байгуулъя (<a href="#f9">Зураг 9</a>).</p>
 <div id="f9" class="book-figure">
-<p><img src="../images/fig-9.png" class="img-fluid" alt="xOy координатын хавтгайд (x - y)(dy)/(dx) = x + y тэгшитгэлийн интеграл муруйнууд. Координатын эх O-г тойрон мушгирсан логарифм спиралууд ба эхээр дайрсан x = 0, y = 0, y = x, y = -x изоклин шулуунууд дүрслэгдсэн. Спиралууд y = 0 шулууныг 45^circ-аар, y = -x шулууныг хэвтээ шүргэгчтэйгээр, x = 0 шулууныг 135^circ налалттайгаар, y = x шулууныг босоо шүргэгчтэйгээр огтолно." width="337"></p>
+<p><img src="../images/fig-9.png" loading="lazy" alt="xOy координатын хавтгайд (x - y)(dy)/(dx) = x + y тэгшитгэлийн интеграл муруйнууд. Координатын эх O-г тойрон мушгирсан логарифм спиралууд ба эхээр дайрсан x = 0, y = 0, y = x, y = -x изоклин шулуунууд дүрслэгдсэн. Спиралууд y = 0 шулууныг 45^circ-аар, y = -x шулууныг хэвтээ шүргэгчтэйгээр, x = 0 шулууныг 135^circ налалттайгаар, y = x шулууныг босоо шүргэгчтэйгээр огтолно." width="337" height="355"></p>
 <p><strong>Зураг 9.</strong> <span class="math inline">\((x - y)\dfrac{dy}{dx} = x + y\)</span> тэгшитгэлийн интеграл муруйнууд ба изоклинууд.</p>
 </div>
 </section>
@@ -1080,13 +1085,60 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  let mathReady = null;
+  function loadMath(url) {
+    if (!mathReady) mathReady = page(url).then(function (doc) {
+      return new Promise(function (ok, no) {
+        const src = doc.querySelector('script[src*="mathjax" i]');
+        if (!src) { no(); return; }
+        const s = document.createElement("script");
+        s.src = src.getAttribute("src");
+        s.onload = function () { MathJax.startup.promise.then(ok, no); };
+        s.onerror = no;
+        document.head.appendChild(s);
+      });
+    });
+    return mathReady;
+  }
+
+  // Бодлого (b…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул агуулгыг дараагийн бодлого, хариу, гарчиг хүртэл цуглуулна.
+  function answerOf(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
+    // Ашигласан номын id нь мөрийн эхний хоосон тэмдэгт дээр байдаг тул бүтэн мөрийг авна
+    if (el.tagName === "SPAN" && !el.textContent.trim()) el = el.closest("li, p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && /^[bh]/.test(id) ? answerOf(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1098,23 +1150,24 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false, open = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: true,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
           loading = true;
           page(url).then(function (doc) {
             const box = preview(doc, id);
-            if (!box) return;
+            if (!box) { if (tapped) location.href = a.href; return; }
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
-          }).catch(function () {}).finally(function () { loading = false; });
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () { if (tapped) location.href = a.href; }).finally(function () { loading = false; });
         }
         return false;
       },
@@ -1123,8 +1176,18 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (raw && (!window.MathJax || !MathJax.typeset)) {
+          // Өөрөө томьёогүй хуудсанд MathJax ачаалагдаагүй байдаг: эх хуудсынх нь хаягаар ачаална
+          loadMath(url).then(function () { return MathJax.typesetPromise([tip.popper]); }).then(done).catch(done);
+          return;
+        }
+        if (!raw) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1132,6 +1195,14 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (answer) a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: эхний хүрэлтээр цонх нээгдэнэ, цонх нээлттэй үед дахин хүрвэл тэр газар руу очно
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; open = tip.state.isShown; });
+    a.addEventListener("click", function (e) {
+      if (!tapped || open) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

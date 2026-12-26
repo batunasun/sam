@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -846,7 +851,7 @@ e^{-\frac{1}{2}(p+\omega)x}, \quad e^{-\frac{1}{2}(p-\omega)x}
 \end{aligned}
 \]</span></p>
 <div id="f32" class="book-figure">
-<p><img src="../images/fig-32.png" class="img-fluid" alt="(p, q) параметрийн хавтгайд (хэвтээ тэнхлэг p, босоо тэнхлэг q, координатын эх 0) q = (p^2)/(4) парабол (Lambda_2 олонлог) зурагдсан байна. Параболын дотор (дээр) орших хэвтээ зурааслалтай муж нь Lambda_1 (p^2 - 4q < 0), параболын гадна (доор) орших ташуу зурааслалтай муж нь Lambda_3 (p^2 - 4q > 0) олонлог юм." width="294"></p>
+<p><img src="../images/fig-32.png" loading="lazy" alt="(p, q) параметрийн хавтгайд (хэвтээ тэнхлэг p, босоо тэнхлэг q, координатын эх 0) q = (p^2)/(4) парабол (Lambda_2 олонлог) зурагдсан байна. Параболын дотор (дээр) орших хэвтээ зурааслалтай муж нь Lambda_1 (p^2 - 4q < 0), параболын гадна (доор) орших ташуу зурааслалтай муж нь Lambda_3 (p^2 - 4q > 0) олонлог юм." width="294" height="290"></p>
 <p><strong>Зураг 32.</strong> <span class="math inline">\((p, q)\)</span> параметрийн хавтгай дахь <span class="math inline">\(\Lambda_1\)</span>, <span class="math inline">\(\Lambda_2\)</span>, <span class="math inline">\(\Lambda_3\)</span> олонлогууд.</p>
 </div>
 <p>Иймд: <span class="math display">\[
@@ -925,7 +930,7 @@ y = \frac{1}{2}\left(y_0 + \frac{1}{\omega}y_0'\right)e^{\omega(x-x_0)} + \frac{
 \end{aligned}
 \]</span></p>
 <div id="f33" class="book-figure">
-<p><img src="../images/fig-33.png" class="wide img-fluid" alt="(y_0', y_0) фазын хавтгай дахь (хэвтээ тэнхлэг y_0', босоо тэнхлэг y_0, эх 0) гурван зураг: зүүн талд Phi_0^+ (y_0 + (1)/(omega)y_0' = 0) ба Phi_0^- (y_0 - (1)/(omega)y_0' = 0) шулуунууд (эерэг y_0' тэнхлэгтэй үүсгэх Phi_0^- шулууны налалтын өнцөг α, tgα = (1)/(omega)); дунд талд Phi_0^- шулуунаар хуваагдах Phi_+∞^- (дээд хагас хавтгай) ба Phi_-∞^- (доод хагас хавтгай) зурааслалтай мужууд; баруун талд Phi_0^+ шулуунаар хуваагдах Phi_+∞^+ (дээд хагас хавтгай) ба Phi_-∞^+ (доод хагас хавтгай) зурааслалтай мужууд." width="700"></p>
+<p><img src="../images/fig-33.png" class="wide" loading="lazy" alt="(y_0', y_0) фазын хавтгай дахь (хэвтээ тэнхлэг y_0', босоо тэнхлэг y_0, эх 0) гурван зураг: зүүн талд Phi_0^+ (y_0 + (1)/(omega)y_0' = 0) ба Phi_0^- (y_0 - (1)/(omega)y_0' = 0) шулуунууд (эерэг y_0' тэнхлэгтэй үүсгэх Phi_0^- шулууны налалтын өнцөг α, tgα = (1)/(omega)); дунд талд Phi_0^- шулуунаар хуваагдах Phi_+∞^- (дээд хагас хавтгай) ба Phi_-∞^- (доод хагас хавтгай) зурааслалтай мужууд; баруун талд Phi_0^+ шулуунаар хуваагдах Phi_+∞^+ (дээд хагас хавтгай) ба Phi_-∞^+ (доод хагас хавтгай) зурааслалтай мужууд." width="700" height="178"></p>
 <p><strong>Зураг 33.</strong> Анхны утгуудын хавтгай дахь <span class="math inline">\(\Phi_0^{\pm}\)</span> шулуунууд ба <span class="math inline">\(\Phi_{\pm\infty}^{\pm}\)</span> мужууд.</p>
 </div>
 <p><span class="math inline">\(\Phi_0^+\)</span> олонлог нь <span class="math inline">\(y_0 + \frac{1}{\omega}y_0' = 0\)</span> шулууны цэгүүдээс, <span class="math inline">\(\Phi_0^-\)</span> олонлог нь <span class="math inline">\(y_0 - \frac{1}{\omega}y_0' = 0\)</span> шулууны цэгүүдээс тогтоно (<a href="#f33">Зураг 33</a>).</p>
@@ -1120,7 +1125,7 @@ z_3 &amp;= \frac{\omega}{\omega^3}\cdot 1 + \frac{-\omega\cos\omega x_0}{\omega^
 <h3 class="unnumbered anchored" data-anchor-id="бодлого-2.97">Бодлого 2.97</h3>
 <p><span class="math inline">\(m\)</span> масстай <span class="math inline">\(M\)</span> материаллаг цэг өөрийг нь <span class="math inline">\(O\)</span> цэг рүү татах <span class="math inline">\(\vec{f}_1\)</span> хүч ба орчны эсэргүүцлийн <span class="math inline">\(\vec{f}_2\)</span> хүчний үйлчлэлээр <span class="math inline">\(OT\)</span> шулуунаар хөдөлнө. <span class="math inline">\(\vec{f}_1\)</span> хүчний хэмжээ материаллаг цэгийн <span class="math inline">\(O\)</span> байрлалаас хазайсан хазайлттай пропорциональ, харин <span class="math inline">\(\vec{f}_2\)</span> хүчний хэмжээ материаллаг цэгийн хурдтай пропорциональ. Материаллаг цэгийн анхны хазайлт <span class="math inline">\(s_0\)</span>, анхны хурд <span class="math inline">\(v_0\)</span> болно. Цэгийн хөдөлгөөний хуулийг ол.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
 <div id="f34" class="book-figure">
-<p><img src="../images/fig-34.png" class="img-fluid" alt="O цэгээс эхэлсэн OT (буюу s) координатын тэнхлэг, түүний нэгж вектор i баруун тийш чиглэсэн. Тэнхлэг дээр s(t) координаттай M цэгт зүүн тийш (O цэг рүү) чиглэсэн f_1 хүч, баруун тийш чиглэсэн f_2 хүч үйлчилж буйг харуулжээ; M-ээс баруун тийш s_0 координаттай M_0 цэг тэмдэглэгдсэн байна." width="368"></p>
+<p><img src="../images/fig-34.png" loading="lazy" alt="O цэгээс эхэлсэн OT (буюу s) координатын тэнхлэг, түүний нэгж вектор i баруун тийш чиглэсэн. Тэнхлэг дээр s(t) координаттай M цэгт зүүн тийш (O цэг рүү) чиглэсэн f_1 хүч, баруун тийш чиглэсэн f_2 хүч үйлчилж буйг харуулжээ; M-ээс баруун тийш s_0 координаттай M_0 цэг тэмдэглэгдсэн байна." width="368" height="90"></p>
 <p><strong>Зураг 34.</strong> Материаллаг цэгт үйлчлэх <span class="math inline">\(\vec{f}_1\)</span>, <span class="math inline">\(\vec{f}_2\)</span> хүч.</p>
 </div>
 <p><strong>Бодолт.</strong> <span class="math inline">\(O\)</span> цэгийг эх болгон авч <span class="math inline">\(Os\)</span> координатын тэнхлэгийг <span class="math inline">\(OT\)</span> шулууны дагуу чиглүүлье (<a href="#f34">Зураг 34</a>). <span class="math inline">\(Os\)</span> координатын тэнхлэгийн нэгж векторыг <span class="math inline">\(\vec{i}\)</span>-ээр, <span class="math inline">\(t\)</span> агшин дахь хөдөлж буй цэгийн координатыг (хазайлтыг) <span class="math inline">\(s = s(t)\)</span>-ээр тэмдэглэе. Тэгвэл <span class="math inline">\(\vec{s} = \vec{s}(t) = s(t)\vec{i}\)</span> нь <span class="math inline">\(M\)</span> цэгийн хазайлтын вектор, <span class="math inline">\(\vec{v} = \vec{v}(t) = \vec{s}'(t) = s'(t)\vec{i} = v(t)\vec{i}\)</span> нь <span class="math inline">\(M\)</span> цэгийн агшин зуурын хурд, <span class="math inline">\(\vec{a} = \vec{a}(t) = \vec{s}''(t) = s''(t)\vec{i} = a(t)\vec{i}\)</span> нь <span class="math inline">\(M\)</span> цэгийн агшин зуурын хурдатгал, <span class="math inline">\(\vec{f}_1 = -k\vec{s}(t) = -ks(t)\vec{i}\)</span> (<span class="math inline">\(k = \operatorname{const} &gt; 0\)</span>) (<span class="math inline">\(\vec{f}_1\)</span> хүч <span class="math inline">\(M\)</span> цэгээс <span class="math inline">\(O\)</span> эх рүү чиглэсэн), <span class="math inline">\(\vec{f}_2 = -b\vec{v}(t) = -bs'(t)\vec{i}\)</span> (<span class="math inline">\(b = \operatorname{const} &gt; 0\)</span>) (орчны эсэргүүцлийн чиглэл цэгийн хурдны чиглэлийн эсрэг).</p>
@@ -1226,7 +1231,7 @@ v(t) = \frac{Cv_0(p + \omega) - 2i_0}{2\omega C}e^{-\frac{1}{2}(p-\omega)(t-t_0)
 <h3 class="unnumbered anchored" data-anchor-id="бодлого-2.100">Бодлого 2.100</h3>
 <p>Урт нарийн хоолой өөртөө перпендикуляр босоо тэнхлэгийг тойрон тогтмол <span class="math inline">\(\omega\)</span> өнцөг хурдаар эргэнэ. Анхны агшинд хоолой дотор тэнхлэгээс <span class="math inline">\(a_0\)</span> зайд <span class="math inline">\(m\)</span> масстай бөмбөлөг байна. Анхны агшинд бөмбөлгийн хоолойтой харьцангуй хурд тэгтэй тэнцүү байсан гэж үзээд бөмбөлгийн хоолойтой харьцангуй хөдөлгөөний хуулийг ол.</p>
 <div id="f35" class="book-figure">
-<p><img src="../images/fig-35.png" class="img-fluid" alt="Нарийн хоолойн дагуу баруун тийш чиглэсэн x координатын тэнхлэг, хоолойн зүүн үзүүрт координатын эх 0. Тэнхлэг дээр a_0 координаттай M_0 (анхны байрлал) ба түүнээс баруун тийш x(t) координаттай M (бөмбөлөг) цэгүүд тэмдэглэгдсэн байна." width="311"></p>
+<p><img src="../images/fig-35.png" loading="lazy" alt="Нарийн хоолойн дагуу баруун тийш чиглэсэн x координатын тэнхлэг, хоолойн зүүн үзүүрт координатын эх 0. Тэнхлэг дээр a_0 координаттай M_0 (анхны байрлал) ба түүнээс баруун тийш x(t) координаттай M (бөмбөлөг) цэгүүд тэмдэглэгдсэн байна." width="311" height="84"></p>
 <p><strong>Зураг 35.</strong> Эргэлдэх хоолой доторх бөмбөлөг.</p>
 </div>
 <p><strong>Бодолт.</strong> <span class="math inline">\(O\)</span> цэгийг эх болгон авч <span class="math inline">\(Ox\)</span> координатын тэнхлэгийг хоолойн тэнхлэг дагуу чиглүүлье (<a href="#f35">Зураг 35</a>). <span class="math inline">\(t\)</span> агшин дахь бөмбөлгийн (<span class="math inline">\(M\)</span> цэгийн) координатыг <span class="math inline">\(x = x(t)\)</span>-ээр тэмдэглэе. Нөхцөл ёсоор бөмбөлөг хоолой дотор үрэлтгүй хөдөлдөг тул түүнд зөвхөн төвөөс зугтаах <span class="math inline">\(f_c = m\omega^2 x\)</span> хүч үйлчилнэ. Иймд харьцангуй хөдөлгөөний хувьд Ньютоны хоёрдугаар хууль ёсоор <span class="math inline">\(mx'' = m\omega^2 x\)</span>, буюу <span id="e13-33"><span class="math display">\[
@@ -1452,13 +1457,60 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  let mathReady = null;
+  function loadMath(url) {
+    if (!mathReady) mathReady = page(url).then(function (doc) {
+      return new Promise(function (ok, no) {
+        const src = doc.querySelector('script[src*="mathjax" i]');
+        if (!src) { no(); return; }
+        const s = document.createElement("script");
+        s.src = src.getAttribute("src");
+        s.onload = function () { MathJax.startup.promise.then(ok, no); };
+        s.onerror = no;
+        document.head.appendChild(s);
+      });
+    });
+    return mathReady;
+  }
+
+  // Бодлого (b…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул агуулгыг дараагийн бодлого, хариу, гарчиг хүртэл цуглуулна.
+  function answerOf(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
+    // Ашигласан номын id нь мөрийн эхний хоосон тэмдэгт дээр байдаг тул бүтэн мөрийг авна
+    if (el.tagName === "SPAN" && !el.textContent.trim()) el = el.closest("li, p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && /^[bh]/.test(id) ? answerOf(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1470,23 +1522,24 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false, open = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: true,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
           loading = true;
           page(url).then(function (doc) {
             const box = preview(doc, id);
-            if (!box) return;
+            if (!box) { if (tapped) location.href = a.href; return; }
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
-          }).catch(function () {}).finally(function () { loading = false; });
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () { if (tapped) location.href = a.href; }).finally(function () { loading = false; });
         }
         return false;
       },
@@ -1495,8 +1548,18 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (raw && (!window.MathJax || !MathJax.typeset)) {
+          // Өөрөө томьёогүй хуудсанд MathJax ачаалагдаагүй байдаг: эх хуудсынх нь хаягаар ачаална
+          loadMath(url).then(function () { return MathJax.typesetPromise([tip.popper]); }).then(done).catch(done);
+          return;
+        }
+        if (!raw) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1504,6 +1567,14 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (answer) a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: эхний хүрэлтээр цонх нээгдэнэ, цонх нээлттэй үед дахин хүрвэл тэр газар руу очно
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; open = tip.state.isShown; });
+    a.addEventListener("click", function (e) {
+      if (!tapped || open) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

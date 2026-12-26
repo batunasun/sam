@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1080,7 +1085,7 @@ e^{x - ut} = 2(t - 2) \pm 2\sqrt{(t - 2)^2 - 4} = 2(t - 2) \pm 2\sqrt{t^2 - 4t}
 \]</span> гадаргуу дээр тэгтэй тэнцдэгийг харна.</p>
 <p>Иймд <span class="math inline">\(t \geqslant 4\)</span> үед дээрх Кошийн бодлогын гөлгөр шийд оршихгүй. Энэ агшнаас эхлэн орчин дахь бөөмс мөргөлддөг. Инерцээр хөдлөх, өөрөөр хэлбэл бөөмсийн хооронд харилцан үйлчлэл байхгүй гэсэн физик нөхцөл нь бодит бус болж, түүнийг өөр физик нөхцөлөөр — мөргөлдөөний шинж чанарын тайлбараар солих ёстой. Ингэж <strong>цохилтын долгион</strong> — <a href="#f82">Зураг 82</a>-т дүрсэлсэн хэлбэрийн, тасралтын гадна тэгшитгэлийг хангаж, тасралт дээр нэмэлт нөхцөлүүдэд захирагддаг функцүүд үүсдэг.</p>
 <div id="f82" class="book-figure">
-<p><img src="../images/fig-82.png" class="img-fluid" alt="Хэвтээ x тэнхлэг, босоо u тэнхлэг ба координатын 0 эх бүхий хавтгайд t ≥ 4 үед «эвдэрч нугарсан» олон утгат S-хэлбэртэй муруйг (цохилтын долгионы профилийг) дүрсэлжээ: x → -∞ үед муруйн дээд салаа эерэг тогтмол утгаас дээрээс дөхөж, баруун тийш нугарч буцаад зүүн тийш эргэсний дараа дахин баруун тийш эргэн x → +∞ үед x тэнхлэг рүү (тэг рүү) дөхнө." width="369"></p>
+<p><img src="../images/fig-82.png" loading="lazy" alt="Хэвтээ x тэнхлэг, босоо u тэнхлэг ба координатын 0 эх бүхий хавтгайд t ≥ 4 үед «эвдэрч нугарсан» олон утгат S-хэлбэртэй муруйг (цохилтын долгионы профилийг) дүрсэлжээ: x → -∞ үед муруйн дээд салаа эерэг тогтмол утгаас дээрээс дөхөж, баруун тийш нугарч буцаад зүүн тийш эргэсний дараа дахин баруун тийш эргэн x → +∞ үед x тэнхлэг рүү (тэг рүү) дөхнө." width="369" height="201"></p>
 <p><strong>Зураг 82.</strong> Цохилтын долгион: олон утгат болсон <span class="math inline">\(u\)</span> профиль.</p>
 </div>
 </section>
@@ -1089,31 +1094,31 @@ e^{x - ut} = 2(t - 2) \pm 2\sqrt{(t - 2)^2 - 4} = 2(t - 2) \pm 2\sqrt{t^2 - 4t}
 <section id="sA-problems" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="sA-problems">Бие даан бодох бодлогууд</h2>
 <div class="to-ans">
-<p>Дугаар дээр дарвал <a href="../chapters/ans-A.html">бодлогын хариу</a> руу очно. Холбоосгүй дугаартай бодлогын хариуг эх номд өгөөгүй.</p>
+<p>Бодлогын ард байгаа «Хариу» дээр хулгана аваачихад (утсанд хүрэхэд) тухайн бодлогын хариу цонхонд гарна; дарвал (утсанд дахин хүрвэл) <a href="../chapters/ans-A.html">хариуны хуудас</a> руу очно. «Хариу» товчгүй бодлогод эх номд хариу өгөөгүй.</p>
 </div>
 <p>Тэгшитгэлүүдийг бод:</p>
 <ol type="1">
-<li><span class="math inline">\(y\dfrac{\partial u}{\partial x} - x\dfrac{\partial u}{\partial y} = 0\)</span>.</li>
-<li><span class="math inline">\(x\dfrac{\partial u}{\partial x} + y\dfrac{\partial u}{\partial y} + z\dfrac{\partial u}{\partial z} = 0\)</span>.</li>
-<li><span class="math inline">\(y\dfrac{\partial u}{\partial x} + x\dfrac{\partial u}{\partial y} = x^2 + y^2\)</span>.</li>
-<li><span class="math inline">\(xy\dfrac{\partial u}{\partial x} - y^2\dfrac{\partial u}{\partial y} = x^2\)</span>.</li>
-<li><span class="math inline">\(\dfrac{\partial u}{\partial x} + 2\dfrac{\partial u}{\partial y} + \dfrac{\partial u}{\partial z} = xyz\)</span>.</li>
-<li><span class="math inline">\(\dfrac{1}{x}\dfrac{\partial u}{\partial x} + \dfrac{1}{y}\dfrac{\partial u}{\partial y} = \dfrac{u}{y^2}\)</span>.</li>
-<li><span class="math inline">\(xy\dfrac{\partial u}{\partial x} + (x - 2u)\dfrac{\partial u}{\partial y} = yu\)</span>.</li>
+<li><span class="math inline">\(y\dfrac{\partial u}{\partial x} - x\dfrac{\partial u}{\partial y} = 0\)</span>. <a href="../chapters/ans-A.html#aA-1" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(x\dfrac{\partial u}{\partial x} + y\dfrac{\partial u}{\partial y} + z\dfrac{\partial u}{\partial z} = 0\)</span>. <a href="../chapters/ans-A.html#aA-2" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(y\dfrac{\partial u}{\partial x} + x\dfrac{\partial u}{\partial y} = x^2 + y^2\)</span>. <a href="../chapters/ans-A.html#aA-3" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(xy\dfrac{\partial u}{\partial x} - y^2\dfrac{\partial u}{\partial y} = x^2\)</span>. <a href="../chapters/ans-A.html#aA-4" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(\dfrac{\partial u}{\partial x} + 2\dfrac{\partial u}{\partial y} + \dfrac{\partial u}{\partial z} = xyz\)</span>. <a href="../chapters/ans-A.html#aA-5" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(\dfrac{1}{x}\dfrac{\partial u}{\partial x} + \dfrac{1}{y}\dfrac{\partial u}{\partial y} = \dfrac{u}{y^2}\)</span>. <a href="../chapters/ans-A.html#aA-6" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(xy\dfrac{\partial u}{\partial x} + (x - 2u)\dfrac{\partial u}{\partial y} = yu\)</span>. <a href="../chapters/ans-A.html#aA-7" class="ans-btn">Хариу</a></li>
 </ol>
 <p>Дараах тэгшитгэлүүдийн заасан нөхцөлүүдийг хангах шийдүүдийг ол:</p>
 <ol start="8" type="1">
-<li><span class="math inline">\((x - 2e^y)\dfrac{\partial u}{\partial x} - \dfrac{\partial u}{\partial y} = 0, \quad u(x, 0) = x\)</span>.</li>
-<li><span class="math inline">\(\dfrac{\partial u}{\partial x} + \dfrac{\partial u}{\partial y} + 2\dfrac{\partial u}{\partial z} = 0, \quad u(x, 1, z) = xz\)</span>.</li>
-<li><span class="math inline">\(xy\dfrac{\partial u}{\partial x} + x^2\dfrac{\partial u}{\partial y} = y, \quad u(x, 0) = x^2\)</span>.</li>
-<li><span class="math inline">\(x\dfrac{\partial u}{\partial x} - y\dfrac{\partial u}{\partial y} = x - y, \quad u(1, y) = y + e^y\)</span>.</li>
-<li><span class="math inline">\(x^2\dfrac{\partial u}{\partial x} - xy\dfrac{\partial u}{\partial y} = x^2, \quad u(x, x) = 1 + \dfrac{x}{3}\)</span>.</li>
-<li><span class="math inline">\(y\dfrac{\partial u}{\partial x} - x\dfrac{\partial u}{\partial y} = y^2 - x^2, \quad u\big|_{xy=1} = \dfrac{y^2}{1 + y^4}\)</span>.</li>
-<li><span class="math inline">\(x\dfrac{\partial u}{\partial x} + y\dfrac{\partial u}{\partial y} = u - xy, \quad u(x, 2) = 1 + x^2\)</span>.</li>
-<li><span class="math inline">\(x\dfrac{\partial u}{\partial x} + 2y\dfrac{\partial u}{\partial y} + 3z\dfrac{\partial u}{\partial z} = 4u, \quad u(x, x, z) = z\)</span>.</li>
-<li><span class="math inline">\(x = y\)</span>, <span class="math inline">\(z = 1\)</span> шулууныг дайран өнгөрдөг бөгөөд <span class="math inline">\(x^2 + y^2 + z^2 = Cy\)</span> гадаргуунуудад ортогонал гадаргууг ол.</li>
-<li><span class="math inline">\(y = Cx\)</span> хавтгайнуудын бүлийн ортогонал траекториудыг ол.</li>
-<li>Орой нь өгөгдсөн <span class="math inline">\((x_0; y_0; z_0)\)</span> цэг дээр байрлах бүх конусан гадаргуунуудын хангах тухайн уламжлалт тэгшитгэлийг зохиож, түүнийг бод.</li>
+<li><span class="math inline">\((x - 2e^y)\dfrac{\partial u}{\partial x} - \dfrac{\partial u}{\partial y} = 0, \quad u(x, 0) = x\)</span>. <a href="../chapters/ans-A.html#aA-8" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(\dfrac{\partial u}{\partial x} + \dfrac{\partial u}{\partial y} + 2\dfrac{\partial u}{\partial z} = 0, \quad u(x, 1, z) = xz\)</span>. <a href="../chapters/ans-A.html#aA-9" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(xy\dfrac{\partial u}{\partial x} + x^2\dfrac{\partial u}{\partial y} = y, \quad u(x, 0) = x^2\)</span>. <a href="../chapters/ans-A.html#aA-10" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(x\dfrac{\partial u}{\partial x} - y\dfrac{\partial u}{\partial y} = x - y, \quad u(1, y) = y + e^y\)</span>. <a href="../chapters/ans-A.html#aA-11" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(x^2\dfrac{\partial u}{\partial x} - xy\dfrac{\partial u}{\partial y} = x^2, \quad u(x, x) = 1 + \dfrac{x}{3}\)</span>. <a href="../chapters/ans-A.html#aA-12" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(y\dfrac{\partial u}{\partial x} - x\dfrac{\partial u}{\partial y} = y^2 - x^2, \quad u\big|_{xy=1} = \dfrac{y^2}{1 + y^4}\)</span>. <a href="../chapters/ans-A.html#aA-13" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(x\dfrac{\partial u}{\partial x} + y\dfrac{\partial u}{\partial y} = u - xy, \quad u(x, 2) = 1 + x^2\)</span>. <a href="../chapters/ans-A.html#aA-14" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(x\dfrac{\partial u}{\partial x} + 2y\dfrac{\partial u}{\partial y} + 3z\dfrac{\partial u}{\partial z} = 4u, \quad u(x, x, z) = z\)</span>. <a href="../chapters/ans-A.html#aA-15" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(x = y\)</span>, <span class="math inline">\(z = 1\)</span> шулууныг дайран өнгөрдөг бөгөөд <span class="math inline">\(x^2 + y^2 + z^2 = Cy\)</span> гадаргуунуудад ортогонал гадаргууг ол. <a href="../chapters/ans-A.html#aA-16" class="ans-btn">Хариу</a></li>
+<li><span class="math inline">\(y = Cx\)</span> хавтгайнуудын бүлийн ортогонал траекториудыг ол. <a href="../chapters/ans-A.html#aA-17" class="ans-btn">Хариу</a></li>
+<li>Орой нь өгөгдсөн <span class="math inline">\((x_0; y_0; z_0)\)</span> цэг дээр байрлах бүх конусан гадаргуунуудын хангах тухайн уламжлалт тэгшитгэлийг зохиож, түүнийг бод. <a href="../chapters/ans-A.html#aA-18" class="ans-btn">Хариу</a></li>
 </ol>
 
 
@@ -1156,13 +1161,60 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  let mathReady = null;
+  function loadMath(url) {
+    if (!mathReady) mathReady = page(url).then(function (doc) {
+      return new Promise(function (ok, no) {
+        const src = doc.querySelector('script[src*="mathjax" i]');
+        if (!src) { no(); return; }
+        const s = document.createElement("script");
+        s.src = src.getAttribute("src");
+        s.onload = function () { MathJax.startup.promise.then(ok, no); };
+        s.onerror = no;
+        document.head.appendChild(s);
+      });
+    });
+    return mathReady;
+  }
+
+  // Бодлого (b…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул агуулгыг дараагийн бодлого, хариу, гарчиг хүртэл цуглуулна.
+  function answerOf(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
+    // Ашигласан номын id нь мөрийн эхний хоосон тэмдэгт дээр байдаг тул бүтэн мөрийг авна
+    if (el.tagName === "SPAN" && !el.textContent.trim()) el = el.closest("li, p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && /^[bh]/.test(id) ? answerOf(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1174,23 +1226,24 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false, open = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: true,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
           loading = true;
           page(url).then(function (doc) {
             const box = preview(doc, id);
-            if (!box) return;
+            if (!box) { if (tapped) location.href = a.href; return; }
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
-          }).catch(function () {}).finally(function () { loading = false; });
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () { if (tapped) location.href = a.href; }).finally(function () { loading = false; });
         }
         return false;
       },
@@ -1199,8 +1252,18 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (raw && (!window.MathJax || !MathJax.typeset)) {
+          // Өөрөө томьёогүй хуудсанд MathJax ачаалагдаагүй байдаг: эх хуудсынх нь хаягаар ачаална
+          loadMath(url).then(function () { return MathJax.typesetPromise([tip.popper]); }).then(done).catch(done);
+          return;
+        }
+        if (!raw) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1208,6 +1271,14 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (answer) a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: эхний хүрэлтээр цонх нээгдэнэ, цонх нээлттэй үед дахин хүрвэл тэр газар руу очно
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; open = tip.state.isShown; });
+    a.addEventListener("click", function (e) {
+      if (!tapped || open) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

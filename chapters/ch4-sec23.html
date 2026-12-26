@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -992,7 +997,7 @@ y &amp;= C_1 e^t + 3C_3 e^{3t} + t, \quad z = C_2 e^{2t} - C_3 e^{3t}
 <h3 class="unnumbered anchored" data-anchor-id="бодлого-4.59">Бодлого 4.59</h3>
 <p>Биетийг хэвтээ хавтгайд <span class="math inline">\(\alpha\)</span> өнцгөөр <span class="math inline">\(v_0\)</span> анхны хурдтай шидэв. Агаарын эсэргүүцлийг хөдөлгөөний хурдтай пропорциональ гэж үзээд хөдөлгөөний хугацаанаас хамаарах хууль болон биетийн хөдөлгөөний траекторийг ол.</p>
 <div id="f43" class="book-figure">
-<p><img src="../images/fig-43.png" class="img-fluid" alt="xOy тэгш өнцөгт координатын хавтгай: Ox хэвтээ тэнхлэг баруун тийш, Oy босоо тэнхлэг дээш чиглэсэн, координатын эх O. O цэгээс эхэлсэн биетийн хөдөлгөөний нуман траектори дээш баруун тийш гарсан ба O цэгт муруйд шүргэсэн v_0 анхны хурдны вектор Ox тэнхлэгтэй α өнцөг үүсгэнэ. Муруйн нэг цэг дээр эгц доош чиглэсэн P = m g хүндийн хүчний вектор болон муруйг дагаж хөдөлгөөний эсрэг чиглэсэн Q агаарын эсэргүүцлийн хүчний векторыг дүрсэлсэн байна." width="298"></p>
+<p><img src="../images/fig-43.png" loading="lazy" alt="xOy тэгш өнцөгт координатын хавтгай: Ox хэвтээ тэнхлэг баруун тийш, Oy босоо тэнхлэг дээш чиглэсэн, координатын эх O. O цэгээс эхэлсэн биетийн хөдөлгөөний нуман траектори дээш баруун тийш гарсан ба O цэгт муруйд шүргэсэн v_0 анхны хурдны вектор Ox тэнхлэгтэй α өнцөг үүсгэнэ. Муруйн нэг цэг дээр эгц доош чиглэсэн P = m g хүндийн хүчний вектор болон муруйг дагаж хөдөлгөөний эсрэг чиглэсэн Q агаарын эсэргүүцлийн хүчний векторыг дүрсэлсэн байна." width="298" height="213"></p>
 <p><strong>Зураг 43.</strong> Өнцөг үүсгэн шидсэн биед үйлчлэх хүчнүүд.</p>
 </div>
 <p><strong>Бодолт.</strong> Биет <span class="math inline">\(xOy\)</span> хавтгайд хөдөлж байг; энд <span class="math inline">\(Ox\)</span> нь хэвтээ, <span class="math inline">\(Oy\)</span> нь босоо шулуун (<a href="#f43">Зураг 43</a>). Координатын эхээр биетийн хөдөлгөөн эхэлсэн <span class="math inline">\(O\)</span> цэгийг авъя. Биетийн <span class="math inline">\(m\)</span> масс нэг цэгт төвлөрсөн гэж үзье. Биед хоёр хүч үйлчилнэ: доош чиглэсэн биетийн хүндийн хүч <span class="math inline">\(\vec{P} = m\vec{g}\)</span> болон хөдөлгөөний хурдны векторын эсрэг чиглэсэн агаарын эсэргүүцлийн хүч <span class="math inline">\(\vec{Q} = -km\vec{v}\)</span>. Ньютоны хоёрдугаар хуулийн дагуу биетийн хөдөлгөөний тэгшитгэлүүдийг бичье: <span class="math display">\[
@@ -1014,7 +1019,7 @@ x = \frac{p}{k}\left(1 - e^{-kt}\right), \quad y = \frac{1}{k}\left(\frac{g}{k} 
 \left(\frac{g}{k} + q\right)e^{-k\tau} - \frac{g}{k} = 0, \quad \text{өөрөөр хэлбэл} \quad \tau = \frac{1}{k}\ln\left(1 + \frac{qk}{g}\right)
 \]</span> тэгшитгэлийг хангана.<a href="#fn17" class="footnote-ref" id="fnref17" role="doc-noteref"><sup>17</sup></a></p>
 <div id="f44" class="book-figure">
-<p><img src="../images/fig-44.png" class="img-fluid" alt="xOy координатын хавтгай дахь биетийн хөдөлгөөний траектори. O цэгээс v_0 анхны хурдтай, Ox тэнхлэгтэй α өнцгөөр гарсан муруй хамгийн их өндрийн M цэгт хүрээд (M-ээс Ox тэнхлэг рүү босоо тасархай шулуун буулгасан), дараа нь доошилж x = (p)/(k) босоо тасархай асимптот руу ойртон уруудна." width="379"></p>
+<p><img src="../images/fig-44.png" loading="lazy" alt="xOy координатын хавтгай дахь биетийн хөдөлгөөний траектори. O цэгээс v_0 анхны хурдтай, Ox тэнхлэгтэй α өнцгөөр гарсан муруй хамгийн их өндрийн M цэгт хүрээд (M-ээс Ox тэнхлэг рүү босоо тасархай шулуун буулгасан), дараа нь доошилж x = (p)/(k) босоо тасархай асимптот руу ойртон уруудна." width="379" height="284"></p>
 <p><strong>Зураг 44.</strong> Биетийн хөдөлгөөний траектори ба <span class="math inline">\(x = \dfrac{p}{k}\)</span> босоо асимптот.</p>
 </div>
 <p>Энэ <span class="math inline">\(\tau\)</span> агшинд траектори нь хамгийн их өндрийн <span class="math inline">\(M\)</span> цэгтээ хүрч (<a href="#f44">Зураг 44</a>), улмаар доошилж <span class="math inline">\(x = \dfrac{p}{k}\)</span> босоо асимптот руу дөхнө. <a href="#e23-10">(10)</a> тэгшитгэлүүдээс <span class="math inline">\(t\)</span> үл хамаарах хувьсагчийг зайлуулан биетийн хөдөлгөөний траекторийн тэгшитгэлийг олъё: <span class="math display">\[
@@ -1101,7 +1106,7 @@ x = \frac{eE}{2mv_0^2\sin^2\varphi}y^2 + y\operatorname{ctg}\varphi.
 <h3 class="unnumbered anchored" data-anchor-id="бодлого-4.63-хэлбэлзэл-бөхөөх-бодлого">Бодлого 4.63 (Хэлбэлзэл бөхөөх бодлого)</h3>
 <p>Пүршинд дүүжлэгдсэн <span class="math inline">\(m_2\)</span> масстай биед (<a href="#f45">Зураг 45</a>) босоо чиглэлд <span class="math inline">\(f = u\sin\nu t\)</span> өдөөх хүч үйлчилж байна. Энэ биетийн хэлбэлзлийн далайцыг багасгахын тулд түүнд мөн пүршээр өөр <span class="math inline">\(m_1\)</span> масстай биет бэхлэв. <span class="math inline">\(m_2\)</span> масстай биет <span class="math inline">\(f\)</span> албадах хүчний <span class="math inline">\(\nu\)</span> давтамжтай хэлбэлзэл хийхгүйн тулд хоёр дахь биетийн <span class="math inline">\(m_1\)</span> масс болон түүний бэхлэгдсэн пүршний харимхайн коэффициент ямар байх ёстой вэ?</p>
 <div id="f45" class="book-figure">
-<p><img src="../images/fig-45.png" class="img-fluid" alt="Хэлбэлзэл бөхөөх механик систем: дээд талын зураасласан бэхэлгээсээс босоо пүршинд m_2 масстай биет дүүжлэгджээ. m_2 биетийн доор өөр нэг босоо пүршээр m_1 масстай биет бэхлэгдсэн байна. Тэнцвэрийн байрлалаас доош чиглэсэн босоо шилжилтүүдийг m_2 биетийн хувьд y, m_1 биетийн хувьд x гэж хэвтээ зааглагч зураас ба сумтай хэмжээсээр тэмдэглэжээ." width="230"></p>
+<p><img src="../images/fig-45.png" loading="lazy" alt="Хэлбэлзэл бөхөөх механик систем: дээд талын зураасласан бэхэлгээсээс босоо пүршинд m_2 масстай биет дүүжлэгджээ. m_2 биетийн доор өөр нэг босоо пүршээр m_1 масстай биет бэхлэгдсэн байна. Тэнцвэрийн байрлалаас доош чиглэсэн босоо шилжилтүүдийг m_2 биетийн хувьд y, m_1 биетийн хувьд x гэж хэвтээ зааглагч зураас ба сумтай хэмжээсээр тэмдэглэжээ." width="230" height="491"></p>
 <p><strong>Зураг 45.</strong> Хэлбэлзэл бөхөөх бодлогын хоёр масст систем.</p>
 </div>
 <p><strong>Бодолт.</strong> Эхний байрлалаар энэ хоёр биетийн тэнцвэрийн байрлалыг авъя. Хэлбэлзлийн үед эдгээр биетүүдийн хүндийн төвүүдийн босоо шилжилтийг <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ээр тэмдэглэе. Хоёр биед үйлчилж буй харимхайн хүчнүүдийг харгалзан <span class="math inline">\(F_1\)</span> ба <span class="math inline">\(F_2\)</span> гэж тэмдэглэе. Гукийн хуулиар <span class="math inline">\(F_1 = k_1(x - y)\)</span>, <span class="math inline">\(F_2 = k_2 y\)</span> байх ба энд <span class="math inline">\(k_1, k_2\)</span> нь пүршнүүдийн харимхайн коэффициентүүд (доод пүршний суналт нь түүний үзүүрүүдийн шилжилтийн <span class="math inline">\(x - y\)</span> ялгавартай тэнцүү).<a href="#fn22" class="footnote-ref" id="fnref22" role="doc-noteref"><sup>22</sup></a></p>
@@ -1197,13 +1202,60 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  let mathReady = null;
+  function loadMath(url) {
+    if (!mathReady) mathReady = page(url).then(function (doc) {
+      return new Promise(function (ok, no) {
+        const src = doc.querySelector('script[src*="mathjax" i]');
+        if (!src) { no(); return; }
+        const s = document.createElement("script");
+        s.src = src.getAttribute("src");
+        s.onload = function () { MathJax.startup.promise.then(ok, no); };
+        s.onerror = no;
+        document.head.appendChild(s);
+      });
+    });
+    return mathReady;
+  }
+
+  // Бодлого (b…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул агуулгыг дараагийн бодлого, хариу, гарчиг хүртэл цуглуулна.
+  function answerOf(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
+    // Ашигласан номын id нь мөрийн эхний хоосон тэмдэгт дээр байдаг тул бүтэн мөрийг авна
+    if (el.tagName === "SPAN" && !el.textContent.trim()) el = el.closest("li, p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && /^[bh]/.test(id) ? answerOf(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1215,23 +1267,24 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false, open = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: true,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
           loading = true;
           page(url).then(function (doc) {
             const box = preview(doc, id);
-            if (!box) return;
+            if (!box) { if (tapped) location.href = a.href; return; }
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
-          }).catch(function () {}).finally(function () { loading = false; });
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () { if (tapped) location.href = a.href; }).finally(function () { loading = false; });
         }
         return false;
       },
@@ -1240,8 +1293,18 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (raw && (!window.MathJax || !MathJax.typeset)) {
+          // Өөрөө томьёогүй хуудсанд MathJax ачаалагдаагүй байдаг: эх хуудсынх нь хаягаар ачаална
+          loadMath(url).then(function () { return MathJax.typesetPromise([tip.popper]); }).then(done).catch(done);
+          return;
+        }
+        if (!raw) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1249,6 +1312,14 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (answer) a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: эхний хүрэлтээр цонх нээгдэнэ, цонх нээлттэй үед дахин хүрвэл тэр газар руу очно
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; open = tip.state.isShown; });
+    a.addEventListener("click", function (e) {
+      if (!tapped || open) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

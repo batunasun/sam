@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -943,7 +948,7 @@ y = \varphi(x) = \begin{cases}
 \end{cases}
 \]</span> хэлбэрийн бүх функц нь <span class="math inline">\([0; \infty)\)</span> завсарт тодорхойлогдсон шийд болно (<a href="#f23">Зураг 23</a>). Ийнхүү анхны Кошийн бодлого нь төгсгөлгүй олон шийдтэй.</p>
 <div id="f23" class="book-figure">
-<p><img src="../images/fig-23.png" class="img-fluid" alt="Координатын x, y тэнхлэг, эх цэг 0. Эхний мөчид (0; 0) цэгээс эхлэн огцом өгсөх y = x^3 муруй, мөн x in [0, c_0] хэрчим дээр x-тэнхлэгтэй давхцаж байгаад c_0 цэгээс (зураг дээр C_0 гэж тэмдэглэсэн) дээшээ (x - c_0)^3 хуулиар салбарлан өсөх y = φ(x) муруйг дүрсэлсэн байна." width="290"></p>
+<p><img src="../images/fig-23.png" loading="lazy" alt="Координатын x, y тэнхлэг, эх цэг 0. Эхний мөчид (0; 0) цэгээс эхлэн огцом өгсөх y = x^3 муруй, мөн x in [0, c_0] хэрчим дээр x-тэнхлэгтэй давхцаж байгаад c_0 цэгээс (зураг дээр C_0 гэж тэмдэглэсэн) дээшээ (x - c_0)^3 хуулиар салбарлан өсөх y = φ(x) муруйг дүрсэлсэн байна." width="290" height="220"></p>
 <p><strong>Зураг 23.</strong> Кошийн нэг бодлогын <span class="math inline">\(y = x^3\)</span> ба <span class="math inline">\(y = \varphi(x)\)</span> шийдүүд.</p>
 </div>
 </section>
@@ -962,7 +967,7 @@ z^{-1/3}\,dz = \frac{3}{2}\,dx, \quad \int z^{-1/3}\,dz = \frac{3}{2}\int dx;
 \]</span></p>
 <p><span class="math inline">\(x = x_0\)</span> үед <span class="math inline">\(z(x_0) = 0\)</span> нөхцөлийг <a href="#e7-3">(3)</a> тэгшитгэлийн ядаж хоёр шийд хангана: <span class="math inline">\(z = 0\)</span> ба <span class="math inline">\(z = (x - x_0)^{3/2}\)</span>. Тиймээс <span class="math inline">\(z = 0\)</span> нь <a href="#e7-3">(3)</a> тэгшитгэлийн онцгой шийд юм. <span class="math inline">\(y - x = z\)</span> орлуулгыг тооцвол <span class="math inline">\(y = x\)</span> функц нь анхны тэгшитгэлийн онцгой шийд болно. Энэ тэгшитгэлийн үлдсэн шийдүүд нь <span class="math inline">\(y = x + (x - c)^{3/2}\)</span> томьёогоор тодорхойлогдоно. Тэдгээрийн графикийг <a href="#f24">Зураг 24</a>-т дүрсэлсэн байна.</p>
 <div id="f24" class="book-figure">
-<p><img src="../images/fig-24.png" class="img-fluid" alt="Координатын x, y тэнхлэг, эх цэг 0. Эх цэгийг дайрсан y = x шулуун (онцгой интеграл муруй). y = x шулууны цэг бүр дээр түүнийг шүргэн гарч, дээд талд нь баруун-дээш огцом өгсөн муруйх, доод талд нь (зураг дээр) зүүн-доош огцом уруудан муруйх интеграл муруйнуудын бүлийг дүрсэлсэн байна." width="356"></p>
+<p><img src="../images/fig-24.png" loading="lazy" alt="Координатын x, y тэнхлэг, эх цэг 0. Эх цэгийг дайрсан y = x шулуун (онцгой интеграл муруй). y = x шулууны цэг бүр дээр түүнийг шүргэн гарч, дээд талд нь баруун-дээш огцом өгсөн муруйх, доод талд нь (зураг дээр) зүүн-доош огцом уруудан муруйх интеграл муруйнуудын бүлийг дүрсэлсэн байна." width="356" height="355"></p>
 <p><strong>Зураг 24.</strong> <span class="math inline">\(\dfrac{dy}{dx} = 1 + \dfrac{3}{2}(y - x)^{1/3}\)</span> тэгшитгэлийн интеграл муруйнууд; <span class="math inline">\(y = x\)</span> нь онцгой шийд.</p>
 </div>
 </section>
@@ -1003,7 +1008,7 @@ x - x_0 = \int_{y_0}^{\varphi(x)} \frac{dy}{f(y)}
 \]</span> интегралууд сарнидгийг батлахад төвөггүй бөгөөд энэ нь <span class="math inline">\(y = \pm 1\)</span> шулуунуудын цэгүүдэд шийдүүдийн цор ганц байх чанар алдагдахгүйг харуулна.</p>
 <p>Мөн <span class="math inline">\((-1, 0)\)</span> ба <span class="math inline">\((0, 1)\)</span> завсруудад <span class="math inline">\(y^{2/3}(y^2 - 1) &lt; 0\)</span>, харин <span class="math inline">\((-\infty, -1)\)</span> ба <span class="math inline">\((1, +\infty)\)</span> завсруудад <span class="math inline">\(y^{2/3}(y^2 - 1) &gt; 0\)</span> болохыг тооцвол өгөгдсөн тэгшитгэлийн интеграл муруйнуудын төлөвийг схемчлэн харуулахад хялбар (<a href="#f25">Зураг 25</a>).</p>
 <div id="f25" class="book-figure">
-<p><img src="../images/fig-25.png" class="wide img-fluid" alt="Координатын x, y тэнхлэг, эх цэг 0. y = 1, y = 0 (x-тэнхлэг), y = -1 гэсэн гурван хэвтээ шулуун. y > 1 мужид зүүн талдаа y = 1-д асимптотоор ойртож баруун тийш дээш өсөх муруйнууд; 0 < y < 1 зурваст зүүн талдаа y = 1-д асимптотоор ойртож, буурсаар төгсгөлөг цэгүүдэд y = 0 шулуунтай хэвтээ шүргэлтээр нийлэх муруйнууд; -1 < y < 0 зурваст y = 0 шулуунаас төгсгөлөг цэгүүдэд хэвтээ шүргэлтээр салж буурсаар баруун талдаа y = -1-д асимптотоор ойртох муруйнууд; y < -1 мужид зүүн талдаа -∞-ээс ирж өссөөр баруун талдаа y = -1-д асимптотоор ойртох муруйнуудыг дүрсэлсэн байна." width="462"></p>
+<p><img src="../images/fig-25.png" class="wide" loading="lazy" alt="Координатын x, y тэнхлэг, эх цэг 0. y = 1, y = 0 (x-тэнхлэг), y = -1 гэсэн гурван хэвтээ шулуун. y > 1 мужид зүүн талдаа y = 1-д асимптотоор ойртож баруун тийш дээш өсөх муруйнууд; 0 < y < 1 зурваст зүүн талдаа y = 1-д асимптотоор ойртож, буурсаар төгсгөлөг цэгүүдэд y = 0 шулуунтай хэвтээ шүргэлтээр нийлэх муруйнууд; -1 < y < 0 зурваст y = 0 шулуунаас төгсгөлөг цэгүүдэд хэвтээ шүргэлтээр салж буурсаар баруун талдаа y = -1-д асимптотоор ойртох муруйнууд; y < -1 мужид зүүн талдаа -∞-ээс ирж өссөөр баруун талдаа y = -1-д асимптотоор ойртох муруйнуудыг дүрсэлсэн байна." width="462" height="407"></p>
 <p><strong>Зураг 25.</strong> Бодлого 1.115-ын тэгшитгэлийн интеграл муруйнууд.</p>
 </div>
 </section>
@@ -1013,7 +1018,7 @@ x - x_0 = \int_{y_0}^{\varphi(x)} \frac{dy}{f(y)}
 <h3 class="unnumbered anchored" data-anchor-id="бодлого-1.116">Бодлого 1.116</h3>
 <p><span class="math inline">\(f(x, y)\)</span> функц нь <span class="math inline">\(\Pi = \{(x; y) \mid 0 \leqslant x \leqslant a,\; |y - y_0| \leqslant b\}\)</span> тэгш өнцөгтөд тодорхойлогдсон бөгөөд тасралтгүй, харин <span class="math inline">\(y = \varphi_1(x)\)</span> ба <span class="math inline">\(y = \varphi_2(x)\)</span> нь <span class="math inline">\(\dfrac{dy}{dx} = f(x, y)\)</span>, <span class="math inline">\(y(0) = y_0\)</span> Кошийн бодлогын <span class="math inline">\([0, h]\)</span>, <span class="math inline">\(h &lt; a\)</span> завсар дахь шийдүүд байг. <span class="math inline">\(\varphi_1(h) = y_1\)</span>, <span class="math inline">\(\varphi_2(h) = y_2\)</span> гэе (тодорхой байхын тулд <span class="math inline">\(y_1 &lt; y_2\)</span> байг).</p>
 <div id="f26" class="book-figure">
-<p><img src="../images/fig-26.png" class="img-fluid" alt="Координатын x, y тэнхлэг, эх цэг 0, x-тэнхлэг дээр tau, h, a цэгүүд. y-тэнхлэгийн (0; y_0) цэгээс гарсан доод y = φ_1(x) (төгсгөл нь x = h үед y_1) ба дээд y = φ_2(x) (төгсгөл нь x = h үед y_2) гэсэн хоёр интеграл муруй. x = h шулуун дээрх y_1 ба y_2-ийн хооронд орших y^ цэгээс зүүн тийш үргэлжилж, x = tau үед y = φ_1(x) муруйтай огтлолцох y = psi(x) муруйг дүрсэлсэн байна." width="300"></p>
+<p><img src="../images/fig-26.png" loading="lazy" alt="Координатын x, y тэнхлэг, эх цэг 0, x-тэнхлэг дээр tau, h, a цэгүүд. y-тэнхлэгийн (0; y_0) цэгээс гарсан доод y = φ_1(x) (төгсгөл нь x = h үед y_1) ба дээд y = φ_2(x) (төгсгөл нь x = h үед y_2) гэсэн хоёр интеграл муруй. x = h шулуун дээрх y_1 ба y_2-ийн хооронд орших y^ цэгээс зүүн тийш үргэлжилж, x = tau үед y = φ_1(x) муруйтай огтлолцох y = psi(x) муруйг дүрсэлсэн байна." width="300" height="234"></p>
 <p><strong>Зураг 26.</strong> <span class="math inline">\(y = \varphi_1(x)\)</span> ба <span class="math inline">\(y = \varphi_2(x)\)</span> шийдүүдийн хооронд дайрах шийд.</p>
 </div>
 <p>Дурын <span class="math inline">\(y^* \in (y_1; y_2)\)</span>-ийн хувьд <span class="math inline">\(\varphi(h) = y^*\)</span> байх уг Кошийн бодлогын <span class="math inline">\(y = \varphi(x)\)</span> шийд оршдог болохыг батал.</p>
@@ -1069,13 +1074,60 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  let mathReady = null;
+  function loadMath(url) {
+    if (!mathReady) mathReady = page(url).then(function (doc) {
+      return new Promise(function (ok, no) {
+        const src = doc.querySelector('script[src*="mathjax" i]');
+        if (!src) { no(); return; }
+        const s = document.createElement("script");
+        s.src = src.getAttribute("src");
+        s.onload = function () { MathJax.startup.promise.then(ok, no); };
+        s.onerror = no;
+        document.head.appendChild(s);
+      });
+    });
+    return mathReady;
+  }
+
+  // Бодлого (b…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул агуулгыг дараагийн бодлого, хариу, гарчиг хүртэл цуглуулна.
+  function answerOf(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
+    // Ашигласан номын id нь мөрийн эхний хоосон тэмдэгт дээр байдаг тул бүтэн мөрийг авна
+    if (el.tagName === "SPAN" && !el.textContent.trim()) el = el.closest("li, p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && /^[bh]/.test(id) ? answerOf(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1087,23 +1139,24 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false, open = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: true,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
           loading = true;
           page(url).then(function (doc) {
             const box = preview(doc, id);
-            if (!box) return;
+            if (!box) { if (tapped) location.href = a.href; return; }
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
-          }).catch(function () {}).finally(function () { loading = false; });
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () { if (tapped) location.href = a.href; }).finally(function () { loading = false; });
         }
         return false;
       },
@@ -1112,8 +1165,18 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (raw && (!window.MathJax || !MathJax.typeset)) {
+          // Өөрөө томьёогүй хуудсанд MathJax ачаалагдаагүй байдаг: эх хуудсынх нь хаягаар ачаална
+          loadMath(url).then(function () { return MathJax.typesetPromise([tip.popper]); }).then(done).catch(done);
+          return;
+        }
+        if (!raw) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1121,6 +1184,14 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (answer) a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: эхний хүрэлтээр цонх нээгдэнэ, цонх нээлттэй үед дахин хүрвэл тэр газар руу очно
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; open = tip.state.isShown; });
+    a.addEventListener("click", function (e) {
+      if (!tapped || open) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

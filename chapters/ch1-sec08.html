@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -788,7 +793,7 @@ F\left(x, y, \frac{y' \mp k}{1 \pm ky'}\right) = 0
 <p><span class="math inline">\((y')^2 - 1 = 0\)</span> тэгшитгэлийг бодож, түүний интеграл муруйнуудыг зур. <span class="math inline">\(xOy\)</span> хавтгайн ямар нэг цэгүүдэд энэ тэгшитгэлийн шийдийн цор ганц байдал зөрчигдөх үү?</p>
 <p><strong>Бодолт.</strong> Өгөгдсөн тэгшитгэл нь <span class="math inline">\(\frac{dy}{dx} = 1\)</span> ба <span class="math inline">\(\frac{dy}{dx} = -1\)</span> хоёр тэгшитгэлийн нэгдэлтэй эквивалент. Эдгээр тэгшитгэлийн шийдүүд нь харгалзан <span class="math inline">\(y = x + C\)</span> ба <span class="math inline">\(y = -x + C\)</span> функцүүдийн бүл болно.</p>
 <div id="f27" class="book-figure">
-<p><img src="../images/fig-27.png" class="img-fluid" alt="(y')^2 - 1 = 0 тэгшитгэлийн интеграл муруйнууд болох y = x + C ба y = -x + C харилцан перпендикуляр шулуунуудын тор. Координатын x, y тэнхлэгүүд ба эх цэг 0 дүрслэгдсэн бөгөөд хоёр шулууны огтлолцлын нэг цэгийг (x_0; y_0) гэж тэмдэглэсэн." width="364"></p>
+<p><img src="../images/fig-27.png" loading="lazy" alt="(y')^2 - 1 = 0 тэгшитгэлийн интеграл муруйнууд болох y = x + C ба y = -x + C харилцан перпендикуляр шулуунуудын тор. Координатын x, y тэнхлэгүүд ба эх цэг 0 дүрслэгдсэн бөгөөд хоёр шулууны огтлолцлын нэг цэгийг (x_0; y_0) гэж тэмдэглэсэн." width="364" height="381"></p>
 <p><strong>Зураг 27.</strong> <span class="math inline">\((y')^2 - 1 = 0\)</span> тэгшитгэлийн интеграл муруйнууд.</p>
 </div>
 <p><span class="math inline">\(xOy\)</span> хавтгайн <span class="math inline">\((x_0; y_0)\)</span> цэг бүрээр анхны тэгшитгэлийн хоёр интеграл муруй дайран өнгөрнө: <span class="math inline">\(y - y_0 = x - x_0\)</span> ба <span class="math inline">\(y - y_0 = -x + x_0\)</span>. Эдгээр интеграл муруйнууд тэгш өнцгөөр огтлолцдог тул шийдийн цор ганц байдал зөрчигдөхгүй (<a href="#f27">Зураг 27</a>).</p>
@@ -938,7 +943,7 @@ y = x\left(p - \sqrt{1 + p^2}\right).
 \]</span> тэнцэтгэлүүдээр параметрикээр өгөгдсөн функцүүд нь анхны тэгшитгэлийн шийдүүд болно. <span class="math inline">\(p\)</span> параметрийг зайлуулбал <span class="math inline">\(y = -1\)</span>, <span class="math inline">\(y = 1\)</span> ба <span class="math inline">\(y = \cos(x - C)\)</span> гарна.</p>
 <p><span class="math inline">\(y = \pm 1\)</span> шулуунууд нь <span class="math inline">\(y = \cos(x - C)\)</span> муруйнуудын бүлийн ороогч муруйнууд болно (<a href="#f28">Зураг 28</a>).</p>
 <div id="f28" class="book-figure">
-<p><img src="../images/fig-28.png" class="wide img-fluid" alt="y = cos(x - C) синусоид хэлбэрийн муруйнуудын бүл ба тэдгээрийг бүх дээд, доод экстремумын цэгүүдэд шүргэх y = 1 болон y = -1 тасархай хэвтээ ороогч шулуунууд. x тэнхлэг дээр -(3π)/(2), -π, -(π)/(2), 0, (π)/(2), π, (3π)/(2) цэгүүд, y тэнхлэг дээр 1 ба -1 утгууд тэмдэглэгдсэн." width="482"></p>
+<p><img src="../images/fig-28.png" class="wide" loading="lazy" alt="y = cos(x - C) синусоид хэлбэрийн муруйнуудын бүл ба тэдгээрийг бүх дээд, доод экстремумын цэгүүдэд шүргэх y = 1 болон y = -1 тасархай хэвтээ ороогч шулуунууд. x тэнхлэг дээр -(3π)/(2), -π, -(π)/(2), 0, (π)/(2), π, (3π)/(2) цэгүүд, y тэнхлэг дээр 1 ба -1 утгууд тэмдэглэгдсэн." width="482" height="198"></p>
 <p><strong>Зураг 28.</strong> <span class="math inline">\(y = \cos(x - C)\)</span> муруйнуудын бүл ба <span class="math inline">\(y = \pm 1\)</span> ороогч шулуунууд.</p>
 </div>
 <p><span class="math inline">\(y = \pm 1\)</span> шулууны цэг бүрт шийдийн цор ганц байдал зөрчигдөх тул <span class="math inline">\(y = -1\)</span> ба <span class="math inline">\(y = 1\)</span> шийдүүд нь онцгой шийдүүд байна.</p>
@@ -1143,7 +1148,7 @@ y^2 - 2xy + 3x^2 = Ce^{-2\sqrt{2}\operatorname{arctg}\frac{x - y}{\sqrt{2}x}}
 <p>Шүргэгч шулууны шүргэх цэг ба абсцисс тэнхлэгийн хооронд орших хэрчим нь шүргэх цэгийн абсцисстай тэнцүү байх муруйг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(y = y(x)\)</span> нь хайгдаж буй муруй, <span class="math inline">\((AM)\)</span> нь түүний <span class="math inline">\((x, y(x))\)</span> цэг дэх шүргэгч шулуун, <span class="math inline">\([MB] \perp (Ox)\)</span> байг (<a href="#f29">Зураг 29</a>).</p>
 <div id="f29" class="book-figure">
-<p><img src="../images/fig-29.png" class="img-fluid" alt="Нэгдүгээр мөчид байрлах y = y(x) муруй дээрх M(x; y) цэг, уг цэгт татсан шүргэгч шулуун (AM) нь Ox тэнхлэгийг A цэгт φ өнцгөөр огтолж байна. [MB] perp (Ox) перпендикуляр ба M цэгээс Oy тэнхлэг рүү татсан тасархай хэвтээ шулуун дүрслэгдсэн." width="261"></p>
+<p><img src="../images/fig-29.png" loading="lazy" alt="Нэгдүгээр мөчид байрлах y = y(x) муруй дээрх M(x; y) цэг, уг цэгт татсан шүргэгч шулуун (AM) нь Ox тэнхлэгийг A цэгт φ өнцгөөр огтолж байна. [MB] perp (Ox) перпендикуляр ба M цэгээс Oy тэнхлэг рүү татсан тасархай хэвтээ шулуун дүрслэгдсэн." width="261" height="237"></p>
 <p><strong>Зураг 29.</strong> Шүргэгчийн <span class="math inline">\(AM\)</span> хэрчим ба <span class="math inline">\(M\)</span> цэгийн <span class="math inline">\(OB\)</span> абсцисс.</p>
 </div>
 <p>Нөхцөл ёсоор <span class="math inline">\(|AM| = |OB|\)</span>. <span class="math inline">\(|OB| = x\)</span>, <span class="math inline">\(|MB| = y\)</span>, харин <span class="math inline">\(|AB| = |MB|\operatorname{ctg}\varphi\)</span>, <span class="math inline">\(\operatorname{ctg}\varphi = \frac{1}{y'}\)</span> тул <span class="math display">\[
@@ -1186,7 +1191,7 @@ y = \dfrac{xp}{\sqrt{1 + p^2}}.
 <h3 class="unnumbered anchored" data-anchor-id="бодлого-1.144">Бодлого 1.144</h3>
 <p>Дурын нормалийн нь координатын тэнхлэгүүдийн хооронд орших хэрчим <span class="math inline">\(a\)</span>-тай тэнцүү байх муруйг ол.</p>
 <div id="f30" class="book-figure">
-<p><img src="../images/fig-30.png" class="img-fluid" alt="Нэгдүгээр мөчид байрлах муруй дээрх M(x; y) цэг, уг цэгт татсан нормал (AB) нь Oy тэнхлэгийг A цэгт, Ox тэнхлэгийг B цэгт огтолж байна." width="288"></p>
+<p><img src="../images/fig-30.png" loading="lazy" alt="Нэгдүгээр мөчид байрлах муруй дээрх M(x; y) цэг, уг цэгт татсан нормал (AB) нь Oy тэнхлэгийг A цэгт, Ox тэнхлэгийг B цэгт огтолж байна." width="288" height="228"></p>
 <p><strong>Зураг 30.</strong> Муруйн нормалийн координатын тэнхлэгүүдийн хооронд орших <span class="math inline">\(AB\)</span> хэрчим.</p>
 </div>
 <p><strong>Бодолт.</strong> <span class="math inline">\((AB)\)</span> нь хайгдаж буй <span class="math inline">\(y = y(x)\)</span> муруйн <span class="math inline">\(M(x; y)\)</span> цэгт татсан нормал байг (<a href="#f30">Зураг 30</a>). Энэ нормалийн тэгшитгэл <span class="math display">\[
@@ -1266,13 +1271,60 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  let mathReady = null;
+  function loadMath(url) {
+    if (!mathReady) mathReady = page(url).then(function (doc) {
+      return new Promise(function (ok, no) {
+        const src = doc.querySelector('script[src*="mathjax" i]');
+        if (!src) { no(); return; }
+        const s = document.createElement("script");
+        s.src = src.getAttribute("src");
+        s.onload = function () { MathJax.startup.promise.then(ok, no); };
+        s.onerror = no;
+        document.head.appendChild(s);
+      });
+    });
+    return mathReady;
+  }
+
+  // Бодлого (b…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул агуулгыг дараагийн бодлого, хариу, гарчиг хүртэл цуглуулна.
+  function answerOf(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
+    // Ашигласан номын id нь мөрийн эхний хоосон тэмдэгт дээр байдаг тул бүтэн мөрийг авна
+    if (el.tagName === "SPAN" && !el.textContent.trim()) el = el.closest("li, p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && /^[bh]/.test(id) ? answerOf(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1284,23 +1336,24 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false, open = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: true,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
           loading = true;
           page(url).then(function (doc) {
             const box = preview(doc, id);
-            if (!box) return;
+            if (!box) { if (tapped) location.href = a.href; return; }
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
-          }).catch(function () {}).finally(function () { loading = false; });
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () { if (tapped) location.href = a.href; }).finally(function () { loading = false; });
         }
         return false;
       },
@@ -1309,8 +1362,18 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (raw && (!window.MathJax || !MathJax.typeset)) {
+          // Өөрөө томьёогүй хуудсанд MathJax ачаалагдаагүй байдаг: эх хуудсынх нь хаягаар ачаална
+          loadMath(url).then(function () { return MathJax.typesetPromise([tip.popper]); }).then(done).catch(done);
+          return;
+        }
+        if (!raw) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1318,6 +1381,14 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (answer) a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: эхний хүрэлтээр цонх нээгдэнэ, цонх нээлттэй үед дахин хүрвэл тэр газар руу очно
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; open = tip.state.isShown; });
+    a.addEventListener("click", function (e) {
+      if (!tapped || open) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

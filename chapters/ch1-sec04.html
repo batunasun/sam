@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -904,7 +909,7 @@ x^2\frac{dy}{dx} = \frac{y^2}{2} - \sqrt{5x^4 + y^4 + x^2 y^2}
 \]</span> тэгшитгэлийн интеграл муруйнууд нь <span class="math inline">\(y = 2x\)</span> шулуунтай <span class="math inline">\(45^\circ\)</span> өнцгөөр огтлолцохыг батал.</p>
 <p><strong>Бодолт.</strong> Нэгэн төрлийн <span class="math inline">\(\dfrac{dy}{dx} = f\left(\dfrac{y}{x}\right)\)</span> тэгшитгэлийн хувьд интеграл муруйнууд <span class="math inline">\(y = kx\)</span> цацрагтай огтлолцох өнцгийн тангенсийг бодоход хялбар. <span class="math inline">\(M\)</span> нь ямар нэг интеграл муруйн <span class="math inline">\(y = kx\)</span> шулуунтай огтлолцох цэг (<a href="#f16">Зураг 16</a>), <span class="math inline">\(\beta\)</span> нь <span class="math inline">\(M\)</span> цэгт уг интеграл муруйд татсан шүргэгч шулуун ба абсциссын тэнхлэгийн хоорондох өнцгийн хэмжээ байг.</p>
 <div id="f16" class="book-figure">
-<p><img src="../images/fig-16.png" class="img-fluid" alt="x, y тэнхлэг бүхий координатын системд эх O цэгээс гарсан y = kx шулуун (x тэнхлэгийн эерэг чиглэлтэй α өнцөг үүсгэнэ), түүнийг M(x_0; y_0) цэгээр огтолж буй интеграл муруй, мөн M цэгт татсан шүргэгч шулуун (x тэнхлэгийн эерэг чиглэлтэй β мохоо өнцөг үүсгэнэ) болон шүргэгч ба y = kx шулууны хоорондох φ өнцгийг харуулсан байна." width="306"></p>
+<p><img src="../images/fig-16.png" loading="lazy" alt="x, y тэнхлэг бүхий координатын системд эх O цэгээс гарсан y = kx шулуун (x тэнхлэгийн эерэг чиглэлтэй α өнцөг үүсгэнэ), түүнийг M(x_0; y_0) цэгээр огтолж буй интеграл муруй, мөн M цэгт татсан шүргэгч шулуун (x тэнхлэгийн эерэг чиглэлтэй β мохоо өнцөг үүсгэнэ) болон шүргэгч ба y = kx шулууны хоорондох φ өнцгийг харуулсан байна." width="306" height="217"></p>
 <p><strong>Зураг 16.</strong> Интеграл муруй ба <span class="math inline">\(y = kx\)</span> шулууны хоорондох <span class="math inline">\(\varphi\)</span> өнцөг.</p>
 </div>
 <p>Тэгвэл интеграл муруйн шүргэгч ба <span class="math inline">\(y = kx\)</span> шулууны хоорондох <span class="math inline">\(\varphi\)</span> өнцөг нь <span class="math inline">\(\beta - \alpha\)</span>-тай тэнцүү; иймд <span class="math display">\[
@@ -933,7 +938,7 @@ xy\frac{dy}{dx} + x^2 = 2y^2
 <p>Анхны тэгшитгэлд <span class="math inline">\(x\)</span>-ийг <span class="math inline">\(-x\)</span>-ээр эсвэл <span class="math inline">\(y\)</span>-ийг <span class="math inline">\(-y\)</span>-ээр солиход өөрчлөгдөхгүй. Иймд интеграл муруйнууд нь абсциссын ба ординатын тэнхлэгүүдийн хувьд тэгш хэмтэй байрлах ёстой. Тиймээс тэдгээрийг координатын системийн I мөчид байгуулахад, өөрөөр хэлбэл <a href="#e4-3">(3)</a> томьёог зөвхөн <span class="math inline">\(k &gt; 0\)</span>-ийн хувьд судлахад хангалттай. <span class="math inline">\(k\)</span>-ийн дурдсан утгуудын хувьд <span class="math inline">\(k &gt; 1\)</span> үед <span class="math inline">\(\operatorname{tg}\varphi &gt; 0\)</span>, харин <span class="math inline">\(0 &lt; k &lt; 1\)</span> үед <span class="math inline">\(\operatorname{tg}\varphi &lt; 0\)</span> байх ба <span class="math inline">\(k \to 0\)</span> үед <span class="math inline">\(\operatorname{tg}\varphi \to -\infty\)</span>; өөрөөр хэлбэл интеграл муруйнууд нь абсциссын тэнхлэгийг тэгш өнцгөөр огтолно.</p>
 <p>Хэрэв <span class="math inline">\(k = 1\)</span> бол <span class="math inline">\(\operatorname{tg}\varphi = 0\)</span>; тиймээс <span class="math inline">\(y = x\)</span>, <span class="math inline">\(x &gt; 0\)</span> цацраг нь интеграл муруй болно. <span class="math inline">\(k\)</span>-ийн өөр хэд хэдэн утгыг авч үзсэнээр анхны тэгшитгэлийн интеграл муруйнуудыг ойролцоогоор байгуулахад хангалттай мэдээлэл гарна (<a href="#f17">Зураг 17</a>).</p>
 <div id="f17" class="book-figure">
-<p><img src="../images/fig-17.png" class="img-fluid" alt="x, y тэнхлэг, O эх цэг бүхий хавтгайд x ба y тэнхлэгүүдийн хувьд тэгш хэмтэй байрлах интеграл муруйнууд. y = x ба y = -x шулуунууд нь интеграл муруйнууд бөгөөд |y| > |x| мужуудад O цэгээс гарч y тэнхлэг рүү дөхөн өгсөж/уруудаж буй муруйнууд, харин |y| < |x| мужуудад O цэгээс гарч x тэнхлэгийг тэгш өнцгөөр огтлон эргээд O цэгт ирдэг дэлбээ (гогцоо) маягийн хаалттай муруйнууд дүрслэгдсэн байна." width="396"></p>
+<p><img src="../images/fig-17.png" loading="lazy" alt="x, y тэнхлэг, O эх цэг бүхий хавтгайд x ба y тэнхлэгүүдийн хувьд тэгш хэмтэй байрлах интеграл муруйнууд. y = x ба y = -x шулуунууд нь интеграл муруйнууд бөгөөд |y| > |x| мужуудад O цэгээс гарч y тэнхлэг рүү дөхөн өгсөж/уруудаж буй муруйнууд, харин |y| < |x| мужуудад O цэгээс гарч x тэнхлэгийг тэгш өнцгөөр огтлон эргээд O цэгт ирдэг дэлбээ (гогцоо) маягийн хаалттай муруйнууд дүрслэгдсэн байна." width="396" height="334"></p>
 <p><strong>Зураг 17.</strong> Бодлого 1.65-ын тэгшитгэлийн интеграл муруйнууд; <span class="math inline">\(y = \pm x\)</span> нь мөн интеграл муруй.</p>
 </div>
 </section>
@@ -955,7 +960,7 @@ f\left(\frac{y}{x}\right) = \frac{y}{x} + \sqrt{\frac{y^2}{x^2} + \frac{y^3}{x^3
 g(k) = \frac{|k|\sqrt{1 + k}}{1 + k^2 + k\sqrt{k^2 + k^3}}
 \]</span> функцийг <span class="math inline">\((-1, 0)\)</span> ба <span class="math inline">\((0, +\infty)\)</span> завсруудад судалснаар анхны тэгшитгэлийн бусад интеграл муруйнуудыг байгуулахад хялбар (<a href="#f18">Зураг 18</a>).</p>
 <div id="f18" class="book-figure">
-<p><img src="../images/fig-18.png" class="img-fluid" alt="x > 0 хагас хавтгай дахь интеграл муруйнууд (x, y тэнхлэг, O эх цэг). y = 0 (x > 0) ба y = -x (x > 0) цацрагууд нь интеграл муруйнууд. I мөчид O цэгээс x тэнхлэгт шүргэх маягаар гарч дээш огцом мурийсан гурван муруй, IV мөчид y = 0 ба y = -x цацрагуудын хооронд O цэгээс гарч доош буун y = -x шулуунд дөхөх гурван муруй зурагдсан байна." width="259"></p>
+<p><img src="../images/fig-18.png" loading="lazy" alt="x > 0 хагас хавтгай дахь интеграл муруйнууд (x, y тэнхлэг, O эх цэг). y = 0 (x > 0) ба y = -x (x > 0) цацрагууд нь интеграл муруйнууд. I мөчид O цэгээс x тэнхлэгт шүргэх маягаар гарч дээш огцом мурийсан гурван муруй, IV мөчид y = 0 ба y = -x цацрагуудын хооронд O цэгээс гарч доош буун y = -x шулуунд дөхөх гурван муруй зурагдсан байна." width="259" height="381"></p>
 <p><strong>Зураг 18.</strong> Бодлого 1.66-ийн тэгшитгэлийн <span class="math inline">\(x &gt; 0\)</span> хагас хавтгай дахь интеграл муруйнууд.</p>
 </div>
 <p><span class="math inline">\(x &lt; 0\)</span> байг, тэгвэл<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> <span class="math display">\[
@@ -971,11 +976,11 @@ g(k) = \frac{-|k|\sqrt{1 + k}}{1 + k^2 - k|k|\sqrt{1 + k}}
 \]</span></p>
 <p><span class="math inline">\(z = k^5 - 2k^2 - 1\)</span> функцийг судалж (эсвэл графикаар), <span class="math inline">\(k^5 - 2k^2 - 1 = 0\)</span> тэгшитгэл нь ганц эерэг <span class="math inline">\(k = k_0\)</span> язгууртай болохыг тогтооход хялбар. Иймээс анхны тэгшитгэлийн интеграл муруйнууд нь <span class="math inline">\(y = k_0 x\)</span>, <span class="math inline">\(x &lt; 0\)</span> цацрагийг тэгш өнцгөөр огтолно. Шаардлагатай бол <span class="math inline">\(g(k)\)</span> функцийн утгыг <span class="math inline">\(k \in (-1, 0) \cup (0, +\infty)\)</span> муж дахь өөр хэд хэдэн цэгт бодож, <span class="math inline">\(x &lt; 0\)</span> үед анхны тэгшитгэлийн интеграл муруйнуудыг ойролцоогоор байгуулахад хангалттай мэдээллийг гаргаж авна (<a href="#f19">Зураг 19</a>). Интеграл муруйнуудын бүх хавтгай дээрх төлөв байдлыг <a href="#f20">Зураг 20</a>-д үзүүлэв.</p>
 <div id="f19" class="book-figure">
-<p><img src="../images/fig-19.png" class="img-fluid" alt="x < 0 хагас хавтгай дахь интеграл муруйнууд (x, y тэнхлэг, O эх цэг). y = 0 (x < 0) ба y = -x (x < 0) цацрагууд нь интеграл муруйнууд. II мөчид y = 0 ба y = -x цацрагуудын хооронд O цэгээс гарч y = -x шулуунд дөхөн өгсөх гурван муруй, харин III мөчид O цэгээс x тэнхлэгийн доогуур гарч, y = k_0 x цацрагийг тэгш өнцгөөр огтлон эргээд O цэгт y тэнхлэгийн талаас ирдэг гогцоо хэлбэртэй гурван муруй зурагдсан байна." width="282"></p>
+<p><img src="../images/fig-19.png" loading="lazy" alt="x < 0 хагас хавтгай дахь интеграл муруйнууд (x, y тэнхлэг, O эх цэг). y = 0 (x < 0) ба y = -x (x < 0) цацрагууд нь интеграл муруйнууд. II мөчид y = 0 ба y = -x цацрагуудын хооронд O цэгээс гарч y = -x шулуунд дөхөн өгсөх гурван муруй, харин III мөчид O цэгээс x тэнхлэгийн доогуур гарч, y = k_0 x цацрагийг тэгш өнцгөөр огтлон эргээд O цэгт y тэнхлэгийн талаас ирдэг гогцоо хэлбэртэй гурван муруй зурагдсан байна." width="282" height="399"></p>
 <p><strong>Зураг 19.</strong> Бодлого 1.66-ийн тэгшитгэлийн <span class="math inline">\(x &lt; 0\)</span> хагас хавтгай дахь интеграл муруйнууд.</p>
 </div>
 <div id="f20" class="book-figure">
-<p><img src="../images/fig-20.png" class="img-fluid" alt="Зураг 18 ба зураг 19-ийг нэгтгэн бүх xOy хавтгай дээрх интеграл муруйнуудын төлөв байдлыг харуулсан байна (y = -x ба y = 0 шулуунууд бүхэлдээ интеграл муруйнууд, I мөчид дээш мурийсан муруйнууд, IV ба II мөчүүдэд y = -x шулуунд дөхөх муруйнууд, III мөчид y = k_0 x цацрагийг тэгш өнцгөөр огтолсон гогцоо муруйнууд)." width="408"></p>
+<p><img src="../images/fig-20.png" loading="lazy" alt="Зураг 18 ба зураг 19-ийг нэгтгэн бүх xOy хавтгай дээрх интеграл муруйнуудын төлөв байдлыг харуулсан байна (y = -x ба y = 0 шулуунууд бүхэлдээ интеграл муруйнууд, I мөчид дээш мурийсан муруйнууд, IV ба II мөчүүдэд y = -x шулуунд дөхөх муруйнууд, III мөчид y = k_0 x цацрагийг тэгш өнцгөөр огтолсон гогцоо муруйнууд)." width="408" height="405"></p>
 <p><strong>Зураг 20.</strong> Бодлого 1.66-ийн тэгшитгэлийн бүх хавтгай дахь интеграл муруйнууд.</p>
 </div>
 </section>
@@ -1018,13 +1023,60 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  let mathReady = null;
+  function loadMath(url) {
+    if (!mathReady) mathReady = page(url).then(function (doc) {
+      return new Promise(function (ok, no) {
+        const src = doc.querySelector('script[src*="mathjax" i]');
+        if (!src) { no(); return; }
+        const s = document.createElement("script");
+        s.src = src.getAttribute("src");
+        s.onload = function () { MathJax.startup.promise.then(ok, no); };
+        s.onerror = no;
+        document.head.appendChild(s);
+      });
+    });
+    return mathReady;
+  }
+
+  // Бодлого (b…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул агуулгыг дараагийн бодлого, хариу, гарчиг хүртэл цуглуулна.
+  function answerOf(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
+    // Ашигласан номын id нь мөрийн эхний хоосон тэмдэгт дээр байдаг тул бүтэн мөрийг авна
+    if (el.tagName === "SPAN" && !el.textContent.trim()) el = el.closest("li, p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && /^[bh]/.test(id) ? answerOf(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1036,23 +1088,24 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false, open = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: true,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
           loading = true;
           page(url).then(function (doc) {
             const box = preview(doc, id);
-            if (!box) return;
+            if (!box) { if (tapped) location.href = a.href; return; }
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
-          }).catch(function () {}).finally(function () { loading = false; });
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () { if (tapped) location.href = a.href; }).finally(function () { loading = false; });
         }
         return false;
       },
@@ -1061,8 +1114,18 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (raw && (!window.MathJax || !MathJax.typeset)) {
+          // Өөрөө томьёогүй хуудсанд MathJax ачаалагдаагүй байдаг: эх хуудсынх нь хаягаар ачаална
+          loadMath(url).then(function () { return MathJax.typesetPromise([tip.popper]); }).then(done).catch(done);
+          return;
+        }
+        if (!raw) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1070,6 +1133,14 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (answer) a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: эхний хүрэлтээр цонх нээгдэнэ, цонх нээлттэй үед дахин хүрвэл тэр газар руу очно
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; open = tip.state.isShown; });
+    a.addEventListener("click", function (e) {
+      if (!tapped || open) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });
