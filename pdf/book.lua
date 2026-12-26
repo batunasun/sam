@@ -11,6 +11,9 @@ return {{
     if d.classes:includes('book-figure') then return wrap(d, '\\begin{bookfigure}', '\\end{bookfigure}') end
     if d.classes:includes('book-theorem') then return wrap(d, '\\begin{booktheorem}', '\\end{booktheorem}') end
     if d.classes:includes('book-example') then return wrap(d, '\\bookexamplerule', '') end
+    if d.classes:includes('to-ans') and pandoc.utils.stringify(d):find('хулгана аваачихад', 1, true) then -- вэбийн заавар
+      d.content = pandoc.Blocks{ pandoc.Para('Бодлогын ард байгаа «Хариу» нь тухайн бодлогын хариу руу очно. «Хариу»-гүй бодлогод эх номд хариу өгөөгүй.') }
+    end
     if d.classes:includes('to-ans') then return wrap(d, '\\begingroup\\small', '\\par\\endgroup') end
     if d.classes:includes('ans') then return wrap(d, '\\begingroup\\raggedright', '\\par\\endgroup') end
   end,

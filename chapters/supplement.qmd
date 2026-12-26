@@ -617,29 +617,29 @@ $$
 ## Бие даан бодох бодлогууд {#sA-problems .unnumbered}
 
 ::: {.to-ans}
-Дугаар дээр дарвал [бодлогын хариу](ans-A.qmd) руу очно. Холбоосгүй дугаартай бодлогын хариуг эх номд өгөөгүй.
+Бодлогын ард байгаа «Хариу» дээр хулгана аваачихад (утсанд хүрэхэд) тухайн бодлогын хариу цонхонд гарна; дарвал (утсанд дахин хүрвэл) [хариуны хуудас](ans-A.qmd) руу очно. «Хариу» товчгүй бодлогод эх номд хариу өгөөгүй.
 :::
 
 Тэгшитгэлүүдийг бод:
 
-1. $y\dfrac{\partial u}{\partial x} - x\dfrac{\partial u}{\partial y} = 0$.
-2. $x\dfrac{\partial u}{\partial x} + y\dfrac{\partial u}{\partial y} + z\dfrac{\partial u}{\partial z} = 0$.
-3. $y\dfrac{\partial u}{\partial x} + x\dfrac{\partial u}{\partial y} = x^2 + y^2$.
-4. $xy\dfrac{\partial u}{\partial x} - y^2\dfrac{\partial u}{\partial y} = x^2$.
-5. $\dfrac{\partial u}{\partial x} + 2\dfrac{\partial u}{\partial y} + \dfrac{\partial u}{\partial z} = xyz$.
-6. $\dfrac{1}{x}\dfrac{\partial u}{\partial x} + \dfrac{1}{y}\dfrac{\partial u}{\partial y} = \dfrac{u}{y^2}$.
-7. $xy\dfrac{\partial u}{\partial x} + (x - 2u)\dfrac{\partial u}{\partial y} = yu$.
+1. $y\dfrac{\partial u}{\partial x} - x\dfrac{\partial u}{\partial y} = 0$. [Хариу](ans-A.qmd#aA-1){.ans-btn}
+2. $x\dfrac{\partial u}{\partial x} + y\dfrac{\partial u}{\partial y} + z\dfrac{\partial u}{\partial z} = 0$. [Хариу](ans-A.qmd#aA-2){.ans-btn}
+3. $y\dfrac{\partial u}{\partial x} + x\dfrac{\partial u}{\partial y} = x^2 + y^2$. [Хариу](ans-A.qmd#aA-3){.ans-btn}
+4. $xy\dfrac{\partial u}{\partial x} - y^2\dfrac{\partial u}{\partial y} = x^2$. [Хариу](ans-A.qmd#aA-4){.ans-btn}
+5. $\dfrac{\partial u}{\partial x} + 2\dfrac{\partial u}{\partial y} + \dfrac{\partial u}{\partial z} = xyz$. [Хариу](ans-A.qmd#aA-5){.ans-btn}
+6. $\dfrac{1}{x}\dfrac{\partial u}{\partial x} + \dfrac{1}{y}\dfrac{\partial u}{\partial y} = \dfrac{u}{y^2}$. [Хариу](ans-A.qmd#aA-6){.ans-btn}
+7. $xy\dfrac{\partial u}{\partial x} + (x - 2u)\dfrac{\partial u}{\partial y} = yu$. [Хариу](ans-A.qmd#aA-7){.ans-btn}
 
 Дараах тэгшитгэлүүдийн заасан нөхцөлүүдийг хангах шийдүүдийг ол:
 
-8. $(x - 2e^y)\dfrac{\partial u}{\partial x} - \dfrac{\partial u}{\partial y} = 0, \quad u(x, 0) = x$.
-9. $\dfrac{\partial u}{\partial x} + \dfrac{\partial u}{\partial y} + 2\dfrac{\partial u}{\partial z} = 0, \quad u(x, 1, z) = xz$.
-10. $xy\dfrac{\partial u}{\partial x} + x^2\dfrac{\partial u}{\partial y} = y, \quad u(x, 0) = x^2$.
-11. $x\dfrac{\partial u}{\partial x} - y\dfrac{\partial u}{\partial y} = x - y, \quad u(1, y) = y + e^y$.
-12. $x^2\dfrac{\partial u}{\partial x} - xy\dfrac{\partial u}{\partial y} = x^2, \quad u(x, x) = 1 + \dfrac{x}{3}$.
-13. $y\dfrac{\partial u}{\partial x} - x\dfrac{\partial u}{\partial y} = y^2 - x^2, \quad u\big|_{xy=1} = \dfrac{y^2}{1 + y^4}$.
-14. $x\dfrac{\partial u}{\partial x} + y\dfrac{\partial u}{\partial y} = u - xy, \quad u(x, 2) = 1 + x^2$.
-15. $x\dfrac{\partial u}{\partial x} + 2y\dfrac{\partial u}{\partial y} + 3z\dfrac{\partial u}{\partial z} = 4u, \quad u(x, x, z) = z$.
-16. $x = y$, $z = 1$ шулууныг дайран өнгөрдөг бөгөөд $x^2 + y^2 + z^2 = Cy$ гадаргуунуудад ортогонал гадаргууг ол.
-17. $y = Cx$ хавтгайнуудын бүлийн ортогонал траекториудыг ол.
-18. Орой нь өгөгдсөн $(x_0; y_0; z_0)$ цэг дээр байрлах бүх конусан гадаргуунуудын хангах тухайн уламжлалт тэгшитгэлийг зохиож, түүнийг бод.
+8. $(x - 2e^y)\dfrac{\partial u}{\partial x} - \dfrac{\partial u}{\partial y} = 0, \quad u(x, 0) = x$. [Хариу](ans-A.qmd#aA-8){.ans-btn}
+9. $\dfrac{\partial u}{\partial x} + \dfrac{\partial u}{\partial y} + 2\dfrac{\partial u}{\partial z} = 0, \quad u(x, 1, z) = xz$. [Хариу](ans-A.qmd#aA-9){.ans-btn}
+10. $xy\dfrac{\partial u}{\partial x} + x^2\dfrac{\partial u}{\partial y} = y, \quad u(x, 0) = x^2$. [Хариу](ans-A.qmd#aA-10){.ans-btn}
+11. $x\dfrac{\partial u}{\partial x} - y\dfrac{\partial u}{\partial y} = x - y, \quad u(1, y) = y + e^y$. [Хариу](ans-A.qmd#aA-11){.ans-btn}
+12. $x^2\dfrac{\partial u}{\partial x} - xy\dfrac{\partial u}{\partial y} = x^2, \quad u(x, x) = 1 + \dfrac{x}{3}$. [Хариу](ans-A.qmd#aA-12){.ans-btn}
+13. $y\dfrac{\partial u}{\partial x} - x\dfrac{\partial u}{\partial y} = y^2 - x^2, \quad u\big|_{xy=1} = \dfrac{y^2}{1 + y^4}$. [Хариу](ans-A.qmd#aA-13){.ans-btn}
+14. $x\dfrac{\partial u}{\partial x} + y\dfrac{\partial u}{\partial y} = u - xy, \quad u(x, 2) = 1 + x^2$. [Хариу](ans-A.qmd#aA-14){.ans-btn}
+15. $x\dfrac{\partial u}{\partial x} + 2y\dfrac{\partial u}{\partial y} + 3z\dfrac{\partial u}{\partial z} = 4u, \quad u(x, x, z) = z$. [Хариу](ans-A.qmd#aA-15){.ans-btn}
+16. $x = y$, $z = 1$ шулууныг дайран өнгөрдөг бөгөөд $x^2 + y^2 + z^2 = Cy$ гадаргуунуудад ортогонал гадаргууг ол. [Хариу](ans-A.qmd#aA-16){.ans-btn}
+17. $y = Cx$ хавтгайнуудын бүлийн ортогонал траекториудыг ол. [Хариу](ans-A.qmd#aA-17){.ans-btn}
+18. Орой нь өгөгдсөн $(x_0; y_0; z_0)$ цэг дээр байрлах бүх конусан гадаргуунуудын хангах тухайн уламжлалт тэгшитгэлийг зохиож, түүнийг бод. [Хариу](ans-A.qmd#aA-18){.ans-btn}

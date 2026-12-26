@@ -107,6 +107,10 @@ book:
     - chapters/references.qmd
     - chapters/glossary.qmd
 
+# Зургийг уншигч ойртоход нь ачаална
+filters:
+  - lazy-images.lua
+
 format:
   html:
     toc-title: "Дэд гарчиг"
@@ -115,6 +119,9 @@ format:
       dark: darkly
     css: custom.css
     toc: true
+    # Зүүн цэсэнд урт гарчиг багтахаар бага зэрэг өргөсгөв (анхны утга 250px)
+    grid:
+      sidebar-width: 290px
     # Эх номын дугаарлалтыг (Бодлого 1.1, Зураг 1, (1)) гараар бичсэн тул автомат дугаар хэрэглэхгүй
     number-sections: false
     code-copy: true
@@ -124,5 +131,10 @@ format:
     include-in-header:
       text: |
         <meta name="robots" content="noindex, nofollow">
+        <script>
+        // Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+        window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+          menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+        </script>
     # Холбоос дээр хулгана аваачихад агуулгыг харуулах цонх
     include-after-body: xref-hover.html

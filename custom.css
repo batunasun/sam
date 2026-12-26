@@ -113,6 +113,34 @@ main pre { max-width: 100%; overflow-x: auto; }
 body.quarto-dark .book-example > h3 { color: #5cc4b7; }
 .xref-preview .book-example > h3 { margin-top: 0; }
 
-/* Дасгалын дугаар нь хариу руу очих холбоос */
-main p > a[href*="ans-"] > strong { font-weight: 700; }
-main p > a[href*="ans-"]:has(> strong) { text-decoration: none; }
+/* Дэлгэц уншигчийн нуугдмал MathML хуудас, цонхны хэмжээг ихэсгэхгүй */
+mjx-container mjx-assistive-mml { width: 1px !important; height: 1px !important; overflow: hidden !important; }
+.xref-preview mjx-assistive-mml { display: none !important; }
+.xref-preview mjx-stretchy-v { overflow-x: visible; overflow-y: clip; }
+.xref-preview > p + p { margin-top: .45em; }
+
+/* Бодлогын төгсгөл дэх «Хариу» (хулгана очиход хариу нь цонхонд гарна) */
+.ans-btn { font-size: .78em; white-space: nowrap; margin-left: .35em; padding: 0 .45em; border: 1px solid #c9d3d1; border-radius: .7em; color: #5b6b68 !important; text-decoration: none !important; }
+.ans-btn:hover, .ans-btn:focus { border-color: #237a70; color: #237a70 !important; }
+body.quarto-dark .ans-btn { border-color: #4b5a57; color: #a5b5b2 !important; }
+body.quarto-dark .ans-btn:hover, body.quarto-dark .ans-btn:focus { border-color: #5cc4b7; color: #5cc4b7 !important; }
+.xref-note { font-size: .88em; opacity: .85; margin-top: .5em; padding-top: .35em; border-top: 1px solid rgba(128, 128, 128, .3); }
+@media print { .ans-btn { display: none; } }
+
+/* Мөр доторх урт кодыг (Excel томьёо г.м.) дараагийн мөр рүү хуваана */
+main :not(pre) > code { white-space: pre-wrap; overflow-wrap: anywhere; }
+main a.uri { overflow-wrap: anywhere; }
+
+/* Утсанд: өмнөх/дараагийн хуудасны урт үгтэй гарчиг дэлгэцээс хальж гарахгүй */
+.page-navigation .nav-page { min-width: 0; }
+.page-navigation .nav-page .pagination-link, .page-navigation .nav-page-text { min-width: 0; overflow-wrap: anywhere; }
+
+/* Гүйлгэдэг урт томьёоны нуугдмал MathML хуудсыг хажуу тийш тэлэхгүй */
+.math.display { position: relative; }
+
+/* Бичвэр доторх урт вэб хаягийг хуваана */
+main p, main li { overflow-wrap: break-word; }
+
+/* Урьдчилан бичсэн өндөр нь зургийн харьцааг гажуудуулахгүй (lazy-images.lua) */
+main img[height], .xref-preview img[height] { height: auto; }
+:where(main, .xref-preview) img { max-width: 100%; }

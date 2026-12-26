@@ -1,116 +1,116 @@
 # Бүлэг 4. Бие даан бодох бодлогууд {.unnumbered}
 
 ::: {.to-ans}
-Дугаар дээр дарвал [бодлогын хариу](ans-4.qmd) руу очно. Холбоосгүй дугаартай бодлогын хариуг эх номд өгөөгүй.
+Бодлогын ард байгаа «Хариу» дээр хулгана аваачихад (утсанд хүрэхэд) тухайн бодлогын хариу цонхонд гарна; дарвал (утсанд дахин хүрвэл) [хариуны хуудас](ans-4.qmd) руу очно. «Хариу» товчгүй бодлогод эх номд хариу өгөөгүй.
 :::
 
 Тэгшитгэлийн системүүдийг бод:
 
-[**1.**](ans-4.qmd#a4-1) $\dfrac{dx}{dt} = \dfrac{t}{y}, \quad \dfrac{dy}{dt} = -\dfrac{t}{x}$.
+**1.** $\dfrac{dx}{dt} = \dfrac{t}{y}, \quad \dfrac{dy}{dt} = -\dfrac{t}{x}$. [Хариу](ans-4.qmd#a4-1){.ans-btn}
 
-[**2.**](ans-4.qmd#a4-2) $\dfrac{dx}{dt} = x + y, \quad 2x\dfrac{dy}{dt} = y^2 - x^2 + 1$.
+**2.** $\dfrac{dx}{dt} = x + y, \quad 2x\dfrac{dy}{dt} = y^2 - x^2 + 1$. [Хариу](ans-4.qmd#a4-2){.ans-btn}
 
-[**3.**](ans-4.qmd#a4-3) $\dfrac{dx}{dt} = \dfrac{y}{(x - y)^2}, \quad \dfrac{dy}{dt} = \dfrac{x}{(x - y)^2}$.
+**3.** $\dfrac{dx}{dt} = \dfrac{y}{(x - y)^2}, \quad \dfrac{dy}{dt} = \dfrac{x}{(x - y)^2}$. [Хариу](ans-4.qmd#a4-3){.ans-btn}
 
-[**4.**](ans-4.qmd#a4-4) $\dfrac{dx}{xz} = \dfrac{dy}{yz} = \dfrac{dz}{-xy}$.
+**4.** $\dfrac{dx}{xz} = \dfrac{dy}{yz} = \dfrac{dz}{-xy}$. [Хариу](ans-4.qmd#a4-4){.ans-btn}
 
-[**5.**](ans-4.qmd#a4-5) $\dfrac{dx}{y - x} = \dfrac{dy}{x + y + z} = \dfrac{dz}{x - y}$.
+**5.** $\dfrac{dx}{y - x} = \dfrac{dy}{x + y + z} = \dfrac{dz}{x - y}$. [Хариу](ans-4.qmd#a4-5){.ans-btn}
 
-[**6.**](ans-4.qmd#a4-6) $\dfrac{dx}{x(y - z)} = \dfrac{dy}{z^2 + xy} = \dfrac{dz}{z(x + z)}$.
+**6.** $\dfrac{dx}{x(y - z)} = \dfrac{dy}{z^2 + xy} = \dfrac{dz}{z(x + z)}$. [Хариу](ans-4.qmd#a4-6){.ans-btn}
 
 Дараах $\varphi(t, x, y) = C$ харьцаанууд нь тэгшитгэлийн системийн нэгдүгээр интегралууд болох эсэхийг шалга:
 
-[**7.**](ans-4.qmd#a4-7) $\dfrac{dx}{dt} = -y, \quad \dfrac{dy}{dt} = \dfrac{y^2 - t}{x}; \quad \varphi_1 = t^2 + 2xy, \quad \varphi_2 = y^2 - t^2 x^2$.
+**7.** $\dfrac{dx}{dt} = -y, \quad \dfrac{dy}{dt} = \dfrac{y^2 - t}{x}; \quad \varphi_1 = t^2 + 2xy, \quad \varphi_2 = y^2 - t^2 x^2$. [Хариу](ans-4.qmd#a4-7){.ans-btn}
 
-[**8.**](ans-4.qmd#a4-8) $\dfrac{dx}{dt} = y^2 - \cos x, \quad \dfrac{dy}{dt} = -y\sin x; \quad \varphi_1 = 2t\cos x - \ln y, \quad \varphi_2 = 3y\cos x - y^3$.
-
-Тэгшитгэлийн системүүдийг бод:
-
-[**9.**](ans-4.qmd#a4-9) $\dfrac{dx}{dt} = 2y, \quad \dfrac{dy}{dt} = 2x$.
-
-[**10.**](ans-4.qmd#a4-10) $\dfrac{dx}{dt} = x - y, \quad \dfrac{dy}{dt} = y - 4x$.
-
-[**11.**](ans-4.qmd#a4-11) $\dfrac{dx}{dt} = -x + 4y, \quad \dfrac{dy}{dt} = 3y - x$.
-
-[**12.**](ans-4.qmd#a4-12) $\dfrac{dx}{dt} = 2x + 5y, \quad \dfrac{dy}{dt} = -x + 4y$.
-
-[**13.**](ans-4.qmd#a4-13) $\dfrac{dx}{dt} = x + 2y, \quad \dfrac{dy}{dt} = 4x + 3y$.
-
-[**14.**](ans-4.qmd#a4-14) $\dfrac{dx}{dt} = x - 5y, \quad \dfrac{dy}{dt} = 2x - y$.
-
-[**15.**](ans-4.qmd#a4-15) $\dfrac{dx}{dt} = x - y, \quad \dfrac{dy}{dt} = x + 3y$.
-
-[**16.**](ans-4.qmd#a4-16) $\dfrac{dx}{dt} = x - 3y, \quad \dfrac{dy}{dt} = 3x + y$.
-
-[**17.**](ans-4.qmd#a4-17) $\dfrac{dx}{dt} = 3x - y, \quad \dfrac{dy}{dt} = 4x - y$.
-
-[**18.**](ans-4.qmd#a4-18) $\dfrac{dx}{dt} = 5x + 3y, \quad \dfrac{dy}{dt} = -3x - y$.
-
-[**19.**](ans-4.qmd#a4-19) Дараах тохиолдлуудад $e^A$ матрицыг тооцоолж ол:
-
-а) $A = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$; $\quad$ б) $A = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$; $\quad$ в) $A = \begin{pmatrix} 1 & 1 \\ -1 & 1 \end{pmatrix}$.
+**8.** $\dfrac{dx}{dt} = y^2 - \cos x, \quad \dfrac{dy}{dt} = -y\sin x; \quad \varphi_1 = 2t\cos x - \ln y, \quad \varphi_2 = 3y\cos x - y^3$. [Хариу](ans-4.qmd#a4-8){.ans-btn}
 
 Тэгшитгэлийн системүүдийг бод:
 
-[**20.**](ans-4.qmd#a4-20)
+**9.** $\dfrac{dx}{dt} = 2y, \quad \dfrac{dy}{dt} = 2x$. [Хариу](ans-4.qmd#a4-9){.ans-btn}
+
+**10.** $\dfrac{dx}{dt} = x - y, \quad \dfrac{dy}{dt} = y - 4x$. [Хариу](ans-4.qmd#a4-10){.ans-btn}
+
+**11.** $\dfrac{dx}{dt} = -x + 4y, \quad \dfrac{dy}{dt} = 3y - x$. [Хариу](ans-4.qmd#a4-11){.ans-btn}
+
+**12.** $\dfrac{dx}{dt} = 2x + 5y, \quad \dfrac{dy}{dt} = -x + 4y$. [Хариу](ans-4.qmd#a4-12){.ans-btn}
+
+**13.** $\dfrac{dx}{dt} = x + 2y, \quad \dfrac{dy}{dt} = 4x + 3y$. [Хариу](ans-4.qmd#a4-13){.ans-btn}
+
+**14.** $\dfrac{dx}{dt} = x - 5y, \quad \dfrac{dy}{dt} = 2x - y$. [Хариу](ans-4.qmd#a4-14){.ans-btn}
+
+**15.** $\dfrac{dx}{dt} = x - y, \quad \dfrac{dy}{dt} = x + 3y$. [Хариу](ans-4.qmd#a4-15){.ans-btn}
+
+**16.** $\dfrac{dx}{dt} = x - 3y, \quad \dfrac{dy}{dt} = 3x + y$. [Хариу](ans-4.qmd#a4-16){.ans-btn}
+
+**17.** $\dfrac{dx}{dt} = 3x - y, \quad \dfrac{dy}{dt} = 4x - y$. [Хариу](ans-4.qmd#a4-17){.ans-btn}
+
+**18.** $\dfrac{dx}{dt} = 5x + 3y, \quad \dfrac{dy}{dt} = -3x - y$. [Хариу](ans-4.qmd#a4-18){.ans-btn}
+
+**19.** Дараах тохиолдлуудад $e^A$ матрицыг тооцоолж ол:
+
+а) $A = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$; $\quad$ б) $A = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$; $\quad$ в) $A = \begin{pmatrix} 1 & 1 \\ -1 & 1 \end{pmatrix}$. [Хариу](ans-4.qmd#a4-19){.ans-btn}
+
+Тэгшитгэлийн системүүдийг бод:
+
+**20.**
 $$
 \begin{cases}
 \dfrac{dx}{dt} = -3x + 4y - 2z, \\[6pt]
 \dfrac{dy}{dt} = x + z, \\[6pt]
 \dfrac{dz}{dt} = 6x - 6y + 5z.
 \end{cases}
-$$
+$$ [Хариу](ans-4.qmd#a4-20){.ans-btn}
 
-[**21.**](ans-4.qmd#a4-21)
+**21.**
 $$
 \begin{cases}
 \dfrac{dx}{dt} = 4x - y, \\[6pt]
 \dfrac{dy}{dt} = 3x + y - z, \\[6pt]
 \dfrac{dz}{dt} = x + z.
 \end{cases}
-$$
+$$ [Хариу](ans-4.qmd#a4-21){.ans-btn}
 
-[**22.**](ans-4.qmd#a4-22)
+**22.**
 $$
 \begin{cases}
 \dfrac{dx}{dt} = 2x + y + z, \\[6pt]
 \dfrac{dy}{dt} = -2x - z, \\[6pt]
 \dfrac{dz}{dt} = 2x + y + 2z.
 \end{cases}
-$$
+$$ [Хариу](ans-4.qmd#a4-22){.ans-btn}
 
-[**23.**](ans-4.qmd#a4-23)
+**23.**
 $$
 \begin{cases}
 \dfrac{dx}{dt} = -x + y + z, \\[6pt]
 \dfrac{dy}{dt} = x - y + z, \\[6pt]
 \dfrac{dz}{dt} = x + y - z.
 \end{cases}
-$$
+$$ [Хариу](ans-4.qmd#a4-23){.ans-btn}
 
-[**24.**](ans-4.qmd#a4-24) $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix}, \quad A = \begin{pmatrix} 1 & -2 \\ 2 & -3 \end{pmatrix}$.
+**24.** $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix}, \quad A = \begin{pmatrix} 1 & -2 \\ 2 & -3 \end{pmatrix}$. [Хариу](ans-4.qmd#a4-24){.ans-btn}
 
-[**25.**](ans-4.qmd#a4-25) $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix}, \quad A = \begin{pmatrix} 1 & 2 \\ 2 & -2 \end{pmatrix}$.
+**25.** $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix}, \quad A = \begin{pmatrix} 1 & 2 \\ 2 & -2 \end{pmatrix}$. [Хариу](ans-4.qmd#a4-25){.ans-btn}
 
-[**26.**](ans-4.qmd#a4-26) $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix}, \quad A = \begin{pmatrix} a & -1 \\ 1 & a \end{pmatrix}$.
+**26.** $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix}, \quad A = \begin{pmatrix} a & -1 \\ 1 & a \end{pmatrix}$. [Хариу](ans-4.qmd#a4-26){.ans-btn}
 
-[**27.**](ans-4.qmd#a4-27) $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}, \quad A = \begin{pmatrix} 2 & -1 & 1 \\ 1 & 1 & -1 \\ 1 & -1 & 2 \end{pmatrix}$.
+**27.** $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}, \quad A = \begin{pmatrix} 2 & -1 & 1 \\ 1 & 1 & -1 \\ 1 & -1 & 2 \end{pmatrix}$. [Хариу](ans-4.qmd#a4-27){.ans-btn}
 
-[**28.**](ans-4.qmd#a4-28) $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}, \quad A = \begin{pmatrix} 2 & 0 & -1 \\ 1 & -1 & 0 \\ 3 & -1 & -1 \end{pmatrix}$.
+**28.** $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}, \quad A = \begin{pmatrix} 2 & 0 & -1 \\ 1 & -1 & 0 \\ 3 & -1 & -1 \end{pmatrix}$. [Хариу](ans-4.qmd#a4-28){.ans-btn}
 
-[**29.**](ans-4.qmd#a4-29) $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}, \quad A = \begin{pmatrix} 1 & -1 & -1 \\ 1 & 1 & 0 \\ 3 & 0 & 1 \end{pmatrix}$.
+**29.** $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}, \quad A = \begin{pmatrix} 1 & -1 & -1 \\ 1 & 1 & 0 \\ 3 & 0 & 1 \end{pmatrix}$. [Хариу](ans-4.qmd#a4-29){.ans-btn}
 
-[**30.**](ans-4.qmd#a4-30) $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}, \quad A = \begin{pmatrix} 4 & -1 & 0 \\ 3 & 1 & -1 \\ 1 & 0 & 1 \end{pmatrix}$.
+**30.** $\dfrac{dx}{dt} = Ax, \quad x = \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix}, \quad A = \begin{pmatrix} 4 & -1 & 0 \\ 3 & 1 & -1 \\ 1 & 0 & 1 \end{pmatrix}$. [Хариу](ans-4.qmd#a4-30){.ans-btn}
 
-[**31.**](ans-4.qmd#a4-31) $\dfrac{dx}{dt} = Ax, \quad A = \begin{pmatrix} -3 & 2 & 2 \\ -3 & -1 & 1 \\ -1 & 2 & 0 \end{pmatrix}$.
+**31.** $\dfrac{dx}{dt} = Ax, \quad A = \begin{pmatrix} -3 & 2 & 2 \\ -3 & -1 & 1 \\ -1 & 2 & 0 \end{pmatrix}$. [Хариу](ans-4.qmd#a4-31){.ans-btn}
 
-[**32.**](ans-4.qmd#a4-32) $\dfrac{dx}{dt} = Ax, \quad A = \begin{pmatrix} 0 & 1 & 1 \\ 1 & 1 & 0 \\ -1 & 0 & 1 \end{pmatrix}$.
+**32.** $\dfrac{dx}{dt} = Ax, \quad A = \begin{pmatrix} 0 & 1 & 1 \\ 1 & 1 & 0 \\ -1 & 0 & 1 \end{pmatrix}$. [Хариу](ans-4.qmd#a4-32){.ans-btn}
 
-[**33.**](ans-4.qmd#a4-33) Хэрэв
+**33.** Хэрэв
 $$
 A = \begin{pmatrix} 1 & 0 & 3 \\ -1 & 2 & 0 \\ 0 & 1 & -1 \end{pmatrix}
 $$
-бол $e^A$ матрицыг бодолгүйгээр $\det e^A$-г ол.
+бол $e^A$ матрицыг бодолгүйгээр $\det e^A$-г ол. [Хариу](ans-4.qmd#a4-33){.ans-btn}
 
 **34.** $e^A$ матрицын хувийн утгууд нь $e^{\lambda_i}$ ($\lambda_i$ нь $A$ матрицын хувийн утгууд) болохыг батал.
 
@@ -128,7 +128,7 @@ A(t) \int_0^t A(\tau)\,d\tau = \int_0^t A(\tau)\,d\tau\, A(t)
 $$
 байх явдал мөн гэдгийг батал.
 
-[**38.**](ans-4.qmd#a4-38) $A(t)$ матриц нь
+**38.** $A(t)$ матриц нь
 $$
 A(t) = \begin{pmatrix}
 a(t) & 1 & 0 & \dots & 0 & 0 \\
@@ -138,7 +138,7 @@ a(t) & 1 & 0 & \dots & 0 & 0 \\
 0 & 0 & 0 & \dots & 0 & a(t)
 \end{pmatrix}
 $$
-хэлбэртэй байх $\dfrac{dx}{dt} = A(t)x$ тэгшитгэлийн системийн матрицантыг ол.
+хэлбэртэй байх $\dfrac{dx}{dt} = A(t)x$ тэгшитгэлийн системийн матрицантыг ол. [Хариу](ans-4.qmd#a4-38){.ans-btn}
 
 **39.** Дараах тэгшитгэлийн системийн
 $$
@@ -146,10 +146,10 @@ $$
 $$
 бүх шийд $t \geqslant 1$ үед зааглагдсан болохыг батал.
 
-[**40.**](ans-4.qmd#a4-40) Дараах суурь матрицтай нэгэн төрлийн шугаман дифференциал тэгшитгэлийн системийг зохио:
+**40.** Дараах суурь матрицтай нэгэн төрлийн шугаман дифференциал тэгшитгэлийн системийг зохио:
 $$
 \begin{pmatrix} e^t \cos t & e^t \sin t \\ -\sin t & \cos t \end{pmatrix}.
-$$
+$$ [Хариу](ans-4.qmd#a4-40){.ans-btn}
 
 **41.** Хэрэв $x(t)$ ба $y(t)$ нь харгалзан
 $$
@@ -159,53 +159,53 @@ $$
 
 Тэгшитгэлийн системүүдийг бод:
 
-[**42.**](ans-4.qmd#a4-42)
+**42.**
 $$
 \begin{cases}
 \dfrac{dx}{dt} - y = \cos t, \\[6pt]
 \dfrac{dy}{dt} = 1 - x.
 \end{cases}
-$$
+$$ [Хариу](ans-4.qmd#a4-42){.ans-btn}
 
-[**43.**](ans-4.qmd#a4-43)
+**43.**
 $$
 \begin{cases}
 \dfrac{dx}{dt} + 5x + y = e^t, \\[6pt]
 \dfrac{dy}{dt} + 3y - x = e^{2t}.
 \end{cases}
-$$
+$$ [Хариу](ans-4.qmd#a4-43){.ans-btn}
 
-[**44.**](ans-4.qmd#a4-44)
+**44.**
 $$
 \begin{cases}
 \dfrac{dx}{dt} + y = \cos t, \\[6pt]
 \dfrac{dy}{dt} + x = \sin t.
 \end{cases}
-$$
+$$ [Хариу](ans-4.qmd#a4-44){.ans-btn}
 
-[**45.**](ans-4.qmd#a4-45)
+**45.**
 $$
 \begin{cases}
 \dfrac{dx}{dt} = 2x - y, \\[6pt]
 \dfrac{dy}{dt} = 2y - x - 5e^t \sin t.
 \end{cases}
-$$
+$$ [Хариу](ans-4.qmd#a4-45){.ans-btn}
 
-[**46.**](ans-4.qmd#a4-46)
+**46.**
 $$
 \begin{cases}
 \dfrac{dx}{dt} = 2x - 4y + 4e^{-2t}, \\[6pt]
 \dfrac{dy}{dt} = 2x - 2y.
 \end{cases}
-$$
+$$ [Хариу](ans-4.qmd#a4-46){.ans-btn}
 
-[**47.**](ans-4.qmd#a4-47)
+**47.**
 $$
 \begin{cases}
 \dfrac{dx}{dt} = 2x + y - 2z - t + 2, \\[6pt]
 \dfrac{dy}{dt} = -x + 1, \\[6pt]
 \dfrac{dz}{dt} = x + y - z - t + 1.
 \end{cases}
-$$
+$$ [Хариу](ans-4.qmd#a4-47){.ans-btn}
 
-[**48.**](ans-4.qmd#a4-48) $A$ матрицын хувийн утгуудын бодит хэсэг сөрөг бөгөөд $f(t)$ нь бүх $t \in \mathbf{R}$ үед тасралтгүй, зааглагдсан вектор-функц байг. $\dfrac{dx}{dt} = Ax + f(t)$ тэгшитгэлийн системийн бүх $t \in \mathbf{R}$ үед зааглагдсан шийдийг ол.
+**48.** $A$ матрицын хувийн утгуудын бодит хэсэг сөрөг бөгөөд $f(t)$ нь бүх $t \in \mathbf{R}$ үед тасралтгүй, зааглагдсан вектор-функц байг. $\dfrac{dx}{dt} = Ax + f(t)$ тэгшитгэлийн системийн бүх $t \in \mathbf{R}$ үед зааглагдсан шийдийг ол. [Хариу](ans-4.qmd#a4-48){.ans-btn}
